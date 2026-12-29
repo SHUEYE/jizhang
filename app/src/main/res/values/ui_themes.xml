@@ -1,0 +1,33 @@
+<resources>
+    <item name="ui_card_controller" type="id" />
+    <item name="ui_card_top_a" type="id" /><item name="ui_card_top_b" type="id" />
+    <item name="ui_card_bottom_a" type="id" /><item name="ui_card_bottom_b" type="id" />
+    <item name="ui_card_preview_top" type="id" /><item name="ui_card_preview_bottom" type="id" />
+    <item name="ui_tab_bar" type="id" />
+    <item name="ui_nav_host" type="id" />
+    <item name="ui_theme_marker" type="id" />
+    <item name="ui_recycler_marker" type="id" />
+    <item name="navigation_theme_store" type="id" />
+    <item name="navigation_bills" type="id" />
+    <item name="navigation_legacy_import" type="id" />
+    <item name="ui_chart_summary" type="id" />
+    <item name="ui_trial_banner" type="id" />
+    <item name="ui_nav_container" type="id" />
+    <color name="ui_plain_bg">#FFFFFF</color><color name="ui_plain_panel">#F4F6F7</color><color name="ui_plain_ink">#282E35</color><color name="ui_plain_muted">#697581</color><color name="ui_plain_accent">#29323B</color><color name="ui_plain_soft">#EDF0F2</color>
+    <color name="ui_grid_bg">#F0F2F6</color><color name="ui_grid_panel">#FFFFFF</color><color name="ui_grid_ink">#27344A</color><color name="ui_grid_muted">#68788F</color><color name="ui_grid_accent">#375BC6</color><color name="ui_grid_soft">#E4EAFA</color>
+    <color name="ui_rail_bg">#F5F7F8</color><color name="ui_rail_panel">#FFFFFF</color><color name="ui_rail_ink">#2C3E49</color><color name="ui_rail_muted">#697D88</color><color name="ui_rail_accent">#506E80</color><color name="ui_rail_soft">#E5ECEF</color>
+    <color name="ui_edge">#E1E6EA</color><color name="ui_on_accent">#FFFFFF</color>
+    <style name="UiTheme.Plain" parent="UiIcons.Plain"><item name="colorControlNormal">@color/ui_plain_ink</item>
+        <item name="colorPrimary">@color/ui_plain_accent</item><item name="colorOnPrimary">@color/ui_on_accent</item><item name="colorPrimaryContainer">@color/ui_plain_soft</item><item name="colorOnPrimaryContainer">@color/ui_plain_ink</item><item name="colorSecondaryContainer">@color/ui_plain_soft</item><item name="colorOnSecondaryContainer">@color/ui_plain_ink</item><item name="colorSurface">@color/ui_plain_bg</item><item name="colorOnSurface">@color/ui_plain_ink</item><item name="colorOnSurfaceVariant">@color/ui_plain_muted</item><item name="colorSurfaceContainer">@color/ui_plain_panel</item><item name="colorSurfaceContainerLow">@color/ui_plain_panel</item><item name="colorSurfaceContainerHigh">@color/ui_plain_soft</item><item name="colorSurfaceContainerHighest">@color/ui_plain_soft</item><item name="colorOutlineVariant">@color/ui_edge</item><item name="android:colorBackground">@color/ui_plain_bg</item><item name="android:windowBackground">@color/ui_plain_bg</item>
+    </style>
+    <style name="UiTheme.Grid" parent="UiIcons.Grid"><item name="colorControlNormal">@color/ui_grid_ink</item>
+        <item name="colorPrimary">@color/ui_grid_accent</item><item name="colorOnPrimary">@color/ui_on_accent</item><item name="colorPrimaryContainer">@color/ui_grid_soft</item><item name="colorOnPrimaryContainer">@color/ui_grid_ink</item><item name="colorSecondaryContainer">@color/ui_grid_soft</item><item name="colorOnSecondaryContainer">@color/ui_grid_ink</item><item name="colorSurface">@color/ui_grid_bg</item><item name="colorOnSurface">@color/ui_grid_ink</item><item name="colorOnSurfaceVariant">@color/ui_grid_muted</item><item name="colorSurfaceContainer">@color/ui_grid_panel</item><item name="colorSurfaceContainerLow">@color/ui_grid_panel</item><item name="colorSurfaceContainerHigh">@color/ui_grid_soft</item><item name="colorSurfaceContainerHighest">@color/ui_grid_soft</item><item name="colorOutlineVariant">@color/ui_edge</item><item name="android:colorBackground">@color/ui_grid_bg</item><item name="android:windowBackground">@color/ui_grid_bg</item>
+    </style>
+    <style name="UiTheme.Rail" parent="UiIcons.Rail"><item name="colorControlNormal">@color/ui_rail_ink</item>
+        <item name="colorPrimary">@color/ui_rail_accent</item><item name="colorOnPrimary">@color/ui_on_accent</item><item name="colorPrimaryContainer">@color/ui_rail_soft</item><item name="colorOnPrimaryContainer">@color/ui_rail_ink</item><item name="colorSecondaryContainer">@color/ui_rail_soft</item><item name="colorOnSecondaryContainer">@color/ui_rail_ink</item><item name="colorSurface">@color/ui_rail_bg</item><item name="colorOnSurface">@color/ui_rail_ink</item><item name="colorOnSurfaceVariant">@color/ui_rail_muted</item><item name="colorSurfaceContainer">@color/ui_rail_panel</item><item name="colorSurfaceContainerLow">@color/ui_rail_panel</item><item name="colorSurfaceContainerHigh">@color/ui_rail_soft</item><item name="colorSurfaceContainerHighest">@color/ui_rail_soft</item><item name="colorOutlineVariant">@color/ui_edge</item><item name="android:colorBackground">@color/ui_rail_bg</item><item name="android:windowBackground">@color/ui_rail_bg</item>
+    </style>
+    <style name="UiCard.TabText" parent="TextAppearance.MaterialComponents.Button"><item name="android:textSize">11sp</item><item name="textAllCaps">false</item></style>
+    <item type="id" name="ui_card_ime_insets"/>
+    <item type="id" name="ui_bills_tab"/>
+    <item type="id" name="ui_image_height"/><item type="id" name="ui_image_request"/>
+<item type="id" name="ui_package_home"/><item type="id" name="ui_package_entry"/><item type="id" name="ui_module_style"/><item type="id" name="ui_account_modules"/></resources>

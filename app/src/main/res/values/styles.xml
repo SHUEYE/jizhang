@@ -1,0 +1,1184 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="Button.BatchEdit" parent="@style/Widget.Material3.Button.TextButton">
+        <item name="android:textSize">13.0sp</item>
+        <item name="android:paddingLeft">0.0dip</item>
+        <item name="android:paddingRight">0.0dip</item>
+        <item name="android:minWidth">0.0dip</item>
+        <item name="android:minHeight">0.0dip</item>
+        <item name="iconGravity">textTop</item>
+    </style>
+    <style name="Button.DetailCreate" parent="@style/Widget.Material3.Button.TonalButton">
+        <item name="android:textSize">13.0sp</item>
+        <item name="android:paddingLeft">8.0dip</item>
+        <item name="android:paddingRight">8.0dip</item>
+        <item name="android:minWidth">0.0dip</item>
+        <item name="android:minHeight">0.0dip</item>
+    </style>
+    <style name="Button.HeaderOption" parent="@style/Widget.Material3Expressive.Button.OutlinedButton">
+        <item name="android:paddingLeft">0.0dip</item>
+        <item name="android:paddingRight">0.0dip</item>
+        <item name="android:lines">1</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">20.0dip</item>
+    </style>
+    <style name="Button.Keyboard" parent="@style/Widget.Material3Expressive.Button.TonalButton">
+        <item name="android:textSize">@dimen/text_large_fix</item>
+        <item name="android:textColor">?colorOnSurface</item>
+        <item name="android:padding">0.0dip</item>
+        <item name="android:insetLeft">0.0dip</item>
+        <item name="android:insetRight">0.0dip</item>
+        <item name="android:insetTop">4.0dip</item>
+        <item name="android:insetBottom">4.0dip</item>
+        <item name="backgroundTint">?colorSurfaceContainerLow</item>
+        <item name="fontFamily">@font/font</item>
+        <item name="iconGravity">textTop</item>
+        <item name="iconTint">?colorOnSurface</item>
+    </style>
+    <style name="Button.Keyboard.Icon" parent="@style/Widget.Material3Expressive.Button.IconButton.Tonal">
+        <item name="android:textSize">@dimen/text_large_fix</item>
+        <item name="android:padding">0.0dip</item>
+        <item name="android:insetLeft">0.0dip</item>
+        <item name="android:insetRight">0.0dip</item>
+        <item name="android:insetTop">4.0dip</item>
+        <item name="android:insetBottom">4.0dip</item>
+        <item name="iconGravity">textTop</item>
+        <item name="iconSize">24.0dip</item>
+    </style>
+    <style name="CalendarSmallToggleButton" parent="@style/Widget.Material3Expressive.Button">
+        <item name="android:textSize">12.0sp</item>
+        <item name="android:paddingLeft">16.0dip</item>
+        <item name="android:paddingTop">6.0dip</item>
+        <item name="android:paddingRight">16.0dip</item>
+        <item name="android:paddingBottom">6.0dip</item>
+        <item name="android:minWidth">0.0dip</item>
+        <item name="android:minHeight">36.0dip</item>
+        <item name="iconPadding">0.0dip</item>
+    </style>
+    <style name="CalendarToggleButton" parent="@style/SelectableButton.OnButtonGroup">
+        <item name="android:paddingLeft">24.0dip</item>
+        <item name="android:paddingRight">24.0dip</item>
+        <item name="android:minWidth">0.0dip</item>
+    </style>
+    <style name="ChartTypeButton" parent="@style/DetailGridButton">
+        <item name="android:paddingLeft">0.0dip</item>
+        <item name="android:paddingRight">0.0dip</item>
+    </style>
+    <style name="CheckBoxOnlyShow">
+        <item name="android:background">@null</item>
+        <item name="android:focusable">false</item>
+        <item name="android:clickable">false</item>
+    </style>
+    <style name="Chip.DetailAction" parent="@style/Widget.Material3.Chip.Assist">
+        <item name="android:textSize">13.0sp</item>
+        <item name="android:textColor">?colorOnSurfaceVariant</item>
+        <item name="android:paddingTop">6.0dip</item>
+        <item name="android:paddingBottom">6.0dip</item>
+        <item name="chipBackgroundColor">?colorSurfaceContainerHigh</item>
+        <item name="chipCornerRadius">32.0dip</item>
+        <item name="chipEndPadding">4.0dip</item>
+        <item name="chipMinHeight">32.0dip</item>
+        <item name="chipMinTouchTargetSize">0.0dip</item>
+        <item name="chipStartPadding">4.0dip</item>
+        <item name="chipStrokeWidth">0.0dip</item>
+    </style>
+    <style name="CommonBottomLayout" parent="@style/Widget.Material3.BottomNavigationView">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:layout_gravity">bottom</item>
+        <item name="android:paddingLeft">16.0dip</item>
+        <item name="android:paddingTop">0.0dip</item>
+        <item name="android:paddingRight">16.0dip</item>
+        <item name="android:paddingBottom">0.0dip</item>
+        <item name="android:minHeight">0.0dip</item>
+    </style>
+    <style name="CommonEditText.Transparent" parent="@style/Widget.AppCompat.EditText">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+    <style name="CommonToolbarStyle" parent="@style/Widget.Material3.Toolbar">
+        <item name="navigationIconTint">?colorControlNormal</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.Material3.BodySmall</item>
+        <item name="titleTextAppearance">@style/ToolBarTitleText</item>
+    </style>
+    <style name="DateTimePicker_BottomSheetDialog" parent="@style/Theme.Design.Light.BottomSheetDialog">
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="DetailDatePicker.Chip" parent="@style/Widget.Material3.Chip.Assist" />
+    <style name="DetailDatePicker.Chip.Choice" parent="@style/Widget.Material3.Chip.Filter">
+        <item name="checkedIcon">@drawable/ic_checked</item>
+    </style>
+    <style name="DetailGridButton" parent="@style/Widget.Material3Expressive.Button">
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:checkable">true</item>
+        <item name="materialThemeOverlay">@style/GridButtonThemeOverlay</item>
+    </style>
+    <style name="DetailListItem.Label" parent="@style/Text.Min.Label">
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_marginTop">4.0dip</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="DetailSelectItem" parent="@style/Text.Normal">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingLeft">16.0dip</item>
+        <item name="android:paddingRight">8.0dip</item>
+        <item name="maxLines">2</item>
+    </style>
+    <style name="ExportToggleButton" parent="@style/SelectableButton.OnButtonGroup">
+        <item name="android:textSize">13.0sp</item>
+        <item name="android:paddingLeft">0.0dip</item>
+        <item name="android:paddingTop">8.0dip</item>
+        <item name="android:paddingRight">0.0dip</item>
+        <item name="android:paddingBottom">8.0dip</item>
+        <item name="android:minWidth">0.0dip</item>
+        <item name="android:minHeight">42.0dip</item>
+    </style>
+    <style name="GridButtonThemeOverlay" parent="@style/ThemeOverlay.Material3Expressive.Button.Filled">
+        <item name="colorContainerUnchecked">?colorSurfaceContainerHigh</item>
+    </style>
+    <style name="Label" parent="@style/Text.Min.Label">
+        <item name="android:textColor">?colorOnSecondaryContainer</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:background">@drawable/bg_tertiary_container_label</item>
+        <item name="android:paddingLeft">4.0dip</item>
+        <item name="android:paddingTop">1.0dip</item>
+        <item name="android:paddingRight">4.0dip</item>
+        <item name="android:paddingBottom">1.0dip</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="MaterialAlertDialog.Material3" parent="@style/MaterialAlertDialog.MaterialComponents">
+        <item name="android:layout">@layout/m3_alert_dialog</item>
+        <item name="backgroundTint">?colorSurfaceContainerHigh</item>
+        <item name="enforceMaterialTheme">true</item>
+        <item name="shapeAppearance">?shapeAppearanceCornerExtraLarge</item>
+    </style>
+    <style name="MaterialAlertDialog.Material3.Animation" parent="@style/MaterialAlertDialog.Material3">
+        <item name="android:windowEnterAnimation">@anim/m3_motion_fade_enter</item>
+        <item name="android:windowExitAnimation">@anim/m3_motion_fade_exit</item>
+    </style>
+    <style name="MaterialAlertDialog.Material3.Body.Text" parent="">
+        <item name="android:textAppearance">?textAppearanceBodyMedium</item>
+        <item name="android:textColor">?colorOnSurfaceVariant</item>
+    </style>
+    <style name="MaterialAlertDialog.Material3.Title.Icon" parent="@style/MaterialAlertDialog.MaterialComponents.Title.Icon">
+        <item name="android:theme">@style/ThemeOverlay.MaterialAlertDialog.Material3.Title.Icon</item>
+        <item name="android:layout_width">@dimen/m3_alert_dialog_icon_size</item>
+        <item name="android:layout_height">@dimen/m3_alert_dialog_icon_size</item>
+        <item name="android:layout_marginRight">@dimen/m3_alert_dialog_icon_margin</item>
+        <item name="android:layout_marginEnd">@dimen/m3_alert_dialog_icon_margin</item>
+    </style>
+    <style name="MaterialAlertDialog.Material3.Title.Panel" parent="@style/MaterialAlertDialog.MaterialComponents.Title.Panel" />
+    <style name="MaterialAlertDialog.Material3.Title.Text" parent="@style/MaterialAlertDialog.MaterialComponents.Title.Text">
+        <item name="android:textAppearance">?textAppearanceHeadlineSmall</item>
+        <item name="android:textColor">?colorOnSurface</item>
+    </style>
+    <style name="MaterialAlertDialog.Material3Expressive" parent="@style/MaterialAlertDialog.Material3">
+        <item name="android:layout">@layout/m3expressive_alert_dialog</item>
+    </style>
+    <style name="MaterialAlertDialog.Material3Expressive.Title.Panel" parent="@style/MaterialAlertDialog.Material3.Title.Panel">
+        <item name="android:paddingLeft">?dialogPreferredPadding</item>
+        <item name="android:paddingTop">@dimen/m3expressive_alert_dialog_top_padding</item>
+        <item name="android:paddingRight">?dialogPreferredPadding</item>
+    </style>
+    <style name="MaterialAlertDialog.Material3Expressive.Title.Text" parent="@style/MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:maxLines">4</item>
+        <item name="android:singleLine">false</item>
+    </style>
+    <style name="MaterialAlertDialog.MaterialComponents" parent="@style/AlertDialog.AppCompat">
+        <item name="android:layout">@layout/mtrl_alert_dialog</item>
+        <item name="backgroundInsetBottom">@dimen/mtrl_alert_dialog_background_inset_bottom</item>
+        <item name="backgroundInsetEnd">@dimen/mtrl_alert_dialog_background_inset_end</item>
+        <item name="backgroundInsetStart">@dimen/mtrl_alert_dialog_background_inset_start</item>
+        <item name="backgroundInsetTop">@dimen/mtrl_alert_dialog_background_inset_top</item>
+        <item name="backgroundTint">?colorSurface</item>
+        <item name="listItemLayout">@layout/mtrl_alert_select_dialog_item</item>
+        <item name="multiChoiceItemLayout">@layout/mtrl_alert_select_dialog_multichoice</item>
+        <item name="shapeAppearance">?shapeAppearanceMediumComponent</item>
+        <item name="singleChoiceItemLayout">@layout/mtrl_alert_select_dialog_singlechoice</item>
+    </style>
+    <style name="MaterialAlertDialog.MaterialComponents.Body.Text" parent="@style/TextAppearance.MaterialComponents.Body2">
+        <item name="android:textAppearance">?textAppearanceBody2</item>
+        <item name="android:textColor">@color/material_on_surface_emphasis_medium</item>
+    </style>
+    <style name="MaterialAlertDialog.MaterialComponents.Title.Icon" parent="@style/Base.MaterialAlertDialog.MaterialComponents.Title.Icon">
+        <item name="android:layout_gravity">start|center</item>
+        <item name="android:layout_marginRight">8.0dip</item>
+        <item name="android:layout_marginEnd">8.0dip</item>
+    </style>
+    <style name="MaterialAlertDialog.MaterialComponents.Title.Panel" parent="@style/Base.MaterialAlertDialog.MaterialComponents.Title.Panel">
+        <item name="android:orientation">horizontal</item>
+    </style>
+    <style name="MaterialAlertDialog.MaterialComponents.Title.Text" parent="@style/Base.MaterialAlertDialog.MaterialComponents.Title.Text">
+        <item name="android:layout_gravity">start|center</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="Motion.Material3.Spring.Standard.Default.Effects" parent="">
+        <item name="damping">@dimen/m3_sys_motion_standard_spring_default_effects_damping</item>
+        <item name="stiffness">@dimen/m3_sys_motion_standard_spring_default_effects_stiffness</item>
+    </style>
+    <style name="Motion.Material3.Spring.Standard.Default.Spatial" parent="">
+        <item name="damping">@dimen/m3_sys_motion_standard_spring_default_spatial_damping</item>
+        <item name="stiffness">@dimen/m3_sys_motion_standard_spring_default_spatial_stiffness</item>
+    </style>
+    <style name="Motion.Material3.Spring.Standard.Fast.Effects" parent="">
+        <item name="damping">@dimen/m3_sys_motion_standard_spring_fast_effects_damping</item>
+        <item name="stiffness">@dimen/m3_sys_motion_standard_spring_fast_effects_stiffness</item>
+    </style>
+    <style name="Motion.Material3.Spring.Standard.Fast.Spatial" parent="">
+        <item name="damping">@dimen/m3_sys_motion_standard_spring_fast_spatial_damping</item>
+        <item name="stiffness">@dimen/m3_sys_motion_standard_spring_fast_spatial_stiffness</item>
+    </style>
+    <style name="Motion.Material3.Spring.Standard.Slow.Effects" parent="">
+        <item name="damping">@dimen/m3_sys_motion_standard_spring_slow_effects_damping</item>
+        <item name="stiffness">@dimen/m3_sys_motion_standard_spring_slow_effects_stiffness</item>
+    </style>
+    <style name="Motion.Material3.Spring.Standard.Slow.Spatial" parent="">
+        <item name="damping">@dimen/m3_sys_motion_standard_spring_slow_spatial_damping</item>
+        <item name="stiffness">@dimen/m3_sys_motion_standard_spring_slow_spatial_stiffness</item>
+    </style>
+    <style name="NoAnimation">
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+        <item name="android:taskOpenEnterAnimation">@null</item>
+        <item name="android:taskOpenExitAnimation">@null</item>
+        <item name="android:taskCloseEnterAnimation">@null</item>
+        <item name="android:taskCloseExitAnimation">@null</item>
+        <item name="android:taskToFrontEnterAnimation">@null</item>
+        <item name="android:taskToFrontExitAnimation">@null</item>
+        <item name="android:taskToBackEnterAnimation">@null</item>
+        <item name="android:taskToBackExitAnimation">@null</item>
+    </style>
+    <style name="OutlinedButtonThemeOverlay" parent="@style/ThemeOverlay.Material3Expressive.Button.Outlined">
+        <item name="colorContainerChecked">?colorPrimary</item>
+        <item name="colorOnContainerChecked">?colorOnPrimary</item>
+    </style>
+    <style name="PickerEditText">
+        <item name="android:textSize">22.0sp</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_margin">4.0dip</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:imeOptions">actionNext</item>
+    </style>
+    <style name="SelectableButton.OnButtonGroup" parent="@style/Widget.Material3Expressive.Button.OutlinedButton">
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:checkable">true</item>
+        <item name="materialThemeOverlay">@style/OutlinedButtonThemeOverlay</item>
+    </style>
+    <style name="SettingToolbarStyle" parent="@style/Widget.Material3.CollapsingToolbar.Large">
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">?collapsingToolbarLayoutLargeSize</item>
+        <item name="collapsedSubtitleTextAppearance">@style/TextAppearance.Material3.BodySmall</item>
+        <item name="collapsedTitleTextAppearance">@style/ToolBarTitleText</item>
+        <item name="layout_scrollFlags">scroll|exitUntilCollapsed|snap</item>
+        <item name="navigationIconTint">?colorControlNormal</item>
+    </style>
+    <style name="ShapeAppearance.M3.Comp.Badge.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
+    <style name="ShapeAppearance.M3.Comp.Button.Small.Container.Shape.Round" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
+    <style name="ShapeAppearance.M3.Comp.ButtonGroup.Connected.Small.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
+    <style name="ShapeAppearance.M3.Comp.DatePicker.Modal.Date.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
+    <style name="ShapeAppearance.M3.Comp.IconButton.Small.Container.Shape.Round" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
+    <style name="ShapeAppearance.M3.Comp.NavBar.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.None" />
+    <style name="ShapeAppearance.M3.Comp.NavBar.Item.ActiveIndicator.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
+    <style name="ShapeAppearance.M3.Comp.NavRail.Collapsed.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.None" />
+    <style name="ShapeAppearance.M3.Comp.NavRail.Item.ActiveIndicator.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
+    <style name="ShapeAppearance.M3.Comp.SearchBar.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
+    <style name="ShapeAppearance.M3.Comp.SearchView.FullScreen.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.None" />
+    <style name="ShapeAppearance.M3.Comp.Sheet.Side.Docked.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.None" />
+    <style name="ShapeAppearance.M3.Comp.Toolbar.Docked.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.None" />
+    <style name="ShapeAppearance.M3.Comp.Toolbar.Floating.Container.Shape" parent="@style/ShapeAppearance.M3.Sys.Shape.Corner.Full" />
+    <style name="ShapeAppearance.M3.Sys.Shape.Corner.Full" parent="">
+        <item name="cornerFamily">?shapeCornerFamily</item>
+        <item name="cornerSize">50.0%</item>
+    </style>
+    <style name="ShapeAppearance.M3.Sys.Shape.Corner.None" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">0.0dip</item>
+    </style>
+    <style name="SizeOverlay.Material3Expressive.Button.IconButton.Small" parent="">
+        <item name="containerIconSize">@dimen/m3_comp_icon_button_small_icon_size</item>
+        <item name="containerInsetBottom">4.0dip</item>
+        <item name="containerInsetLeft">4.0dip</item>
+        <item name="containerInsetRight">4.0dip</item>
+        <item name="containerInsetTop">4.0dip</item>
+        <item name="containerPaddingBottom">8.0dip</item>
+        <item name="containerPaddingEnd">@dimen/m3_comp_icon_button_small_default_trailing_space</item>
+        <item name="containerPaddingStart">@dimen/m3_comp_icon_button_small_default_leading_space</item>
+        <item name="containerPaddingTop">8.0dip</item>
+        <item name="containerShapeChecked">?shapeAppearanceCornerMedium</item>
+        <item name="containerShapeDefault">@style/ShapeAppearance.M3.Comp.IconButton.Small.Container.Shape.Round</item>
+        <item name="containerShapePressed">?shapeAppearanceCornerSmall</item>
+        <item name="containerStrokeWidth">@dimen/m3_comp_icon_button_small_outlined_outline_width</item>
+    </style>
+    <style name="SizeOverlay.Material3Expressive.Button.Small" parent="">
+        <item name="containerIconPadding">@dimen/m3_comp_button_small_icon_label_space</item>
+        <item name="containerIconSize">@dimen/m3_comp_button_small_icon_size</item>
+        <item name="containerInsetBottom">4.0dip</item>
+        <item name="containerInsetTop">4.0dip</item>
+        <item name="containerPaddingBottom">10.0dip</item>
+        <item name="containerPaddingEnd">@dimen/m3_comp_button_small_trailing_space</item>
+        <item name="containerPaddingStart">@dimen/m3_comp_button_small_leading_space</item>
+        <item name="containerPaddingTop">10.0dip</item>
+        <item name="containerShapeChecked">?shapeAppearanceCornerMedium</item>
+        <item name="containerShapeDefault">@style/ShapeAppearance.M3.Comp.Button.Small.Container.Shape.Round</item>
+        <item name="containerShapePressed">?shapeAppearanceCornerSmall</item>
+        <item name="containerStrokeWidth">@dimen/m3_comp_button_small_outlined_outline_width</item>
+        <item name="labelTextAppearance">?textAppearanceLabelLarge</item>
+    </style>
+    <style name="SmallToggleButton" parent="@style/SelectableButton.OnButtonGroup">
+        <item name="android:textSize">12.0sp</item>
+        <item name="android:paddingLeft">12.0dip</item>
+        <item name="android:paddingTop">6.0dip</item>
+        <item name="android:paddingRight">12.0dip</item>
+        <item name="android:paddingBottom">6.0dip</item>
+        <item name="android:minWidth">64.0dip</item>
+        <item name="android:minHeight">36.0dip</item>
+        <item name="iconPadding">0.0dip</item>
+    </style>
+    <style name="SmallToggleButton.Match" parent="@style/SmallToggleButton">
+        <item name="android:paddingLeft">0.0dip</item>
+        <item name="android:paddingRight">0.0dip</item>
+        <item name="android:minWidth">0.0dip</item>
+    </style>
+    <style name="SmallToggleButton.Outline" parent="@style/Widget.Material3Expressive.Button.OutlinedButton">
+        <item name="android:textSize">12.0sp</item>
+        <item name="android:paddingLeft">12.0dip</item>
+        <item name="android:paddingTop">6.0dip</item>
+        <item name="android:paddingRight">12.0dip</item>
+        <item name="android:paddingBottom">6.0dip</item>
+        <item name="android:minWidth">64.0dip</item>
+        <item name="android:minHeight">36.0dip</item>
+        <item name="iconPadding">0.0dip</item>
+    </style>
+    <style name="StartupTheme" parent="@style/Theme.Jz">
+        <item name="android:windowBackground">@drawable/bg_startup</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@style/NoAnimation</item>
+        <item name="android:fitsSystemWindows">false</item>
+        <item name="android:selectableItemBackground">@null</item>
+        <item name="android:opacity">opaque</item>
+        <item name="android:actionBarItemBackground">@null</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="Text.Amount" parent="@style/Text.Normal" />
+    <style name="Text.Amount.Large" parent="@style/Text.Normal">
+        <item name="android:textSize">32.0sp</item>
+    </style>
+    <style name="Text.Amount.Medium" parent="@style/Text.Amount">
+        <item name="android:textSize">13.0sp</item>
+    </style>
+    <style name="Text.Amount.Small" parent="@style/Text.Small" />
+    <style name="Text.Caption" parent="@style/TextAppearance.Material3.TitleSmall">
+        <item name="android:paddingLeft">16.0dip</item>
+        <item name="android:paddingTop">12.0dip</item>
+        <item name="android:paddingRight">16.0dip</item>
+        <item name="android:paddingBottom">12.0dip</item>
+    </style>
+    <style name="Text.Caption.Large" parent="@style/TextAppearance.Material3.TitleMedium">
+        <item name="android:paddingLeft">16.0dip</item>
+        <item name="android:paddingTop">12.0dip</item>
+        <item name="android:paddingRight">16.0dip</item>
+        <item name="android:paddingBottom">12.0dip</item>
+    </style>
+    <style name="Text.Category" parent="@style/TextAppearance.Material3.LabelLarge">
+        <item name="android:textColor">?colorPrimary</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_marginLeft">16.0dip</item>
+        <item name="android:layout_marginTop">24.0dip</item>
+        <item name="android:layout_marginRight">16.0dip</item>
+        <item name="android:layout_marginBottom">8.0dip</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="Text.Category.OnCard" parent="@style/Text.Category">
+        <item name="android:textColor">?android:textColorPrimary</item>
+        <item name="android:layout_marginLeft">16.0dip</item>
+        <item name="android:layout_marginTop">16.0dip</item>
+        <item name="android:layout_marginRight">16.0dip</item>
+        <item name="android:layout_marginBottom">16.0dip</item>
+    </style>
+    <style name="Text.Category.OnCardVariant" parent="@style/Text.Category.OnCard">
+        <item name="android:textSize">13.0sp</item>
+        <item name="android:textColor">?colorOnSurfaceVariant</item>
+        <item name="android:layout_marginTop">0.0dip</item>
+        <item name="android:layout_marginBottom">0.0dip</item>
+    </style>
+    <style name="Text.DialogTitle" parent="@style/TextAppearance.Material3.TitleMedium" />
+    <style name="Text.EmptyTip" parent="@style/TextAppearance.Material3.LabelMedium">
+        <item name="android:textSize">13.0sp</item>
+        <item name="android:textColor">?colorOutline</item>
+    </style>
+    <style name="Text.Large" parent="@style/TextAppearance.Material3.BodyLarge" />
+    <style name="Text.Medium" parent="@style/TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">13.0sp</item>
+    </style>
+    <style name="Text.Medium.SingleLine" parent="@style/Text.Medium">
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="Text.Min.Body" parent="@style/TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">10.0sp</item>
+    </style>
+    <style name="Text.Min.Body.SingleLine" parent="@style/Text.Min.Body">
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="Text.Min.Label" parent="@style/TextAppearance.Material3.LabelSmall">
+        <item name="android:textSize">10.0sp</item>
+    </style>
+    <style name="Text.Normal" parent="@style/TextAppearance.Material3.BodyMedium" />
+    <style name="Text.Normal.AutoSize" parent="@style/Text.Normal">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="autoSizeMaxTextSize">14.0sp</item>
+        <item name="autoSizeMinTextSize">4.0sp</item>
+        <item name="autoSizeTextType">uniform</item>
+    </style>
+    <style name="Text.Normal.SingleLine" parent="@style/Text.Normal">
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="Text.OptionItemTitle" parent="@style/TextAppearance.Material3.TitleSmall">
+        <item name="android:textSize">15.0sp</item>
+    </style>
+    <style name="Text.PayAmount" parent="@style/Text.Normal">
+        <item name="fontFamily">@font/font</item>
+    </style>
+    <style name="Text.SettingItemSubTitle" parent="@style/TextAppearance.Material3.BodySmall" />
+    <style name="Text.SettingItemTitle" parent="@style/TextAppearance.Material3.TitleMedium" />
+    <style name="Text.SettingItemValue" parent="@style/TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?colorOnSurfaceVariant</item>
+    </style>
+    <style name="Text.Small" parent="@style/TextAppearance.Material3.BodySmall">
+        <item name="android:textSize">11.0sp</item>
+    </style>
+    <style name="Text.Small.AutoSize" parent="@style/Text.Small">
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="autoSizeMaxTextSize">11.0sp</item>
+        <item name="autoSizeMinTextSize">4.0sp</item>
+        <item name="autoSizeTextType">uniform</item>
+    </style>
+    <style name="Text.Small.SingleLine" parent="@style/Text.Small">
+        <item name="android:ellipsize">end</item>
+        <item name="android:maxLines">1</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.BodyLarge" parent="@style/TextAppearance.AppCompat.Body2">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.03125</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">24.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.BodyLarge.Emphasized" parent="@style/TextAppearance.AppCompat.Body2">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.009375</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">24.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.BodyMedium" parent="@style/TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.01785714</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">20.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.BodyMedium.Emphasized" parent="@style/TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.01785714</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">20.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.BodySmall" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">12.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.03333333</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">16.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.BodySmall.Emphasized" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">12.0sp</item>
+        <item name="android:textStyle">normal</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.03333333</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">16.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.DisplayLarge" parent="@style/TextAppearance.AppCompat.Display3">
+        <item name="android:textSize">57.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">-0.00438596</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">64.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.DisplayLarge.Emphasized" parent="@style/TextAppearance.AppCompat.Display3">
+        <item name="android:textSize">57.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="lineHeight">64.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.DisplayMedium" parent="@style/TextAppearance.AppCompat.Display2">
+        <item name="android:textSize">45.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">52.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.DisplayMedium.Emphasized" parent="@style/TextAppearance.AppCompat.Display2">
+        <item name="android:textSize">45.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="lineHeight">52.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.DisplaySmall" parent="@style/TextAppearance.AppCompat.Display1">
+        <item name="android:textSize">36.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">44.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.DisplaySmall.Emphasized" parent="@style/TextAppearance.AppCompat.Display1">
+        <item name="android:textSize">36.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="lineHeight">44.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.HeadlineLarge" parent="@style/TextAppearance.AppCompat.Display1">
+        <item name="android:textSize">32.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">40.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.HeadlineLarge.Emphasized" parent="@style/TextAppearance.AppCompat.Display1">
+        <item name="android:textSize">32.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="lineHeight">40.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.HeadlineMedium" parent="@style/TextAppearance.AppCompat.Headline">
+        <item name="android:textSize">28.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">36.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.HeadlineMedium.Emphasized" parent="@style/TextAppearance.AppCompat.Headline">
+        <item name="android:textSize">28.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="lineHeight">36.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.HeadlineSmall" parent="@style/TextAppearance.AppCompat.Title">
+        <item name="android:textSize">24.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">32.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.HeadlineSmall.Emphasized" parent="@style/TextAppearance.AppCompat.Title">
+        <item name="android:textSize">24.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="lineHeight">32.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.LabelLarge" parent="@style/TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.00714286</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">20.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.LabelLarge.Emphasized" parent="@style/TextAppearance.AppCompat.Body1">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.00714286</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">20.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.LabelMedium" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">12.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.04166667</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">16.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.LabelMedium.Emphasized" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">12.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.04166667</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">16.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.LabelSmall" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">11.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.04545455</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">16.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.LabelSmall.Emphasized" parent="@style/TextAppearance.AppCompat.Caption">
+        <item name="android:textSize">11.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.04545455</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">16.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.TitleLarge" parent="@style/TextAppearance.AppCompat.Title">
+        <item name="android:textSize">22.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_regular</item>
+        <item name="lineHeight">28.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.TitleLarge.Emphasized" parent="@style/TextAppearance.AppCompat.Title">
+        <item name="android:textSize">22.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="android:letterSpacing">0.0</item>
+        <item name="fontFamily">@string/m3_ref_typeface_brand_medium</item>
+        <item name="lineHeight">28.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.TitleMedium" parent="@style/TextAppearance.AppCompat.Subhead">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.009375</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">24.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.TitleMedium.Emphasized" parent="@style/TextAppearance.AppCompat.Subhead">
+        <item name="android:textSize">16.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.009375</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">24.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.TitleSmall" parent="@style/TextAppearance.AppCompat.Subhead">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="android:letterSpacing">0.00714286</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_medium</item>
+        <item name="lineHeight">20.0sp</item>
+    </style>
+    <style name="TextAppearance.M3.Sys.Typescale.TitleSmall.Emphasized" parent="@style/TextAppearance.AppCompat.Subhead">
+        <item name="android:textSize">14.0sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="android:letterSpacing">0.00714286</item>
+        <item name="fontFamily">@string/m3_ref_typeface_plain_regular</item>
+        <item name="lineHeight">20.0sp</item>
+    </style>
+    <style name="TextAppearance.Widget.AppCompat.ExpandedMenu.Item" parent="@style/Base.TextAppearance.Widget.AppCompat.ExpandedMenu.Item" />
+    <style name="TextAppearance.Widget.AppCompat.Toolbar.Subtitle" parent="@style/Base.TextAppearance.Widget.AppCompat.Toolbar.Subtitle" />
+    <style name="TextAppearance.Widget.AppCompat.Toolbar.Title" parent="@style/Base.TextAppearance.Widget.AppCompat.Toolbar.Title" />
+    <style name="Theme.Base" parent="@style/Theme.Material3Expressive.Light.NoActionBar">
+        <item name="materialAlertDialogTheme">@style/Widget.Base.Dialog</item>
+        <item name="materialCardViewStyle">@style/Widget.Base.CardView</item>
+    </style>
+    <style name="Theme.Design.Light.BottomSheetDialog" parent="@style/Theme.AppCompat.Light.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@style/Animation.Design.BottomSheetDialog</item>
+        <item name="bottomSheetStyle">@style/Widget.Design.BottomSheet.Modal</item>
+    </style>
+    <style name="Theme.Jz" parent="@style/Theme.Base">
+<item name="ui_icon_weight">1.55</item><item name="ui_icon_cap">round</item><item name="ui_icon_join">round</item>
+<item name="ui_icon_home">M3 11L12 3L21 11M5 10V21H10V15H14V21H19V10</item>
+<item name="ui_icon_wallet">M4 6H19V20H4ZM4 6V4H17M15 11H21V16H15ZM18 13V14</item>
+<item name="ui_icon_bill">M6 3H18V21L15 19L12 21L9 19L6 21ZM9 7H15M9 11H15M9 15H13</item>
+<item name="ui_icon_chart">M3 20H21M6 17V11M12 17V4M18 17V8</item>
+<item name="ui_icon_pie">M11 3A9 9 0 1 0 21 13H11ZM15 3V9H21A8 8 0 0 0 15 3</item>
+<item name="ui_icon_add">M12 5V19M5 12H19</item>
+<item name="ui_icon_back">M15 4L7 12L15 20</item>
+<item name="ui_icon_right">M9 4L17 12L9 20</item>
+<item name="ui_icon_down">M4 8L12 16L20 8</item>
+<item name="ui_icon_up">M4 16L12 8L20 16</item>
+<item name="ui_icon_search">M16 10A6 6 0 1 1 4 10A6 6 0 1 1 16 10M15 15L21 21</item>
+<item name="ui_icon_menu">M4 6H20M4 12H16M4 18H20</item>
+<item name="ui_icon_settings">M4 7H20M4 17H20M8 4V10M16 14V20</item>
+<item name="ui_icon_book">M4 4H10Q12 4 12 6Q12 4 14 4H20V20H14Q12 20 12 22Q12 20 10 20H4ZM12 6V19</item>
+<item name="ui_icon_store">M4 9V21H20V9M3 9L5 3H19L21 9ZM9 21V14H15V21M8 3V9M16 3V9</item>
+<item name="ui_icon_calendar">M4 5H20V21H4ZM4 10H20M8 3V7M16 3V7M8 14H11M14 14H16M8 17H11</item>
+<item name="ui_icon_tag">M3 3H11L21 13L13 21L3 11ZM7 7H8</item>
+<item name="ui_icon_person">M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7M4 21V19Q4 14 12 14Q20 14 20 19V21</item>
+<item name="ui_icon_cash">M3 5H21V19H3ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12M6 9V15M18 9V15</item>
+<item name="ui_icon_card">M3 5H21V19H3ZM3 10H21M6 15H10</item>
+<item name="ui_icon_cloud">M6 18A4 4 0 0 1 5 10A7 7 0 0 1 18 9A5 5 0 0 1 19 18Z</item>
+<item name="ui_icon_import">M4 4H20V20H4M12 3V15M8 11L12 15L16 11</item>
+<item name="ui_icon_export">M4 9V20H20V9M12 16V3M8 7L12 3L16 7</item>
+<item name="ui_icon_save">M4 3H17L21 7V21H4ZM8 3V10H16V3M8 21V15H17V21</item>
+<item name="ui_icon_trash">M4 6H20M9 3H15M6 6L7 21H17L18 6M10 10V17M14 10V17</item>
+<item name="ui_icon_edit">M4 16L16 4L20 8L8 20H4ZM13 7L17 11</item>
+<item name="ui_icon_swap">M3 7H20L16 3M21 17H4L8 21</item>
+<item name="ui_icon_close">M5 5L19 19M19 5L5 19</item>
+<item name="ui_icon_check">M4 12L9 18L20 5</item>
+<item name="ui_icon_eye">M2 12Q12 0 22 12Q12 24 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12</item>
+<item name="ui_icon_hide">M2 12Q12 0 22 12Q12 24 2 12M3 3L21 21</item>
+<item name="ui_icon_heart">M12 21L4 13C-3 5 8 0 12 7C16 0 27 5 20 13Z</item>
+<item name="ui_icon_star">M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8Z</item>
+<item name="ui_icon_camera">M3 7H7L9 3H15L17 7H21V21H3ZM16 14A4 4 0 1 1 8 14A4 4 0 1 1 16 14</item>
+<item name="ui_icon_image">M3 3H21V21H3ZM3 17L9 11L14 16L17 13L21 17M15 7H16</item>
+<item name="ui_icon_mic">M9 3H15V13Q12 17 9 13ZM5 11V13Q12 23 19 13V11M12 19V22M8 22H16</item>
+<item name="ui_icon_clock">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 6V12L16 15</item>
+<item name="ui_icon_filter">M3 4H21L14 12V20L10 22V12Z</item>
+<item name="ui_icon_more">M4 12H5M11 12H12M18 12H19</item>
+<item name="ui_icon_calc">M4 2H20V22H4ZM7 5H17V9H7ZM7 13H9M15 13H17M7 18H9M15 18H17</item>
+<item name="ui_icon_minus">M5 12H19</item>
+<item name="ui_icon_equal">M5 8H19M5 16H19</item>
+<item name="ui_icon_divide">M4 12H20M12 5V6M12 18V19</item>
+<item name="ui_icon_backspace">M8 4H22V20H8L2 12ZM12 8L18 16M18 8L12 16</item>
+<item name="ui_icon_copy">M8 3H21V17H8ZM3 7V22H17</item>
+<item name="ui_icon_info">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 10V17M12 6V7</item>
+<item name="ui_icon_lock">M5 10H19V21H5ZM8 10V6A4 4 0 0 1 16 6V10M12 14V17</item>
+<item name="ui_icon_food">M4 11H20Q20 20 12 20Q4 20 4 11ZM3 11H21M9 4V7M15 3V7</item>
+<item name="ui_icon_breakfast">M4 13A8 8 0 0 1 20 13M3 17H21M8 21H16M12 2V5M3 5L6 8M21 5L18 8</item>
+<item name="ui_icon_dinner">M3 17H21M5 16A7 7 0 0 1 19 16M12 9V7M9 21H15</item>
+<item name="ui_icon_drink">M6 6H18L16 21H8ZM5 6H19M14 6L16 2M9 11H15</item>
+<item name="ui_icon_fruit">M12 7Q3 2 3 12Q3 22 9 21L12 20L15 21Q21 22 21 12Q21 3 12 7ZM12 7Q10 2 16 2</item>
+<item name="ui_icon_bus">M5 3H19V19H5ZM5 11H19M8 19V22M16 19V22M8 15H9M15 15H16</item>
+<item name="ui_icon_car">M3 11L6 4H18L21 11V19H3ZM3 11H21M6 19V22M18 19V22M6 15H8M16 15H18</item>
+<item name="ui_icon_train">M5 3H19V18H5ZM5 10H19M8 18L4 22M16 18L20 22M8 14H9M15 14H16</item>
+<item name="ui_icon_plane">M2 11L10 9L10 3L12 1L14 3V9L22 11V14L14 13V19L17 21V23L12 21L7 23V21L10 19V13L2 14Z</item>
+<item name="ui_icon_bike">M10 16A4 4 0 1 1 2 16A4 4 0 1 1 10 16M22 16A4 4 0 1 1 14 16A4 4 0 1 1 22 16M6 16L10 7L16 16H6M8 7H12M15 3H18L18 16</item>
+<item name="ui_icon_fuel">M4 3H14V21H4ZM4 9H14M14 12H17V18H21V8L18 5M2 21H16</item>
+<item name="ui_icon_bolt">M13 2L4 14H11L10 22L20 9H13Z</item>
+<item name="ui_icon_shopping">M4 7H20L19 22H5ZM8 8V5A4 4 0 0 1 16 5V8</item>
+<item name="ui_icon_shirt">M8 3L12 6L16 3L22 7L19 12L17 10V22H7V10L5 12L2 7Z</item>
+<item name="ui_icon_gift">M3 8H21V13H3ZM5 13V22H19V13M12 8V22M12 8Q1 8 5 3Q9 0 12 8Q15 0 19 3Q23 8 12 8</item>
+<item name="ui_icon_phone">M7 2H17V22H7ZM7 6H17M11 18H13</item>
+<item name="ui_icon_computer">M3 3H21V16H3ZM12 16V21M7 21H17</item>
+<item name="ui_icon_medical">M4 7H20V22H4ZM8 7V3H16V7M12 11V18M8 14H16</item>
+<item name="ui_icon_bookschool">M4 3H19V21H4ZM4 17H19M8 7H15M8 11H15</item>
+<item name="ui_icon_play">M8 3L21 12L8 21Z</item>
+<item name="ui_icon_pause">M7 4V20M17 4V20</item>
+<item name="ui_icon_music">M9 17V4L21 2V15M9 4V9L21 7M9 18A3 3 0 1 1 3 18A3 3 0 1 1 9 18M21 16A3 3 0 1 1 15 16A3 3 0 1 1 21 16</item>
+<item name="ui_icon_game">M7 7H17Q20 7 21 12L23 20H17L14 16H10L7 20H1L3 12Q4 7 7 7ZM6 10V15M3 13H9M16 11H17M19 14H20</item>
+<item name="ui_icon_leaf">M20 3Q2 2 3 15Q4 23 12 20Q22 17 20 3ZM4 21L16 8</item>
+<item name="ui_icon_baby">M20 12A8 8 0 1 1 4 12A8 8 0 1 1 20 12M9 3Q9 8 14 5M8 11H9M15 11H16M9 16Q12 18 15 16</item>
+<item name="ui_icon_building">M4 21V3H16V21M16 9H21V21M2 21H23M8 7H12M8 11H12M8 15H12</item>
+<item name="ui_icon_water">M12 2Q3 12 3 15A9 9 0 0 0 21 15Q21 12 12 2ZM7 15Q7 19 11 19</item>
+<item name="ui_icon_coins">M3 7Q12 1 21 7Q12 13 3 7ZM3 7V12Q12 18 21 12V7M3 12V17Q12 23 21 17V12</item>
+<item name="ui_icon_network">M3 8Q12 0 21 8M6 12Q12 6 18 12M9 16Q12 13 15 16M12 20V21</item>
+<item name="ui_icon_bell">M5 17V10A7 7 0 0 1 19 10V17L21 19H3ZM10 22H14M12 2V3</item>
+<item name="ui_icon_horn">M3 8H7L20 3V15L7 10H3ZM7 10V21H12L10 12</item>
+<item name="ui_icon_lantern">M8 3H16M12 1V3M7 6Q2 12 7 18H17Q22 12 17 6ZM8 21H16M12 21V24</item>
+<item name="ui_icon_ambulance">M3 7H15V18H3ZM15 10H20L23 15V18H15M8 9V15M5 12H11M9 20A2 2 0 1 1 5 20A2 2 0 1 1 9 20M21 20A2 2 0 1 1 17 20A2 2 0 1 1 21 20</item>
+<item name="ui_icon_washer">M4 2H20V22H4ZM4 7H20M17 14A5 5 0 1 1 7 14A5 5 0 1 1 17 14M7 4H8M11 4H12</item>
+<item name="ui_icon_robot">M5 7H19V20H5ZM8 11H9M15 11H16M8 16H16M12 7V3M3 10V17M21 10V17</item>
+<item name="ui_icon_box">M3 6H21V21H3ZM3 6L7 2H17L21 6M8 11H16</item>
+<item name="ui_icon_arm">M4 21V13L8 4H13V8H10L9 13Q20 8 21 17Q20 22 13 22Z</item>
+<item name="ui_icon_motorbike">M9 17A4 4 0 1 1 1 17A4 4 0 1 1 9 17M23 17A4 4 0 1 1 15 17A4 4 0 1 1 23 17M5 17L10 9H17L19 17M3 9H9M15 4H19L21 9</item>
+<item name="ui_icon_wand">M4 21L17 8L21 12L8 25M8 3V7M6 5H10M18 1V5M16 3H20</item>
+<item name="ui_icon_axe">M5 22L16 3M11 3L19 7Q24 10 20 15L8 8</item>
+<item name="ui_icon_beer">M4 7H16V21H4ZM16 8H21V17H16M4 7Q1 3 5 2Q8 0 11 3Q15 0 17 4V7M8 10V17M12 10V17</item>
+<item name="ui_icon_stroller">M4 3H10Q19 3 20 12H5ZM4 3L2 2M6 13L17 20M18 12L7 20M7 22H8M18 22H19</item>
+<item name="ui_icon_shuttle">M3 3L18 9L21 17Q18 23 13 20ZM3 3L15 16M7 3L19 15M3 7L15 19</item>
+<item name="ui_icon_suitcase">M4 7H20V22H4ZM8 7V3H16V7M8 11V18M16 11V18</item>
+<item name="ui_icon_bread">M5 22V10Q0 8 3 4Q7 0 12 3Q17 0 21 4Q24 8 19 10V22ZM8 17H16</item>
+<item name="ui_icon_balloon">M18 9Q18 17 12 18Q6 17 6 9A6 6 0 1 1 18 9ZM12 18V22L9 24</item>
+<item name="ui_icon_list">M4 3H20V21H4ZM7 7H9M12 7H17M7 12H9M12 12H17M7 17H9M12 17H17</item>
+<item name="ui_icon_grain">M12 23V3M12 10Q3 8 4 3Q11 3 12 10M12 16Q3 14 4 9Q11 9 12 16M12 10Q21 8 20 3Q13 3 12 10M12 16Q21 14 20 9Q13 9 12 16</item>
+<item name="ui_icon_barn">M3 10L12 3L21 10V22H3ZM3 10H21M7 22V14H17V22M7 14L17 22M17 14L7 22</item>
+<item name="ui_icon_oil">M4 3H20M4 21H20M6 3V21M18 3V21M12 7Q7 13 10 15Q16 18 16 13Z</item>
+<item name="ui_icon_sink">M3 13H21V18Q21 22 17 22H7Q3 22 3 18ZM8 13V6Q8 1 14 3V7M16 13V10</item>
+<item name="ui_icon_battery">M6 4H18V22H6ZM10 1H14M10 8H14M10 12H14M10 16H14</item>
+<item name="ui_icon_palm">M12 22V8M3 22H21M12 8Q3 0 2 10Q8 7 12 8Q20 1 22 11Q17 9 12 8M12 8Q15 2 12 1</item>
+<item name="ui_icon_bed">M3 5V21M3 17H21V21M3 10H8V17M8 9H18Q21 9 21 12V17</item>
+<item name="ui_icon_binocular">M4 3H9V10H4ZM15 3H20V10H15ZM2 10H10V22H2ZM14 10H22V22H14ZM10 12H14</item>
+<item name="ui_icon_brush">M5 2H19V9H5ZM9 9V14H15V9M12 14V23</item>
+<item name="ui_icon_bottle">M9 2H15M12 2V6M7 6H17V22H7ZM7 13H17</item>
+<item name="ui_icon_bow">M4 3Q22 12 4 21M4 3L10 12L4 21M3 12H22M18 8L22 12L18 16</item>
+<item name="ui_icon_bowl">M3 11H21Q20 22 12 22Q4 22 3 11ZM16 11L20 3</item>
+<item name="ui_icon_ball">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M9 3Q18 12 9 21M3 12H21</item>
+<item name="ui_icon_spoon">M14 11L5 22M20 4Q24 8 18 12Q13 15 11 11Q8 7 15 3Q18 1 20 4</item>
+<item name="ui_icon_boxing">M3 7Q4 2 9 3H17Q21 3 21 7V14L18 17V22H7V17Q3 15 3 11ZM7 17H18</item>
+<item name="ui_icon_moon">M16 2A10 10 0 1 0 22 18A10 10 0 0 1 16 2</item>
+<item name="ui_icon_broom">M13 11L21 2M12 10L19 17L14 23L2 12L7 6ZM6 12L14 20</item>
+<item name="ui_icon_cup">M4 5H17V16Q15 21 10 21Q5 21 4 16ZM17 7H21V14H17M2 23H20</item>
+<item name="ui_icon_cake">M3 12H21V22H3ZM3 16Q6 12 9 16Q12 20 15 16Q18 12 21 16M12 12V6M12 2Q7 7 12 7Q17 7 12 2</item>
+<item name="ui_icon_aperture">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M8 4L15 16M3 12H17M8 20L15 8M16 4L9 16M21 12H7M16 20L9 8</item>
+<item name="ui_icon_candy">M7 7Q12 2 17 7Q22 12 17 17Q12 22 7 17Q2 12 7 7ZM7 7L2 3V9ZM17 17L22 21V15Z</item>
+<item name="ui_icon_cat">M4 7V2L9 6H15L20 2V14Q19 22 12 22Q5 22 4 14ZM8 12H9M15 12H16M10 17H14</item>
+<item name="ui_icon_chess">M6 21H18M4 18L9 7H15L20 18ZM12 1V6M9 4H15</item>
+<item name="ui_icon_chat">M3 3H21V17H9L3 22ZM7 8H17M7 12H14</item>
+<item name="ui_icon_church">M3 22V12L12 5L21 12V22ZM9 22V16H15V22M12 1V7M9 3H15</item>
+<item name="ui_icon_code">M3 3H21V21H3ZM9 7L5 12L9 17M15 7L19 12L15 17</item>
+<item name="ui_icon_coffin">M8 2H16L20 8L16 22H8L4 8ZM12 5V14M9 8H15</item>
+<item name="ui_icon_compass">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M16 6L14 14L6 18L10 10Z</item>
+<item name="ui_icon_curtain">M3 2H21M4 3V22Q11 17 10 3M20 3V22Q13 17 14 3</item>
+<item name="ui_icon_lamp">M4 22H19M10 22V16L4 8L13 2M13 2L20 9L11 11ZM15 14L18 17</item>
+<item name="ui_icon_vinyl">M20 9A8 8 0 1 1 4 9A8 8 0 1 1 20 9M13 9A1 1 0 1 1 11 9A1 1 0 1 1 13 9M3 19H21V23H3Z</item>
+<item name="ui_icon_fish">M4 12Q12 1 21 12Q12 23 4 12ZM4 12L1 7V17ZM16 10H17</item>
+<item name="ui_icon_egg">M12 2Q22 13 20 18Q18 23 12 23Q6 23 4 18Q2 13 12 2</item>
+<item name="ui_icon_globe">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 3Q3 12 12 21Q21 12 12 3M3 12H21</item>
+<item name="ui_icon_mail">M3 4H21V20H3ZM3 6L12 13L21 6</item>
+<item name="ui_icon_fan">M12 12Q3 12 4 6Q7 0 12 6ZM12 12Q12 3 18 4Q24 7 18 12ZM12 12Q21 12 20 18Q17 24 12 18ZM12 12Q12 21 6 20Q0 17 6 12Z</item>
+<item name="ui_icon_flag">M5 23V2M5 3Q9 0 14 3Q18 6 22 3V14Q18 17 14 14Q9 11 5 14</item>
+<item name="ui_icon_flower">M15 12Q23 6 17 3Q11 0 12 9Q6 1 3 7Q0 13 9 12Q1 18 7 21Q13 24 12 15Q18 23 21 17Q24 11 15 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12</item>
+<item name="ui_icon_tree">M12 2L4 12H8L2 20H22L16 12H20ZM12 20V24</item>
+<item name="ui_icon_fridge">M5 2H19V22H5ZM5 10H19M8 5V7M8 14V17</item>
+<item name="ui_icon_lemon">M5 19Q-1 10 8 5Q18 -1 21 8Q26 16 16 21Q8 25 5 19ZM16 21L9 7</item>
+<item name="ui_icon_grapes">M9 6A3 3 0 1 1 3 6A3 3 0 1 1 9 6M16 6A3 3 0 1 1 10 6A3 3 0 1 1 16 6M13 13A3 3 0 1 1 7 13A3 3 0 1 1 13 13M19 13A3 3 0 1 1 13 13A3 3 0 1 1 19 13M16 20A3 3 0 1 1 10 20A3 3 0 1 1 16 20M13 3L16 1</item>
+<item name="ui_icon_watermelon">M3 3L21 21Q3 28 1 9ZM6 6L18 18Q7 22 4 11M8 10H9M11 14H12</item>
+<item name="ui_icon_burger">M3 9Q12 -3 21 9ZM2 13H22M3 17H21V22H3M7 5H8M14 5H15</item>
+<item name="ui_icon_tools">M3 3L8 5L9 10L22 21M21 3L18 6V10L4 23M3 3L3 8L7 11M21 3H16L13 7</item>
+<item name="ui_icon_key">M14 8A6 6 0 1 1 2 8A6 6 0 1 1 14 8M12 12L22 22M17 17L20 14M20 20L23 17</item>
+<item name="ui_icon_shoe">M3 14L9 12L11 5H15L17 12L22 15V21H3ZM3 17H22M13 9H17</item>
+<item name="ui_icon_cutlery">M5 2V9Q8 13 11 9V2M8 2V23M18 2V23M18 2Q12 7 18 12</item>
+<item name="ui_icon_sprout">M12 23V12Q1 12 3 3Q12 3 12 12Q12 1 22 2Q22 12 12 12M3 23H21</item>
+<item name="ui_icon_umbrella">M2 11Q12 -5 22 11ZM12 11V20Q12 24 7 22V20</item>
+<item name="ui_icon_watch">M8 2H16L17 7V17L16 22H8L7 17V7ZM12 8V12L15 14</item>
+<item name="ui_icon_sun">M17 12A5 5 0 1 1 7 12A5 5 0 1 1 17 12M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4</item>
+<item name="ui_icon_tie">M8 2H16L14 7L17 19L12 23L7 19L10 7ZM10 7H14</item>
+<item name="ui_icon_stool">M5 4H19L21 9H3ZM6 9L3 23M18 9L21 23M5 16H19</item>
+<item name="ui_icon_hanger">M9 6Q9 1 13 2Q18 4 12 9V12L2 20H22L12 12</item>
+<item name="ui_icon_telescope">M3 11L17 4L21 12L7 18ZM11 17L8 24M14 16L18 24M17 4L19 3L23 11L21 12</item>
+<item name="ui_icon_bear">M6 7A3 3 0 1 1 10 3M14 3A3 3 0 1 1 18 7M5 9H19V19L16 22H8L5 19ZM8 12H9M15 12H16M10 17H14</item>
+<item name="ui_icon_racket">M20 9Q20 17 13 17Q6 17 6 9Q6 1 13 1Q20 1 20 9ZM9 15L1 23M8 7H18M8 11H18M12 3V15</item>
+<item name="ui_icon_diaper">M3 4H21V12Q21 23 12 23Q3 23 3 12ZM3 9H21M3 13Q10 13 10 22M21 13Q14 13 14 22</item>
+<item name="ui_icon_hat">M2 17Q12 23 22 17L18 12H6ZM6 12L8 3H16L18 12M7 9H17</item>
+<item name="ui_icon_pin">M19 9Q19 16 12 22Q5 16 5 9A7 7 0 1 1 19 9ZM15 9A3 3 0 1 1 9 9A3 3 0 1 1 15 9</item>
+<item name="ui_icon_film">M3 5H21V20H3ZM3 9H21M7 5V9M12 5V9M17 5V9M9 12L15 15L9 18Z</item>
+<item name="ui_icon_scroll">M5 3H19Q23 3 21 7H17V20Q17 24 12 22H3V18H13V3M5 3Q1 3 3 7H9</item>
+<item name="ui_icon_swim">M8 5A2 2 0 1 1 4 5A2 2 0 1 1 8 5M5 12L12 8L18 12L21 7M2 17Q5 14 8 17Q11 20 14 17Q17 14 22 17M2 22Q5 19 8 22Q11 25 14 22Q17 19 22 22</item>
+<item name="ui_icon_wardrobe">M3 2H21V22H3ZM12 2V22M8 10V15M16 10V15</item>
+<item name="ui_icon_usb">M5 11L14 2L22 10L13 19Q7 25 2 20Q-2 16 5 11ZM14 2L22 10M14 7L16 9M17 10L19 12</item>
+<item name="ui_icon_sock">M9 2H19V14L11 23H5Q0 21 3 18L9 12ZM9 7H19</item>
+<item name="ui_icon_trophy">M6 2H18V11Q18 17 12 17Q6 17 6 11ZM6 4H2V9L6 12M18 4H22V9L18 12M12 17V22M7 22H17</item>
+<item name="ui_icon_share">M8 7L17 3M8 17L17 21M7 9A3 3 0 1 1 7 15A3 3 0 1 1 7 9M22 3A3 3 0 1 1 16 3A3 3 0 1 1 22 3M22 21A3 3 0 1 1 16 21A3 3 0 1 1 22 21</item>
+<item name="ui_icon_folder">M3 5H9L12 8H21V21H3Z</item>
+<item name="ui_icon_scan">M3 8V3H8M16 3H21V8M3 16V21H8M16 21H21V16M6 12H18M8 8H16M8 16H16</item>
+<item name="ui_icon_fontplus">M2 20L8 3L14 20M5 13H11M19 7V17M15 12H23</item>
+<item name="ui_icon_fontminus">M2 20L8 3L14 20M5 13H11M16 12H23</item>
+<item name="ui_icon_help">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M8 8Q8 3 14 6Q18 9 12 12V14M12 17V18</item>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <item name="android:colorBackground">@color/md_theme_background</item>
+        <item name="colorError">@color/md_theme_error</item>
+        <item name="colorErrorContainer">@color/md_theme_errorContainer</item>
+        <item name="colorOnBackground">@color/md_theme_onBackground</item>
+        <item name="colorOnError">@color/md_theme_onError</item>
+        <item name="colorOnErrorContainer">@color/md_theme_onErrorContainer</item>
+        <item name="colorOnPrimary">@color/md_theme_onPrimary</item>
+        <item name="colorOnPrimaryContainer">@color/md_theme_onPrimaryContainer</item>
+        <item name="colorOnPrimaryFixed">@color/md_theme_onPrimaryFixed</item>
+        <item name="colorOnPrimaryFixedVariant">@color/md_theme_onPrimaryFixedVariant</item>
+        <item name="colorOnSecondary">@color/md_theme_onSecondary</item>
+        <item name="colorOnSecondaryContainer">@color/md_theme_onSecondaryContainer</item>
+        <item name="colorOnSecondaryFixed">@color/md_theme_onSecondaryFixed</item>
+        <item name="colorOnSecondaryFixedVariant">@color/md_theme_onSecondaryFixedVariant</item>
+        <item name="colorOnSurface">@color/md_theme_onSurface</item>
+        <item name="colorOnSurfaceInverse">@color/md_theme_inverseOnSurface</item>
+        <item name="colorOnSurfaceVariant">@color/md_theme_onSurfaceVariant</item>
+        <item name="colorOnTertiary">@color/md_theme_onTertiary</item>
+        <item name="colorOnTertiaryContainer">@color/md_theme_onTertiaryContainer</item>
+        <item name="colorOnTertiaryFixed">@color/md_theme_onTertiaryFixed</item>
+        <item name="colorOnTertiaryFixedVariant">@color/md_theme_onTertiaryFixedVariant</item>
+        <item name="colorOutline">@color/md_theme_outline</item>
+        <item name="colorOutlineVariant">@color/md_theme_outlineVariant</item>
+        <item name="colorPrimary">@color/md_theme_primary</item>
+        <item name="colorPrimaryContainer">@color/md_theme_primaryContainer</item>
+        <item name="colorPrimaryFixed">@color/md_theme_primaryFixed</item>
+        <item name="colorPrimaryFixedDim">@color/md_theme_primaryFixedDim</item>
+        <item name="colorPrimaryInverse">@color/md_theme_inversePrimary</item>
+        <item name="colorSecondary">@color/md_theme_secondary</item>
+        <item name="colorSecondaryContainer">@color/md_theme_secondaryContainer</item>
+        <item name="colorSecondaryFixed">@color/md_theme_secondaryFixed</item>
+        <item name="colorSecondaryFixedDim">@color/md_theme_secondaryFixedDim</item>
+        <item name="colorSurface">@color/md_theme_surface</item>
+        <item name="colorSurfaceBright">@color/md_theme_surfaceBright</item>
+        <item name="colorSurfaceContainer">@color/md_theme_surfaceContainer</item>
+        <item name="colorSurfaceContainerHigh">@color/md_theme_surfaceContainerHigh</item>
+        <item name="colorSurfaceContainerHighest">@color/md_theme_surfaceContainerHighest</item>
+        <item name="colorSurfaceContainerLow">@color/md_theme_surfaceContainerLow</item>
+        <item name="colorSurfaceContainerLowest">@color/md_theme_surfaceContainerLowest</item>
+        <item name="colorSurfaceDim">@color/md_theme_surfaceDim</item>
+        <item name="colorSurfaceInverse">@color/md_theme_inverseSurface</item>
+        <item name="colorSurfaceVariant">@color/md_theme_surfaceVariant</item>
+        <item name="colorTertiary">@color/md_theme_tertiary</item>
+        <item name="colorTertiaryContainer">@color/md_theme_tertiaryContainer</item>
+        <item name="colorTertiaryFixed">@color/md_theme_tertiaryFixed</item>
+        <item name="colorTertiaryFixedDim">@color/md_theme_tertiaryFixedDim</item>
+    </style>
+    <style name="ThemeOverlay.Design.TextInputEditText" parent="" />
+    <style name="ToolBarTitleText" parent="@style/TextAppearance.Material3.TitleLarge">
+        <item name="android:textSize">18.0sp</item>
+    </style>
+    <style name="Widget.Base.CardView" parent="@style/Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">?colorSurfaceContainerLow</item>
+        <item name="cardCornerRadius">@dimen/card_radius</item>
+    </style>
+    <style name="Widget.Base.Dialog" parent="@style/ThemeOverlay.Material3Expressive.MaterialAlertDialog">
+        <item name="buttonBarButtonStyle">@style/Widget.Material3.Button.TextButton.Dialog</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Material3.Button.TextButton.Dialog</item>
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.Material3.Button.TextButton.Dialog.Flush</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Material3.Button.TextButton.Dialog</item>
+    </style>
+    <style name="Widget.Compat.NotificationActionContainer" parent="">
+        <item name="android:background">@drawable/notification_action_background</item>
+    </style>
+    <style name="Widget.Compat.NotificationActionText" parent="">
+        <item name="android:textAppearance">?android:textAppearanceButton</item>
+        <item name="android:textSize">@dimen/notification_action_text_size</item>
+        <item name="android:textColor">@color/androidx_core_secondary_text_default_material_light</item>
+    </style>
+    <style name="ucrop_ImageViewWidgetIcon">
+        <item name="android:layout_gravity">center</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+    <style name="ucrop_TextViewCropAspectRatio">
+        <item name="android:textColor">@color/ucrop_scale_text_view_selector</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:duplicateParentState">true</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/ucrop_height_crop_aspect_ratio_text</item>
+    </style>
+    <style name="ucrop_TextViewWidget">
+        <item name="android:textSize">@dimen/ucrop_text_size_controls_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ucrop_color_widget_active</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/ucrop_margin_top_controls_text</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+    <style name="ucrop_TextViewWidgetText">
+        <item name="android:textSize">@dimen/ucrop_text_size_widget_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/ucrop_color_widget_text</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/ucrop_margin_top_widget_text</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+    <style name="ucrop_WrapperIconState">
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">0.0dip</item>
+        <item name="android:layout_height">fill_parent</item>
+        <item name="android:layout_weight">1.0</item>
+        <item name="background">?selectableItemBackground</item>
+    </style>
+    <style name="ucrop_WrapperRotateButton">
+        <item name="android:clickable">true</item>
+        <item name="android:layout_width">@dimen/ucrop_size_wrapper_rotate_button</item>
+        <item name="android:layout_height">@dimen/ucrop_size_wrapper_rotate_button</item>
+        <item name="background">?selectableItemBackgroundBorderless</item>
+    </style>
+</resources>

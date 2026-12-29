@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/scroll_view" android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_log" android:background="@drawable/common_item_bg_single" android:padding="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/content_margin" android:backgroundTint="?colorErrorContainer">
+                <TextView android:textColor="?colorOnErrorContainer" android:id="@id/tv_log" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <com.google.android.material.button.MaterialButton android:layout_gravity="right" android:id="@id/btn_close_log" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:minWidth="0.0dip" android:text="@string/setting_about_log_close" style="@style/Widget.Material3Expressive.Button.OutlinedButton" />
+            </LinearLayout>
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_logo" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginTop="16.0dip" android:src="@drawable/startup_logo" />
+            <TextView android:textSize="12.0sp" android:layout_gravity="center_horizontal" android:id="@id/tv_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+            <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/btn_update" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip" android:text="检查更新" style="@style/Widget.Material3Expressive.Button.OutlinedButton" />
+            <com.cxincx.jz.widget.CommonOptionTextView android:id="@id/btn_changelog" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" app:optionPosition="single" app:optionTitle="@string/setting_contact_change_log" />
+            <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="8.0dip">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <com.cxincx.jz.widget.CommonOptionTextView android:id="@id/tv_wx" android:layout_width="fill_parent" android:layout_height="wrap_content" app:optionPosition="none" app:optionTitle="@string/setting_contact_wx" app:optionValue="@string/app_name" />
+                    <ImageView android:id="@id/img_wx" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip" android:src="@drawable/ic_wx_jz" />
+                    <com.cxincx.jz.widget.CommonOptionTextView android:id="@id/tv_coolapk" android:layout_width="fill_parent" android:layout_height="wrap_content" app:optionPosition="none" app:optionTitle="@string/setting_coolapk" app:optionValue="@string/app_name" />
+                    <com.cxincx.jz.widget.CommonOptionTextView android:id="@id/tv_email" android:layout_width="fill_parent" android:layout_height="wrap_content" app:optionPosition="none" app:optionTitle="@string/setting_contact_email" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <com.cxincx.jz.widget.CommonOptionTextView android:id="@id/tv_user_agreement" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="8.0dip" app:optionPosition="top" app:optionTitle="@string/user_agreement" />
+            <com.cxincx.jz.widget.CommonOptionTextView android:id="@id/tv_privacy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" app:optionPosition="center" app:optionTitle="@string/setting_privacy" />
+            <com.cxincx.jz.widget.CommonOptionTextView android:id="@id/tv_agreement" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" app:optionPosition="bottom" app:optionTitle="@string/vip_agreement_title" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <TextView android:textSize="11.0dip" android:textColor="?colorOutline" android:gravity="center" android:id="@id/tv_icp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:text="@string/setting_company" />
+</LinearLayout>

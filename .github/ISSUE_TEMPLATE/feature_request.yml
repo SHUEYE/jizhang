@@ -1,0 +1,18 @@
+name: 功能建议
+description: 提出新功能、主题模块或体验改进想法
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景 / 痛点
+      description: 简述你在什么场景下需要这个能力。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案
+      description: 你希望它怎么交互或呈现（可附脱敏草图）。
+    validations:
+      required: true

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <integer name="app_bar_elevation_anim_duration">150</integer>
+    <integer name="bottom_sheet_slide_duration">150</integer>
+    <integer name="cancel_button_image_alpha">127</integer>
+    <integer name="config_tooltipAnimTime">150</integer>
+    <integer name="hide_password_duration">320</integer>
+    <integer name="m3expressive_bottom_nav_icon_gravity">0</integer>
+    <integer name="m3expressive_bottom_nav_item_gravity">49</integer>
+    <integer name="show_password_duration">200</integer>
+    <integer name="ucrop_progress_loading_anim_time">1500</integer>
+</resources>

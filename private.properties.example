@@ -1,0 +1,27 @@
+# Copy to private.properties (ignored). Leave all values empty in published source.
+# Never store server private keys in an Android application. Legacy slots are migration hooks only.
+release.storeFile=
+release.storePassword=
+release.keyAlias=
+release.keyPassword=
+legacy.service.baseUrl=https://example.invalid
+legacy.slot.0=
+legacy.slot.1=
+legacy.slot.2=
+legacy.slot.3=
+legacy.slot.4=
+legacy.slot.5=
+legacy.slot.6=
+legacy.slot.7=
+legacy.slot.8=
+legacy.slot.9=
+legacy.slot.10=
+legacy.slot.11=
+legacy.slot.12=
+legacy.slot.13=
+legacy.slot.14=
+legacy.slot.20=
+legacy.slot.21=
+legacy.slot.22=
+legacy.slot.23=
+legacy.slot.default=

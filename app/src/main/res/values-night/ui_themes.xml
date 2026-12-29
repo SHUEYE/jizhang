@@ -1,0 +1,6 @@
+<resources>
+    <color name="ui_plain_bg">#171C21</color><color name="ui_plain_panel">#20272E</color><color name="ui_plain_ink">#E1E7EB</color><color name="ui_plain_muted">#A5B1BA</color><color name="ui_plain_accent">#C0D0DC</color><color name="ui_plain_soft">#303C47</color>
+    <color name="ui_grid_bg">#171D2A</color><color name="ui_grid_panel">#222B3C</color><color name="ui_grid_ink">#E1E8F8</color><color name="ui_grid_muted">#A9B6D0</color><color name="ui_grid_accent">#A8BCFF</color><color name="ui_grid_soft">#34466E</color>
+    <color name="ui_rail_bg">#172027</color><color name="ui_rail_panel">#202D35</color><color name="ui_rail_ink">#DEEBF1</color><color name="ui_rail_muted">#A4BAC6</color><color name="ui_rail_accent">#A5C9DB</color><color name="ui_rail_soft">#314550</color>
+    <color name="ui_edge">#3A454E</color><color name="ui_on_accent">#1C2A35</color>
+</resources>

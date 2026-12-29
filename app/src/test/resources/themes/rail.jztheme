@@ -1,0 +1,360 @@
+{
+  "format": "ledger-theme",
+  "schemaVersion": "0.1.0",
+  "meta": {
+    "id": "community.ledger-rail",
+    "name": "序列",
+    "version": "0.1.0",
+    "author": "记账主题工坊",
+    "description": "行式账簿、细线分隔与紧凑的信息顺序。 主题设计标准 0.1 的制作工具示例。",
+    "license": "MIT",
+    "homepage": ""
+  },
+  "compatibility": {
+    "engine": "declarative-draft-0.1",
+    "applicationImport": "pending"
+  },
+  "tokens": {
+    "colors": {
+      "light": {
+        "background": "#F5F7F8",
+        "surface": "#FFFFFF",
+        "soft": "#E5ECEF",
+        "text": "#2C3E49",
+        "muted": "#596d78",
+        "accent": "#506E80",
+        "line": "#E1E6EA",
+        "income": "#2f765f",
+        "expense": "#a45247"
+      },
+      "dark": {
+        "background": "#172027",
+        "surface": "#202D35",
+        "soft": "#314550",
+        "text": "#DEEBF1",
+        "muted": "#A4BAC6",
+        "accent": "#A5C9DB",
+        "line": "#3A454E",
+        "income": "#8ecdb1",
+        "expense": "#e6a49c"
+      }
+    },
+    "typography": {
+      "font": "system",
+      "titleSize": 17,
+      "bodySize": 12,
+      "amountSize": 15,
+      "captionSize": 10
+    },
+    "shape": {
+      "radius": 4,
+      "spacing": 9,
+      "borderWidth": 1
+    },
+    "density": "compact"
+  },
+  "navigation": {
+    "position": "top",
+    "showIcons": false
+  },
+  "pages": {
+    "home": {
+      "layout": "ledger",
+      "sections": [
+        "balance",
+        "quickEntry",
+        "recentBills",
+        "budget"
+      ]
+    },
+    "bills": {
+      "layout": "timeline",
+      "header": "inline",
+      "showTags": true,
+      "showDailyAverage": true
+    },
+    "accounts": {
+      "layout": "rows",
+      "sections": [
+        "netWorth",
+        "accounts",
+        "liabilities"
+      ]
+    },
+    "statistics": {
+      "layout": "ledger",
+      "components": [
+        {
+          "id": "category",
+          "title": "钱花在哪里",
+          "type": "table",
+          "binding": {
+            "metric": "expense",
+            "dimension": "category",
+            "range": "month",
+            "book": "all",
+            "account": "all",
+            "category": "all",
+            "tag": "all"
+          },
+          "display": {
+            "columns": [
+              "name",
+              "amount",
+              "share",
+              "count",
+              "average",
+              "change"
+            ],
+            "sort": "amountDesc",
+            "limit": 6,
+            "density": "compact",
+            "divider": "line",
+            "striped": false,
+            "showHeader": true,
+            "showTotal": true,
+            "decimals": 2
+          },
+          "interaction": {
+            "drilldown": true
+          }
+        },
+        {
+          "id": "monthly",
+          "title": "全年支出趋势",
+          "type": "line",
+          "binding": {
+            "metric": "expense",
+            "dimension": "month",
+            "range": "year",
+            "book": "all",
+            "account": "all",
+            "category": "all",
+            "tag": "all"
+          },
+          "display": {
+            "columns": [
+              "name",
+              "amount",
+              "share",
+              "count",
+              "average",
+              "change"
+            ],
+            "sort": "nameAsc",
+            "limit": 12,
+            "density": "compact",
+            "divider": "line",
+            "striped": false,
+            "showHeader": true,
+            "showTotal": true,
+            "decimals": 2
+          },
+          "interaction": {
+            "drilldown": true
+          }
+        },
+        {
+          "id": "accounts",
+          "title": "账户收入排行",
+          "type": "rank",
+          "binding": {
+            "metric": "income",
+            "dimension": "account",
+            "range": "month",
+            "book": "all",
+            "account": "all",
+            "category": "all",
+            "tag": "all"
+          },
+          "display": {
+            "columns": [
+              "name",
+              "amount",
+              "share",
+              "count",
+              "average",
+              "change"
+            ],
+            "sort": "amountDesc",
+            "limit": 6,
+            "density": "compact",
+            "divider": "line",
+            "striped": false,
+            "showHeader": true,
+            "showTotal": true,
+            "decimals": 2
+          },
+          "interaction": {
+            "drilldown": true
+          }
+        },
+        {
+          "id": "calendar",
+          "title": "每日消费热力",
+          "type": "heatmap",
+          "binding": {
+            "metric": "expense",
+            "dimension": "day",
+            "range": "month",
+            "book": "all",
+            "account": "all",
+            "category": "all",
+            "tag": "all"
+          },
+          "display": {
+            "columns": [
+              "name",
+              "amount",
+              "share",
+              "count",
+              "average",
+              "change"
+            ],
+            "sort": "nameAsc",
+            "limit": 31,
+            "density": "compact",
+            "divider": "line",
+            "striped": false,
+            "showHeader": true,
+            "showTotal": true,
+            "decimals": 2
+          },
+          "interaction": {
+            "drilldown": true
+          }
+        },
+        {
+          "id": "merchants",
+          "title": "商家消费分布",
+          "type": "donut",
+          "binding": {
+            "metric": "expense",
+            "dimension": "merchant",
+            "range": "month",
+            "book": "all",
+            "account": "all",
+            "category": "all",
+            "tag": "all"
+          },
+          "display": {
+            "columns": [
+              "name",
+              "amount",
+              "share",
+              "count",
+              "average",
+              "change"
+            ],
+            "sort": "amountDesc",
+            "limit": 6,
+            "density": "compact",
+            "divider": "line",
+            "striped": false,
+            "showHeader": true,
+            "showTotal": true,
+            "decimals": 2
+          },
+          "interaction": {
+            "drilldown": true
+          }
+        },
+        {
+          "id": "daily",
+          "title": "分类记账笔数",
+          "type": "bar",
+          "binding": {
+            "metric": "count",
+            "dimension": "category",
+            "range": "month",
+            "book": "all",
+            "account": "all",
+            "category": "all",
+            "tag": "all"
+          },
+          "display": {
+            "columns": [
+              "name",
+              "amount",
+              "share",
+              "count"
+            ],
+            "sort": "amountDesc",
+            "limit": 6,
+            "density": "compact",
+            "divider": "line",
+            "striped": false,
+            "showHeader": true,
+            "showTotal": true,
+            "decimals": 2
+          },
+          "interaction": {
+            "drilldown": true
+          }
+        }
+      ]
+    },
+    "entry": {
+      "layout": "split",
+      "categoryColumns": 4,
+      "keypad": "ledger"
+    }
+  },
+  "recognition": {
+    "defaultPosition": "bottom",
+    "dim": true,
+    "top": {
+      "selected": 0,
+      "variants": [
+        {
+          "id": "ruled",
+          "name": "横线账簿",
+          "layout": "ruled"
+        },
+        {
+          "id": "strip",
+          "name": "短条核对",
+          "layout": "strip"
+        }
+      ]
+    },
+    "bottom": {
+      "selected": 0,
+      "variants": [
+        {
+          "id": "ledger",
+          "name": "横线账簿",
+          "layout": "ruled"
+        },
+        {
+          "id": "compact",
+          "name": "短条核对",
+          "layout": "strip"
+        }
+      ]
+    }
+  },
+  "icons": {
+    "viewBox": "0 0 24 24",
+    "strokeWidth": 1.4,
+    "linecap": "round",
+    "paths": {
+      "home": "M3 11 12 3l9 8M6 10v11h12V10M10 21v-7h4v7M3 23h18",
+      "bills": "M5 3h14v18H5zM8 7h8m-8 4h8m-8 4h8M3 21h18",
+      "accounts": "M4 5h16v16H4zM2 8h20M14 12h6v5h-6z",
+      "statistics": "M4 21V9m8 12V3m8 18V13M2 21h20M2 23h20",
+      "add": "M12 4v16M4 12h16",
+      "menu": "M4 6h16M4 12h12M4 18h16",
+      "search": "M15.5 15.5 21 21M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0",
+      "more": "M5 12h.01M12 12h.01M19 12h.01",
+      "left": "m14 5-7 7 7 7",
+      "right": "m10 5 7 7-7 7",
+      "down": "m6 9 6 6 6-6",
+      "food": "M4 3v8m4-8v8M3 7h6M6 11v10M17 3v18m0-18c5 4 5 9 0 9",
+      "transit": "M6 3h12v14H6zM8 7h8M8 13h1m6 0h1M8 19l-2 2m10-2 2 2",
+      "shopping": "M4 8h16l-1 13H5L4 8zm4 0V6a4 4 0 0 1 8 0v2",
+      "book": "M4 4h7l2 2h7v15h-7l-2-2H4zM12 7v11",
+      "close": "m6 6 12 12M18 6 6 18"
+    }
+  }
+}

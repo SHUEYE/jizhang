@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.textview.MaterialTextView android:textSize="18.0sp" android:layout_gravity="center_horizontal" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:layout_marginBottom="24.0dip" style="@style/Text.DialogTitle" />
+    <com.loper7.date_time_picker.DateTimePicker android:id="@id/dateTimePicker" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <com.google.android.material.chip.Chip android:layout_gravity="center_horizontal" android:id="@id/btn_current" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:text="@string/action_current" style="@style/DetailDatePicker.Chip" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip">
+        <com.google.android.material.button.MaterialButton android:gravity="center" android:id="@id/btn_cancel" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/action_cancel" android:layout_weight="1.0" style="@style/Widget.Material3Expressive.Button.OutlinedButton" />
+        <com.google.android.material.button.MaterialButton android:gravity="center" android:id="@id/btn_save" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:text="@string/action_confirm" android:layout_weight="1.0" style="@style/Widget.Material3Expressive.Button" />
+    </LinearLayout>
+</LinearLayout>

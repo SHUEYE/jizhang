@@ -1,0 +1,5 @@
+package com.cxincx.jz.core.event;
+
+/* JADX INFO: loaded from: classes3.dex */
+public final class p {
+}

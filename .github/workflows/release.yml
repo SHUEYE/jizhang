@@ -1,0 +1,67 @@
+name: Release APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    name: Build & Publish Release APK
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Safety scan before release
+        run: node tools/scan-publication.mjs
+
+      - name: Prepare signing config from GitHub Secrets (optional)
+        env:
+          KEYSTORE_B64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
+          STORE_PASS: ${{ secrets.RELEASE_STORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: |
+          if [ -n "$KEYSTORE_B64" ] && [ -n "$STORE_PASS" ] && [ -n "$KEY_ALIAS" ] && [ -n "$KEY_PASS" ]; then
+            mkdir -p keystore
+            echo "$KEYSTORE_B64" | base64 --decode > keystore/release.jks
+            printf 'release.storeFile=keystore/release.jks\nrelease.storePassword=%s\nrelease.keyAlias=%s\nrelease.keyPassword=%s\n' "$STORE_PASS" "$KEY_ALIAS" "$KEY_PASS" > private.properties
+            echo "SIGNED_BUILD=true" >> "$GITHUB_ENV"
+          else
+            echo "SIGNED_BUILD=false" >> "$GITHUB_ENV"
+          fi
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Run tests & assemble Release APK
+        run: ./gradlew :app:testOrigDebugUnitTest :app:assembleOrigRelease --no-daemon
+
+      - name: Locate & audit APK
+        run: |
+          APK_PATH=$(find app/build/outputs/apk/orig/release -name "*.apk" | head -n 1)
+          echo "APK_PATH=$APK_PATH" >> "$GITHUB_ENV"
+          node tools/check-free-apk.mjs "$APK_PATH"
+          cp "$APK_PATH" "Ledger-${GITHUB_REF_NAME}-arm64.apk"
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: Ledger-${{ github.ref_name }}-arm64.apk

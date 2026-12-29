@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.bottomsheet.BottomSheetDragHandleView android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:gravity="center" android:id="@id/tv_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:text="@string/batch_edit_dialog_title" style="@style/Text.Medium" />
+    <TextView android:textSize="17.0sp" android:textColor="?colorOnSurface" android:gravity="center" android:id="@id/tv_speeding" android:background="?selectableItemBackground" android:padding="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" />
+    <TextView android:textSize="17.0sp" android:textColor="?colorOnSurface" android:gravity="center" android:id="@id/tv_income" android:background="?selectableItemBackground" android:padding="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="17.0sp" android:textColor="?colorOnSurface" android:gravity="center" android:id="@id/tv_transfer" android:background="?selectableItemBackground" android:padding="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textSize="17.0sp" android:textColor="?colorOnSurface" android:gravity="center" android:id="@id/tv_borrow" android:background="?selectableItemBackground" android:padding="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

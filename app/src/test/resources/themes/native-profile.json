@@ -1,0 +1,30 @@
+{
+  "format": "ledger-native-profile",
+  "id": "android-native-0.1",
+  "schemaVersion": "0.1.0",
+  "engine": "declarative-draft-0.1",
+  "allowed": {
+    "pages.home.layout": [
+      "flow",
+      "tiles",
+      "ledger"
+    ],
+    "pages.bills.header": [
+      "inline",
+      "compact"
+    ]
+  },
+  "fixed": {
+    "pages.accounts.sections": [
+      "netWorth",
+      "accounts",
+      "liabilities"
+    ]
+  },
+  "notes": [
+    "账户首版保留净资产、资产和负债全部模块。",
+    "首页双栏和月份页签表头尚未接入；应用会拒绝这些配置。",
+    "统计账本筛选与组件筛选取交集，周期采用完整自然月、季度或年度。",
+    "周维度使用ISO周，无法可靠配对的环比显示横杠。"
+  ]
+}

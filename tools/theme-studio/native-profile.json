@@ -1,0 +1,27 @@
+{
+  "format": "ledger-native-profile",
+  "id": "android-native-0.2",
+  "schemaVersion": "0.1.0",
+  "engine": "declarative-draft-0.1",
+  "allowed": {
+    "pages.home.layout": [
+      "flow",
+      "tiles",
+      "ledger"
+    ],
+    "pages.bills.header": [
+      "inline",
+      "compact"
+    ]
+  },
+  "fixed": {},
+  "notes": [
+    "首页与账户模块支持独立内容、布局、样式及开关排序；应用原生渲染。",
+    "底部支持悬浮胶囊及居中记账按钮，顶部导航仍可选。",
+    "首页整页split和账单months仍不支持。"
+  ],
+  "acceptedProfiles": [
+    "android-native-0.1",
+    "android-native-0.2"
+  ]
+}

@@ -1,0 +1,692 @@
+<resources>
+<attr name="ui_icon_weight" format="float"/>
+<attr name="ui_icon_cap" format="enum"><enum name="butt" value="0"/><enum name="round" value="1"/><enum name="square" value="2"/></attr>
+<attr name="ui_icon_join" format="enum"><enum name="miter" value="0"/><enum name="round" value="1"/><enum name="bevel" value="2"/></attr>
+<attr name="ui_icon_home" format="string"/>
+<attr name="ui_icon_wallet" format="string"/>
+<attr name="ui_icon_bill" format="string"/>
+<attr name="ui_icon_chart" format="string"/>
+<attr name="ui_icon_pie" format="string"/>
+<attr name="ui_icon_add" format="string"/>
+<attr name="ui_icon_back" format="string"/>
+<attr name="ui_icon_right" format="string"/>
+<attr name="ui_icon_down" format="string"/>
+<attr name="ui_icon_up" format="string"/>
+<attr name="ui_icon_search" format="string"/>
+<attr name="ui_icon_menu" format="string"/>
+<attr name="ui_icon_settings" format="string"/>
+<attr name="ui_icon_book" format="string"/>
+<attr name="ui_icon_store" format="string"/>
+<attr name="ui_icon_calendar" format="string"/>
+<attr name="ui_icon_tag" format="string"/>
+<attr name="ui_icon_person" format="string"/>
+<attr name="ui_icon_cash" format="string"/>
+<attr name="ui_icon_card" format="string"/>
+<attr name="ui_icon_cloud" format="string"/>
+<attr name="ui_icon_import" format="string"/>
+<attr name="ui_icon_export" format="string"/>
+<attr name="ui_icon_save" format="string"/>
+<attr name="ui_icon_trash" format="string"/>
+<attr name="ui_icon_edit" format="string"/>
+<attr name="ui_icon_swap" format="string"/>
+<attr name="ui_icon_close" format="string"/>
+<attr name="ui_icon_check" format="string"/>
+<attr name="ui_icon_eye" format="string"/>
+<attr name="ui_icon_hide" format="string"/>
+<attr name="ui_icon_heart" format="string"/>
+<attr name="ui_icon_star" format="string"/>
+<attr name="ui_icon_camera" format="string"/>
+<attr name="ui_icon_image" format="string"/>
+<attr name="ui_icon_mic" format="string"/>
+<attr name="ui_icon_clock" format="string"/>
+<attr name="ui_icon_filter" format="string"/>
+<attr name="ui_icon_more" format="string"/>
+<attr name="ui_icon_calc" format="string"/>
+<attr name="ui_icon_minus" format="string"/>
+<attr name="ui_icon_equal" format="string"/>
+<attr name="ui_icon_divide" format="string"/>
+<attr name="ui_icon_backspace" format="string"/>
+<attr name="ui_icon_copy" format="string"/>
+<attr name="ui_icon_info" format="string"/>
+<attr name="ui_icon_lock" format="string"/>
+<attr name="ui_icon_food" format="string"/>
+<attr name="ui_icon_breakfast" format="string"/>
+<attr name="ui_icon_dinner" format="string"/>
+<attr name="ui_icon_drink" format="string"/>
+<attr name="ui_icon_fruit" format="string"/>
+<attr name="ui_icon_bus" format="string"/>
+<attr name="ui_icon_car" format="string"/>
+<attr name="ui_icon_train" format="string"/>
+<attr name="ui_icon_plane" format="string"/>
+<attr name="ui_icon_bike" format="string"/>
+<attr name="ui_icon_fuel" format="string"/>
+<attr name="ui_icon_bolt" format="string"/>
+<attr name="ui_icon_shopping" format="string"/>
+<attr name="ui_icon_shirt" format="string"/>
+<attr name="ui_icon_gift" format="string"/>
+<attr name="ui_icon_phone" format="string"/>
+<attr name="ui_icon_computer" format="string"/>
+<attr name="ui_icon_medical" format="string"/>
+<attr name="ui_icon_bookschool" format="string"/>
+<attr name="ui_icon_play" format="string"/>
+<attr name="ui_icon_pause" format="string"/>
+<attr name="ui_icon_music" format="string"/>
+<attr name="ui_icon_game" format="string"/>
+<attr name="ui_icon_leaf" format="string"/>
+<attr name="ui_icon_baby" format="string"/>
+<attr name="ui_icon_building" format="string"/>
+<attr name="ui_icon_water" format="string"/>
+<attr name="ui_icon_coins" format="string"/>
+<attr name="ui_icon_network" format="string"/>
+<attr name="ui_icon_bell" format="string"/>
+<attr name="ui_icon_horn" format="string"/>
+<attr name="ui_icon_lantern" format="string"/>
+<attr name="ui_icon_ambulance" format="string"/>
+<attr name="ui_icon_washer" format="string"/>
+<attr name="ui_icon_robot" format="string"/>
+<attr name="ui_icon_box" format="string"/>
+<attr name="ui_icon_arm" format="string"/>
+<attr name="ui_icon_motorbike" format="string"/>
+<attr name="ui_icon_wand" format="string"/>
+<attr name="ui_icon_axe" format="string"/>
+<attr name="ui_icon_beer" format="string"/>
+<attr name="ui_icon_stroller" format="string"/>
+<attr name="ui_icon_shuttle" format="string"/>
+<attr name="ui_icon_suitcase" format="string"/>
+<attr name="ui_icon_bread" format="string"/>
+<attr name="ui_icon_balloon" format="string"/>
+<attr name="ui_icon_list" format="string"/>
+<attr name="ui_icon_grain" format="string"/>
+<attr name="ui_icon_barn" format="string"/>
+<attr name="ui_icon_oil" format="string"/>
+<attr name="ui_icon_sink" format="string"/>
+<attr name="ui_icon_battery" format="string"/>
+<attr name="ui_icon_palm" format="string"/>
+<attr name="ui_icon_bed" format="string"/>
+<attr name="ui_icon_binocular" format="string"/>
+<attr name="ui_icon_brush" format="string"/>
+<attr name="ui_icon_bottle" format="string"/>
+<attr name="ui_icon_bow" format="string"/>
+<attr name="ui_icon_bowl" format="string"/>
+<attr name="ui_icon_ball" format="string"/>
+<attr name="ui_icon_spoon" format="string"/>
+<attr name="ui_icon_boxing" format="string"/>
+<attr name="ui_icon_moon" format="string"/>
+<attr name="ui_icon_broom" format="string"/>
+<attr name="ui_icon_cup" format="string"/>
+<attr name="ui_icon_cake" format="string"/>
+<attr name="ui_icon_aperture" format="string"/>
+<attr name="ui_icon_candy" format="string"/>
+<attr name="ui_icon_cat" format="string"/>
+<attr name="ui_icon_chess" format="string"/>
+<attr name="ui_icon_chat" format="string"/>
+<attr name="ui_icon_church" format="string"/>
+<attr name="ui_icon_code" format="string"/>
+<attr name="ui_icon_coffin" format="string"/>
+<attr name="ui_icon_compass" format="string"/>
+<attr name="ui_icon_curtain" format="string"/>
+<attr name="ui_icon_lamp" format="string"/>
+<attr name="ui_icon_vinyl" format="string"/>
+<attr name="ui_icon_fish" format="string"/>
+<attr name="ui_icon_egg" format="string"/>
+<attr name="ui_icon_globe" format="string"/>
+<attr name="ui_icon_mail" format="string"/>
+<attr name="ui_icon_fan" format="string"/>
+<attr name="ui_icon_flag" format="string"/>
+<attr name="ui_icon_flower" format="string"/>
+<attr name="ui_icon_tree" format="string"/>
+<attr name="ui_icon_fridge" format="string"/>
+<attr name="ui_icon_lemon" format="string"/>
+<attr name="ui_icon_grapes" format="string"/>
+<attr name="ui_icon_watermelon" format="string"/>
+<attr name="ui_icon_burger" format="string"/>
+<attr name="ui_icon_tools" format="string"/>
+<attr name="ui_icon_key" format="string"/>
+<attr name="ui_icon_shoe" format="string"/>
+<attr name="ui_icon_cutlery" format="string"/>
+<attr name="ui_icon_sprout" format="string"/>
+<attr name="ui_icon_umbrella" format="string"/>
+<attr name="ui_icon_watch" format="string"/>
+<attr name="ui_icon_sun" format="string"/>
+<attr name="ui_icon_tie" format="string"/>
+<attr name="ui_icon_stool" format="string"/>
+<attr name="ui_icon_hanger" format="string"/>
+<attr name="ui_icon_telescope" format="string"/>
+<attr name="ui_icon_bear" format="string"/>
+<attr name="ui_icon_racket" format="string"/>
+<attr name="ui_icon_diaper" format="string"/>
+<attr name="ui_icon_hat" format="string"/>
+<attr name="ui_icon_pin" format="string"/>
+<attr name="ui_icon_film" format="string"/>
+<attr name="ui_icon_scroll" format="string"/>
+<attr name="ui_icon_swim" format="string"/>
+<attr name="ui_icon_wardrobe" format="string"/>
+<attr name="ui_icon_usb" format="string"/>
+<attr name="ui_icon_sock" format="string"/>
+<attr name="ui_icon_trophy" format="string"/>
+<attr name="ui_icon_share" format="string"/>
+<attr name="ui_icon_folder" format="string"/>
+<attr name="ui_icon_scan" format="string"/>
+<attr name="ui_icon_fontplus" format="string"/>
+<attr name="ui_icon_fontminus" format="string"/>
+<attr name="ui_icon_help" format="string"/>
+<style name="UiIcons.Plain" parent="">
+<item name="ui_icon_weight">1.55</item>
+<item name="ui_icon_cap">round</item>
+<item name="ui_icon_join">round</item>
+<item name="ui_icon_home">M3 11L12 3L21 11M5 10V21H10V15H14V21H19V10</item>
+<item name="ui_icon_wallet">M4 6H19V20H4ZM4 6V4H17M15 11H21V16H15ZM18 13V14</item>
+<item name="ui_icon_bill">M6 3H18V21L15 19L12 21L9 19L6 21ZM9 7H15M9 11H15M9 15H13</item>
+<item name="ui_icon_chart">M3 20H21M6 17V11M12 17V4M18 17V8</item>
+<item name="ui_icon_pie">M11 3A9 9 0 1 0 21 13H11ZM15 3V9H21A8 8 0 0 0 15 3</item>
+<item name="ui_icon_add">M12 5V19M5 12H19</item>
+<item name="ui_icon_back">M15 4L7 12L15 20</item>
+<item name="ui_icon_right">M9 4L17 12L9 20</item>
+<item name="ui_icon_down">M4 8L12 16L20 8</item>
+<item name="ui_icon_up">M4 16L12 8L20 16</item>
+<item name="ui_icon_search">M16 10A6 6 0 1 1 4 10A6 6 0 1 1 16 10M15 15L21 21</item>
+<item name="ui_icon_menu">M4 6H20M4 12H16M4 18H20</item>
+<item name="ui_icon_settings">M4 7H20M4 17H20M8 4V10M16 14V20</item>
+<item name="ui_icon_book">M4 4H10Q12 4 12 6Q12 4 14 4H20V20H14Q12 20 12 22Q12 20 10 20H4ZM12 6V19</item>
+<item name="ui_icon_store">M4 9V21H20V9M3 9L5 3H19L21 9ZM9 21V14H15V21M8 3V9M16 3V9</item>
+<item name="ui_icon_calendar">M4 5H20V21H4ZM4 10H20M8 3V7M16 3V7M8 14H11M14 14H16M8 17H11</item>
+<item name="ui_icon_tag">M3 3H11L21 13L13 21L3 11ZM7 7H8</item>
+<item name="ui_icon_person">M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7M4 21V19Q4 14 12 14Q20 14 20 19V21</item>
+<item name="ui_icon_cash">M3 5H21V19H3ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12M6 9V15M18 9V15</item>
+<item name="ui_icon_card">M3 5H21V19H3ZM3 10H21M6 15H10</item>
+<item name="ui_icon_cloud">M6 18A4 4 0 0 1 5 10A7 7 0 0 1 18 9A5 5 0 0 1 19 18Z</item>
+<item name="ui_icon_import">M4 4H20V20H4M12 3V15M8 11L12 15L16 11</item>
+<item name="ui_icon_export">M4 9V20H20V9M12 16V3M8 7L12 3L16 7</item>
+<item name="ui_icon_save">M4 3H17L21 7V21H4ZM8 3V10H16V3M8 21V15H17V21</item>
+<item name="ui_icon_trash">M4 6H20M9 3H15M6 6L7 21H17L18 6M10 10V17M14 10V17</item>
+<item name="ui_icon_edit">M4 16L16 4L20 8L8 20H4ZM13 7L17 11</item>
+<item name="ui_icon_swap">M3 7H20L16 3M21 17H4L8 21</item>
+<item name="ui_icon_close">M5 5L19 19M19 5L5 19</item>
+<item name="ui_icon_check">M4 12L9 18L20 5</item>
+<item name="ui_icon_eye">M2 12Q12 0 22 12Q12 24 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12</item>
+<item name="ui_icon_hide">M2 12Q12 0 22 12Q12 24 2 12M3 3L21 21</item>
+<item name="ui_icon_heart">M12 21L4 13C-3 5 8 0 12 7C16 0 27 5 20 13Z</item>
+<item name="ui_icon_star">M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8Z</item>
+<item name="ui_icon_camera">M3 7H7L9 3H15L17 7H21V21H3ZM16 14A4 4 0 1 1 8 14A4 4 0 1 1 16 14</item>
+<item name="ui_icon_image">M3 3H21V21H3ZM3 17L9 11L14 16L17 13L21 17M15 7H16</item>
+<item name="ui_icon_mic">M9 3H15V13Q12 17 9 13ZM5 11V13Q12 23 19 13V11M12 19V22M8 22H16</item>
+<item name="ui_icon_clock">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 6V12L16 15</item>
+<item name="ui_icon_filter">M3 4H21L14 12V20L10 22V12Z</item>
+<item name="ui_icon_more">M4 12H5M11 12H12M18 12H19</item>
+<item name="ui_icon_calc">M4 2H20V22H4ZM7 5H17V9H7ZM7 13H9M15 13H17M7 18H9M15 18H17</item>
+<item name="ui_icon_minus">M5 12H19</item>
+<item name="ui_icon_equal">M5 8H19M5 16H19</item>
+<item name="ui_icon_divide">M4 12H20M12 5V6M12 18V19</item>
+<item name="ui_icon_backspace">M8 4H22V20H8L2 12ZM12 8L18 16M18 8L12 16</item>
+<item name="ui_icon_copy">M8 3H21V17H8ZM3 7V22H17</item>
+<item name="ui_icon_info">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 10V17M12 6V7</item>
+<item name="ui_icon_lock">M5 10H19V21H5ZM8 10V6A4 4 0 0 1 16 6V10M12 14V17</item>
+<item name="ui_icon_food">M4 11H20Q20 20 12 20Q4 20 4 11ZM3 11H21M9 4V7M15 3V7</item>
+<item name="ui_icon_breakfast">M4 13A8 8 0 0 1 20 13M3 17H21M8 21H16M12 2V5M3 5L6 8M21 5L18 8</item>
+<item name="ui_icon_dinner">M3 17H21M5 16A7 7 0 0 1 19 16M12 9V7M9 21H15</item>
+<item name="ui_icon_drink">M6 6H18L16 21H8ZM5 6H19M14 6L16 2M9 11H15</item>
+<item name="ui_icon_fruit">M12 7Q3 2 3 12Q3 22 9 21L12 20L15 21Q21 22 21 12Q21 3 12 7ZM12 7Q10 2 16 2</item>
+<item name="ui_icon_bus">M5 3H19V19H5ZM5 11H19M8 19V22M16 19V22M8 15H9M15 15H16</item>
+<item name="ui_icon_car">M3 11L6 4H18L21 11V19H3ZM3 11H21M6 19V22M18 19V22M6 15H8M16 15H18</item>
+<item name="ui_icon_train">M5 3H19V18H5ZM5 10H19M8 18L4 22M16 18L20 22M8 14H9M15 14H16</item>
+<item name="ui_icon_plane">M2 11L10 9L10 3L12 1L14 3V9L22 11V14L14 13V19L17 21V23L12 21L7 23V21L10 19V13L2 14Z</item>
+<item name="ui_icon_bike">M10 16A4 4 0 1 1 2 16A4 4 0 1 1 10 16M22 16A4 4 0 1 1 14 16A4 4 0 1 1 22 16M6 16L10 7L16 16H6M8 7H12M15 3H18L18 16</item>
+<item name="ui_icon_fuel">M4 3H14V21H4ZM4 9H14M14 12H17V18H21V8L18 5M2 21H16</item>
+<item name="ui_icon_bolt">M13 2L4 14H11L10 22L20 9H13Z</item>
+<item name="ui_icon_shopping">M4 7H20L19 22H5ZM8 8V5A4 4 0 0 1 16 5V8</item>
+<item name="ui_icon_shirt">M8 3L12 6L16 3L22 7L19 12L17 10V22H7V10L5 12L2 7Z</item>
+<item name="ui_icon_gift">M3 8H21V13H3ZM5 13V22H19V13M12 8V22M12 8Q1 8 5 3Q9 0 12 8Q15 0 19 3Q23 8 12 8</item>
+<item name="ui_icon_phone">M7 2H17V22H7ZM7 6H17M11 18H13</item>
+<item name="ui_icon_computer">M3 3H21V16H3ZM12 16V21M7 21H17</item>
+<item name="ui_icon_medical">M4 7H20V22H4ZM8 7V3H16V7M12 11V18M8 14H16</item>
+<item name="ui_icon_bookschool">M4 3H19V21H4ZM4 17H19M8 7H15M8 11H15</item>
+<item name="ui_icon_play">M8 3L21 12L8 21Z</item>
+<item name="ui_icon_pause">M7 4V20M17 4V20</item>
+<item name="ui_icon_music">M9 17V4L21 2V15M9 4V9L21 7M9 18A3 3 0 1 1 3 18A3 3 0 1 1 9 18M21 16A3 3 0 1 1 15 16A3 3 0 1 1 21 16</item>
+<item name="ui_icon_game">M7 7H17Q20 7 21 12L23 20H17L14 16H10L7 20H1L3 12Q4 7 7 7ZM6 10V15M3 13H9M16 11H17M19 14H20</item>
+<item name="ui_icon_leaf">M20 3Q2 2 3 15Q4 23 12 20Q22 17 20 3ZM4 21L16 8</item>
+<item name="ui_icon_baby">M20 12A8 8 0 1 1 4 12A8 8 0 1 1 20 12M9 3Q9 8 14 5M8 11H9M15 11H16M9 16Q12 18 15 16</item>
+<item name="ui_icon_building">M4 21V3H16V21M16 9H21V21M2 21H23M8 7H12M8 11H12M8 15H12</item>
+<item name="ui_icon_water">M12 2Q3 12 3 15A9 9 0 0 0 21 15Q21 12 12 2ZM7 15Q7 19 11 19</item>
+<item name="ui_icon_coins">M3 7Q12 1 21 7Q12 13 3 7ZM3 7V12Q12 18 21 12V7M3 12V17Q12 23 21 17V12</item>
+<item name="ui_icon_network">M3 8Q12 0 21 8M6 12Q12 6 18 12M9 16Q12 13 15 16M12 20V21</item>
+<item name="ui_icon_bell">M5 17V10A7 7 0 0 1 19 10V17L21 19H3ZM10 22H14M12 2V3</item>
+<item name="ui_icon_horn">M3 8H7L20 3V15L7 10H3ZM7 10V21H12L10 12</item>
+<item name="ui_icon_lantern">M8 3H16M12 1V3M7 6Q2 12 7 18H17Q22 12 17 6ZM8 21H16M12 21V24</item>
+<item name="ui_icon_ambulance">M3 7H15V18H3ZM15 10H20L23 15V18H15M8 9V15M5 12H11M9 20A2 2 0 1 1 5 20A2 2 0 1 1 9 20M21 20A2 2 0 1 1 17 20A2 2 0 1 1 21 20</item>
+<item name="ui_icon_washer">M4 2H20V22H4ZM4 7H20M17 14A5 5 0 1 1 7 14A5 5 0 1 1 17 14M7 4H8M11 4H12</item>
+<item name="ui_icon_robot">M5 7H19V20H5ZM8 11H9M15 11H16M8 16H16M12 7V3M3 10V17M21 10V17</item>
+<item name="ui_icon_box">M3 6H21V21H3ZM3 6L7 2H17L21 6M8 11H16</item>
+<item name="ui_icon_arm">M4 21V13L8 4H13V8H10L9 13Q20 8 21 17Q20 22 13 22Z</item>
+<item name="ui_icon_motorbike">M9 17A4 4 0 1 1 1 17A4 4 0 1 1 9 17M23 17A4 4 0 1 1 15 17A4 4 0 1 1 23 17M5 17L10 9H17L19 17M3 9H9M15 4H19L21 9</item>
+<item name="ui_icon_wand">M4 21L17 8L21 12L8 25M8 3V7M6 5H10M18 1V5M16 3H20</item>
+<item name="ui_icon_axe">M5 22L16 3M11 3L19 7Q24 10 20 15L8 8</item>
+<item name="ui_icon_beer">M4 7H16V21H4ZM16 8H21V17H16M4 7Q1 3 5 2Q8 0 11 3Q15 0 17 4V7M8 10V17M12 10V17</item>
+<item name="ui_icon_stroller">M4 3H10Q19 3 20 12H5ZM4 3L2 2M6 13L17 20M18 12L7 20M7 22H8M18 22H19</item>
+<item name="ui_icon_shuttle">M3 3L18 9L21 17Q18 23 13 20ZM3 3L15 16M7 3L19 15M3 7L15 19</item>
+<item name="ui_icon_suitcase">M4 7H20V22H4ZM8 7V3H16V7M8 11V18M16 11V18</item>
+<item name="ui_icon_bread">M5 22V10Q0 8 3 4Q7 0 12 3Q17 0 21 4Q24 8 19 10V22ZM8 17H16</item>
+<item name="ui_icon_balloon">M18 9Q18 17 12 18Q6 17 6 9A6 6 0 1 1 18 9ZM12 18V22L9 24</item>
+<item name="ui_icon_list">M4 3H20V21H4ZM7 7H9M12 7H17M7 12H9M12 12H17M7 17H9M12 17H17</item>
+<item name="ui_icon_grain">M12 23V3M12 10Q3 8 4 3Q11 3 12 10M12 16Q3 14 4 9Q11 9 12 16M12 10Q21 8 20 3Q13 3 12 10M12 16Q21 14 20 9Q13 9 12 16</item>
+<item name="ui_icon_barn">M3 10L12 3L21 10V22H3ZM3 10H21M7 22V14H17V22M7 14L17 22M17 14L7 22</item>
+<item name="ui_icon_oil">M4 3H20M4 21H20M6 3V21M18 3V21M12 7Q7 13 10 15Q16 18 16 13Z</item>
+<item name="ui_icon_sink">M3 13H21V18Q21 22 17 22H7Q3 22 3 18ZM8 13V6Q8 1 14 3V7M16 13V10</item>
+<item name="ui_icon_battery">M6 4H18V22H6ZM10 1H14M10 8H14M10 12H14M10 16H14</item>
+<item name="ui_icon_palm">M12 22V8M3 22H21M12 8Q3 0 2 10Q8 7 12 8Q20 1 22 11Q17 9 12 8M12 8Q15 2 12 1</item>
+<item name="ui_icon_bed">M3 5V21M3 17H21V21M3 10H8V17M8 9H18Q21 9 21 12V17</item>
+<item name="ui_icon_binocular">M4 3H9V10H4ZM15 3H20V10H15ZM2 10H10V22H2ZM14 10H22V22H14ZM10 12H14</item>
+<item name="ui_icon_brush">M5 2H19V9H5ZM9 9V14H15V9M12 14V23</item>
+<item name="ui_icon_bottle">M9 2H15M12 2V6M7 6H17V22H7ZM7 13H17</item>
+<item name="ui_icon_bow">M4 3Q22 12 4 21M4 3L10 12L4 21M3 12H22M18 8L22 12L18 16</item>
+<item name="ui_icon_bowl">M3 11H21Q20 22 12 22Q4 22 3 11ZM16 11L20 3</item>
+<item name="ui_icon_ball">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M9 3Q18 12 9 21M3 12H21</item>
+<item name="ui_icon_spoon">M14 11L5 22M20 4Q24 8 18 12Q13 15 11 11Q8 7 15 3Q18 1 20 4</item>
+<item name="ui_icon_boxing">M3 7Q4 2 9 3H17Q21 3 21 7V14L18 17V22H7V17Q3 15 3 11ZM7 17H18</item>
+<item name="ui_icon_moon">M16 2A10 10 0 1 0 22 18A10 10 0 0 1 16 2</item>
+<item name="ui_icon_broom">M13 11L21 2M12 10L19 17L14 23L2 12L7 6ZM6 12L14 20</item>
+<item name="ui_icon_cup">M4 5H17V16Q15 21 10 21Q5 21 4 16ZM17 7H21V14H17M2 23H20</item>
+<item name="ui_icon_cake">M3 12H21V22H3ZM3 16Q6 12 9 16Q12 20 15 16Q18 12 21 16M12 12V6M12 2Q7 7 12 7Q17 7 12 2</item>
+<item name="ui_icon_aperture">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M8 4L15 16M3 12H17M8 20L15 8M16 4L9 16M21 12H7M16 20L9 8</item>
+<item name="ui_icon_candy">M7 7Q12 2 17 7Q22 12 17 17Q12 22 7 17Q2 12 7 7ZM7 7L2 3V9ZM17 17L22 21V15Z</item>
+<item name="ui_icon_cat">M4 7V2L9 6H15L20 2V14Q19 22 12 22Q5 22 4 14ZM8 12H9M15 12H16M10 17H14</item>
+<item name="ui_icon_chess">M6 21H18M4 18L9 7H15L20 18ZM12 1V6M9 4H15</item>
+<item name="ui_icon_chat">M3 3H21V17H9L3 22ZM7 8H17M7 12H14</item>
+<item name="ui_icon_church">M3 22V12L12 5L21 12V22ZM9 22V16H15V22M12 1V7M9 3H15</item>
+<item name="ui_icon_code">M3 3H21V21H3ZM9 7L5 12L9 17M15 7L19 12L15 17</item>
+<item name="ui_icon_coffin">M8 2H16L20 8L16 22H8L4 8ZM12 5V14M9 8H15</item>
+<item name="ui_icon_compass">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M16 6L14 14L6 18L10 10Z</item>
+<item name="ui_icon_curtain">M3 2H21M4 3V22Q11 17 10 3M20 3V22Q13 17 14 3</item>
+<item name="ui_icon_lamp">M4 22H19M10 22V16L4 8L13 2M13 2L20 9L11 11ZM15 14L18 17</item>
+<item name="ui_icon_vinyl">M20 9A8 8 0 1 1 4 9A8 8 0 1 1 20 9M13 9A1 1 0 1 1 11 9A1 1 0 1 1 13 9M3 19H21V23H3Z</item>
+<item name="ui_icon_fish">M4 12Q12 1 21 12Q12 23 4 12ZM4 12L1 7V17ZM16 10H17</item>
+<item name="ui_icon_egg">M12 2Q22 13 20 18Q18 23 12 23Q6 23 4 18Q2 13 12 2</item>
+<item name="ui_icon_globe">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 3Q3 12 12 21Q21 12 12 3M3 12H21</item>
+<item name="ui_icon_mail">M3 4H21V20H3ZM3 6L12 13L21 6</item>
+<item name="ui_icon_fan">M12 12Q3 12 4 6Q7 0 12 6ZM12 12Q12 3 18 4Q24 7 18 12ZM12 12Q21 12 20 18Q17 24 12 18ZM12 12Q12 21 6 20Q0 17 6 12Z</item>
+<item name="ui_icon_flag">M5 23V2M5 3Q9 0 14 3Q18 6 22 3V14Q18 17 14 14Q9 11 5 14</item>
+<item name="ui_icon_flower">M15 12Q23 6 17 3Q11 0 12 9Q6 1 3 7Q0 13 9 12Q1 18 7 21Q13 24 12 15Q18 23 21 17Q24 11 15 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12</item>
+<item name="ui_icon_tree">M12 2L4 12H8L2 20H22L16 12H20ZM12 20V24</item>
+<item name="ui_icon_fridge">M5 2H19V22H5ZM5 10H19M8 5V7M8 14V17</item>
+<item name="ui_icon_lemon">M5 19Q-1 10 8 5Q18 -1 21 8Q26 16 16 21Q8 25 5 19ZM16 21L9 7</item>
+<item name="ui_icon_grapes">M9 6A3 3 0 1 1 3 6A3 3 0 1 1 9 6M16 6A3 3 0 1 1 10 6A3 3 0 1 1 16 6M13 13A3 3 0 1 1 7 13A3 3 0 1 1 13 13M19 13A3 3 0 1 1 13 13A3 3 0 1 1 19 13M16 20A3 3 0 1 1 10 20A3 3 0 1 1 16 20M13 3L16 1</item>
+<item name="ui_icon_watermelon">M3 3L21 21Q3 28 1 9ZM6 6L18 18Q7 22 4 11M8 10H9M11 14H12</item>
+<item name="ui_icon_burger">M3 9Q12 -3 21 9ZM2 13H22M3 17H21V22H3M7 5H8M14 5H15</item>
+<item name="ui_icon_tools">M3 3L8 5L9 10L22 21M21 3L18 6V10L4 23M3 3L3 8L7 11M21 3H16L13 7</item>
+<item name="ui_icon_key">M14 8A6 6 0 1 1 2 8A6 6 0 1 1 14 8M12 12L22 22M17 17L20 14M20 20L23 17</item>
+<item name="ui_icon_shoe">M3 14L9 12L11 5H15L17 12L22 15V21H3ZM3 17H22M13 9H17</item>
+<item name="ui_icon_cutlery">M5 2V9Q8 13 11 9V2M8 2V23M18 2V23M18 2Q12 7 18 12</item>
+<item name="ui_icon_sprout">M12 23V12Q1 12 3 3Q12 3 12 12Q12 1 22 2Q22 12 12 12M3 23H21</item>
+<item name="ui_icon_umbrella">M2 11Q12 -5 22 11ZM12 11V20Q12 24 7 22V20</item>
+<item name="ui_icon_watch">M8 2H16L17 7V17L16 22H8L7 17V7ZM12 8V12L15 14</item>
+<item name="ui_icon_sun">M17 12A5 5 0 1 1 7 12A5 5 0 1 1 17 12M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4</item>
+<item name="ui_icon_tie">M8 2H16L14 7L17 19L12 23L7 19L10 7ZM10 7H14</item>
+<item name="ui_icon_stool">M5 4H19L21 9H3ZM6 9L3 23M18 9L21 23M5 16H19</item>
+<item name="ui_icon_hanger">M9 6Q9 1 13 2Q18 4 12 9V12L2 20H22L12 12</item>
+<item name="ui_icon_telescope">M3 11L17 4L21 12L7 18ZM11 17L8 24M14 16L18 24M17 4L19 3L23 11L21 12</item>
+<item name="ui_icon_bear">M6 7A3 3 0 1 1 10 3M14 3A3 3 0 1 1 18 7M5 9H19V19L16 22H8L5 19ZM8 12H9M15 12H16M10 17H14</item>
+<item name="ui_icon_racket">M20 9Q20 17 13 17Q6 17 6 9Q6 1 13 1Q20 1 20 9ZM9 15L1 23M8 7H18M8 11H18M12 3V15</item>
+<item name="ui_icon_diaper">M3 4H21V12Q21 23 12 23Q3 23 3 12ZM3 9H21M3 13Q10 13 10 22M21 13Q14 13 14 22</item>
+<item name="ui_icon_hat">M2 17Q12 23 22 17L18 12H6ZM6 12L8 3H16L18 12M7 9H17</item>
+<item name="ui_icon_pin">M19 9Q19 16 12 22Q5 16 5 9A7 7 0 1 1 19 9ZM15 9A3 3 0 1 1 9 9A3 3 0 1 1 15 9</item>
+<item name="ui_icon_film">M3 5H21V20H3ZM3 9H21M7 5V9M12 5V9M17 5V9M9 12L15 15L9 18Z</item>
+<item name="ui_icon_scroll">M5 3H19Q23 3 21 7H17V20Q17 24 12 22H3V18H13V3M5 3Q1 3 3 7H9</item>
+<item name="ui_icon_swim">M8 5A2 2 0 1 1 4 5A2 2 0 1 1 8 5M5 12L12 8L18 12L21 7M2 17Q5 14 8 17Q11 20 14 17Q17 14 22 17M2 22Q5 19 8 22Q11 25 14 22Q17 19 22 22</item>
+<item name="ui_icon_wardrobe">M3 2H21V22H3ZM12 2V22M8 10V15M16 10V15</item>
+<item name="ui_icon_usb">M5 11L14 2L22 10L13 19Q7 25 2 20Q-2 16 5 11ZM14 2L22 10M14 7L16 9M17 10L19 12</item>
+<item name="ui_icon_sock">M9 2H19V14L11 23H5Q0 21 3 18L9 12ZM9 7H19</item>
+<item name="ui_icon_trophy">M6 2H18V11Q18 17 12 17Q6 17 6 11ZM6 4H2V9L6 12M18 4H22V9L18 12M12 17V22M7 22H17</item>
+<item name="ui_icon_share">M8 7L17 3M8 17L17 21M7 9A3 3 0 1 1 7 15A3 3 0 1 1 7 9M22 3A3 3 0 1 1 16 3A3 3 0 1 1 22 3M22 21A3 3 0 1 1 16 21A3 3 0 1 1 22 21</item>
+<item name="ui_icon_folder">M3 5H9L12 8H21V21H3Z</item>
+<item name="ui_icon_scan">M3 8V3H8M16 3H21V8M3 16V21H8M16 21H21V16M6 12H18M8 8H16M8 16H16</item>
+<item name="ui_icon_fontplus">M2 20L8 3L14 20M5 13H11M19 7V17M15 12H23</item>
+<item name="ui_icon_fontminus">M2 20L8 3L14 20M5 13H11M16 12H23</item>
+<item name="ui_icon_help">M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M8 8Q8 3 14 6Q18 9 12 12V14M12 17V18</item>
+</style>
+<style name="UiIcons.Grid" parent="">
+<item name="ui_icon_weight">1.9</item>
+<item name="ui_icon_cap">square</item>
+<item name="ui_icon_join">miter</item>
+<item name="ui_icon_home">M4 10L12 4L20 10V20H14V14H10V20H4ZM8 9H16</item>
+<item name="ui_icon_wallet">M4 5H18V9H21V20H4ZM14 11H21V16H14ZM7 8H11</item>
+<item name="ui_icon_bill">M5 3H19V21H5ZM8 7H16M8 11H16M8 15H12M15 15H16</item>
+<item name="ui_icon_chart">M4 20V12H8V20ZM10 20V4H14V20ZM16 20V8H20V20Z</item>
+<item name="ui_icon_pie">M3 12A9 9 0 0 0 12 21V12ZM3 9H12V3A9 9 0 0 0 3 9M15 3V21A9 9 0 0 0 15 3</item>
+<item name="ui_icon_add">M5 9H9V5H15V9H19V15H15V19H9V15H5Z</item>
+<item name="ui_icon_back">M14 4L6 12L14 20M7 12H21</item>
+<item name="ui_icon_right">M10 4L18 12L10 20M3 12H17</item>
+<item name="ui_icon_down">M4 7L12 15L20 7M8 18H16</item>
+<item name="ui_icon_up">M4 17L12 9L20 17M8 6H16</item>
+<item name="ui_icon_search">M4 4H15V15H4ZM15 15L21 21M7 7H12</item>
+<item name="ui_icon_menu">M3 4H8V9H3ZM11 5H21M3 15H8V20H3ZM11 16H21</item>
+<item name="ui_icon_settings">M3 5H21V9H3ZM3 15H21V19H3ZM8 3V11M16 13V21</item>
+<item name="ui_icon_book">M3 4H11V20H3ZM14 4H21V20H14ZM6 8H8M17 8H19</item>
+<item name="ui_icon_store">M3 3H21V9H3ZM5 12H19V21H5ZM9 15H15V21M7 3V9M17 3V9</item>
+<item name="ui_icon_calendar">M3 5H21V21H3ZM3 10H21M8 3V7M16 3V7M7 14H11V18H7Z</item>
+<item name="ui_icon_tag">M3 4H12L21 13L13 21L3 11ZM6 7H9V10H6Z</item>
+<item name="ui_icon_person">M8 3H16V10H8ZM4 15L8 12H16L20 15V21H4Z</item>
+<item name="ui_icon_cash">M3 5H21V19H3ZM9 9H15V15H9ZM3 9H6M18 15H21</item>
+<item name="ui_icon_card">M3 4H21V20H3ZM3 8H21V12H3ZM7 16H11</item>
+<item name="ui_icon_cloud">M3 12L7 8H10V4H17V9H21V19H3ZM8 15H16</item>
+<item name="ui_icon_import">M3 4H8V8H6V20H18V8H16V4H21V22H3M12 2V14M8 10L12 14L16 10</item>
+<item name="ui_icon_export">M3 22V8H8V12H6V20H18V12H16V8H21V22ZM12 16V2M8 6L12 2L16 6</item>
+<item name="ui_icon_save">M3 3H18L21 6V21H3ZM7 3V9H16V3M7 14H17V21H7Z</item>
+<item name="ui_icon_trash">M3 5H21V8H3ZM6 10H18L17 21H7ZM9 2H15M10 12V18M14 12V18</item>
+<item name="ui_icon_edit">M3 21V15L15 3L21 9L9 21ZM12 6L18 12M3 21H21</item>
+<item name="ui_icon_swap">M3 5H17V2L22 7L17 12V9H3M21 19H7V22L2 17L7 12V15H21</item>
+<item name="ui_icon_close">M4 4L20 20M20 4L4 20M3 10V3H10M14 21H21V14</item>
+<item name="ui_icon_check">M3 11L9 17L21 5M3 18V21H21V14</item>
+<item name="ui_icon_eye">M2 12L8 6H16L22 12L16 18H8ZM9 9H15V15H9Z</item>
+<item name="ui_icon_hide">M2 12L8 6H16L22 12L16 18H8M3 3L21 21M10 10H14V14</item>
+<item name="ui_icon_heart">M12 21L3 12V5H9L12 8L15 5H21V12Z</item>
+<item name="ui_icon_star">M12 2L16 8H22L18 14V21L12 18L6 21V14L2 8H8Z</item>
+<item name="ui_icon_camera">M3 7H8V3H16V7H21V21H3ZM8 10H16V18H8ZM18 9H19</item>
+<item name="ui_icon_image">M3 3H21V21H3ZM3 18L10 10L16 16L21 12M15 6H18V9H15Z</item>
+<item name="ui_icon_mic">M8 2H16V14H8ZM4 10V16L8 20H16L20 16V10M12 20V23</item>
+<item name="ui_icon_clock">M3 3H21V21H3ZM12 6V12H17M6 6H7M17 17H18</item>
+<item name="ui_icon_filter">M3 3H21V7L15 13V20L9 22V13L3 7ZM7 7H17</item>
+<item name="ui_icon_more">M3 10H7V14H3ZM10 10H14V14H10ZM17 10H21V14H17Z</item>
+<item name="ui_icon_calc">M3 2H21V22H3ZM6 5H18V10H6ZM7 13V18M5 15H9M13 15H17M13 18H17</item>
+<item name="ui_icon_minus">M4 10H20V14H4Z</item>
+<item name="ui_icon_equal">M4 6H20V10H4ZM4 14H20V18H4Z</item>
+<item name="ui_icon_divide">M4 10H20V14H4ZM10 3H14V7H10ZM10 17H14V21H10Z</item>
+<item name="ui_icon_backspace">M8 3H22V21H8L1 12ZM12 8L18 16M18 8L12 16M7 12H9</item>
+<item name="ui_icon_copy">M8 2H22V17H8ZM2 8H5V21H16V24H2</item>
+<item name="ui_icon_info">M3 3H21V21H3ZM12 10V17M12 6V7</item>
+<item name="ui_icon_lock">M4 9H20V22H4ZM8 9V3H16V9M10 13H14V17H10</item>
+<item name="ui_icon_food">M3 11H21L18 20H6ZM6 8H18M9 2V6M15 3V7</item>
+<item name="ui_icon_breakfast">M4 11L8 7H16L20 11V15H4ZM3 19H21M12 2V5</item>
+<item name="ui_icon_dinner">M3 16L7 9H17L21 16ZM2 20H22M10 5H14</item>
+<item name="ui_icon_drink">M5 5H19L17 21H7ZM5 10H19M14 5V2H19</item>
+<item name="ui_icon_fruit">M4 7H9L12 9L15 7H20V17L16 21H8L4 17ZM12 9V3H17</item>
+<item name="ui_icon_bus">M4 3H20V19H4ZM7 6H17V11H7ZM7 19V22M17 19V22M7 15H9M15 15H17</item>
+<item name="ui_icon_car">M2 11L6 4H18L22 11V20H2ZM6 7H18M6 15H9M15 15H18M6 20V22M18 20V22</item>
+<item name="ui_icon_train">M4 3H20V17L17 20H7L4 17ZM7 6H17V11H7ZM7 20L5 23M17 20L19 23</item>
+<item name="ui_icon_plane">M2 10H10V2H14V10H22V14H14V19L17 21V23H7V21L10 19V14H2Z</item>
+<item name="ui_icon_bike">M2 12H9V20H2ZM15 12H22V20H15ZM6 16L10 6L18 16H6M8 6H12M15 2H18V16</item>
+<item name="ui_icon_fuel">M3 2H15V22H3ZM6 5H12V10H6ZM15 13H18V19H21V7L18 4</item>
+<item name="ui_icon_bolt">M11 2H17L13 9H21L9 23L11 14H3Z</item>
+<item name="ui_icon_shopping">M3 7H21V21H3ZM7 7V3H17V7M7 11V13M17 11V13</item>
+<item name="ui_icon_shirt">M7 3H10L12 6L14 3H17L22 8L18 12V22H6V12L2 8ZM9 18H15</item>
+<item name="ui_icon_gift">M2 8H22V13H2ZM4 13V22H20V13M10 8V22H14V8M12 8L6 2H3V6ZM12 8L18 2H21V6Z</item>
+<item name="ui_icon_phone">M6 2H18V22H6ZM9 5H15V17H9ZM11 20H13</item>
+<item name="ui_icon_computer">M2 3H22V17H2ZM5 6H19V14H5ZM10 17V21H14V17M6 22H18</item>
+<item name="ui_icon_medical">M3 7H21V22H3ZM8 7V2H16V7M9 11H15V13H17V17H15V19H9V17H7V13H9Z</item>
+<item name="ui_icon_bookschool">M3 2H20V22H3ZM7 2V17H20M10 6H16M10 10H16M7 20H16</item>
+<item name="ui_icon_play">M5 3H8L21 12L8 21H5ZM10 8V16L16 12Z</item>
+<item name="ui_icon_pause">M4 3H9V21H4ZM15 3H20V21H15Z</item>
+<item name="ui_icon_music">M8 3H21V16H16V20H21V3M8 3V18H3V22H8M8 8H21</item>
+<item name="ui_icon_game">M4 6H20L23 21H17L14 17H10L7 21H1ZM7 9V15M4 12H10M16 10H18M18 14H20</item>
+<item name="ui_icon_leaf">M20 2H9L3 8V18L7 22H14L20 16ZM4 21L16 7</item>
+<item name="ui_icon_baby">M6 4H18L22 10V17L17 22H7L2 17V10ZM8 11H10M14 11H16M9 17H15M10 4V7H14</item>
+<item name="ui_icon_building">M3 2H17V22H3ZM17 8H22V22H17M7 6H10M7 10H10M7 14H10M12 18V22</item>
+<item name="ui_icon_water">M12 2L3 13V18L7 22H17L21 18V13ZM7 15V18H11</item>
+<item name="ui_icon_coins">M3 4H21V10H3ZM3 10V16H21V10M3 16V22H21V16M7 4V10M16 10V16M7 16V22</item>
+<item name="ui_icon_network">M2 7L7 3H17L22 7M6 12L9 9H15L18 12M10 17L12 15L14 17M12 21V22</item>
+<item name="ui_icon_bell">M4 8L8 3H16L20 8V17L22 20H2L4 17ZM9 23H15</item>
+<item name="ui_icon_horn">M3 7H8L21 2V16L8 11H3ZM8 12H12V21H8</item>
+<item name="ui_icon_lantern">M7 5H17L21 10V15L17 19H7L3 15V10ZM8 2H16M8 22H16M12 22V24</item>
+<item name="ui_icon_ambulance">M2 6H15V18H2ZM15 10H20L23 15V18H15M8 9V15M5 12H11M4 18H8V22H4ZM17 18H21V22H17</item>
+<item name="ui_icon_washer">M3 2H21V22H3ZM3 7H21M7 10H17V19H7ZM7 4H9M13 4H17</item>
+<item name="ui_icon_robot">M4 6H20V21H4ZM12 2V6M7 10H10V13H7ZM14 10H17V13H14ZM8 17H16</item>
+<item name="ui_icon_box">M3 3H21V21H3ZM3 8H21M8 12H16V16H8</item>
+<item name="ui_icon_arm">M3 21V12L8 3H14V8H10L9 13H18L22 17L19 22H10Z</item>
+<item name="ui_icon_motorbike">M1 13H9V21H1ZM15 13H23V21H15ZM5 17L10 9H17L19 17M3 9H9M15 4H19V9</item>
+<item name="ui_icon_wand">M3 20L16 7L20 11L7 24ZM6 3H10M8 1V5M18 1V5M16 3H20</item>
+<item name="ui_icon_axe">M5 22L16 3M10 2L21 8V14L17 16L7 8Z</item>
+<item name="ui_icon_beer">M3 6H17V22H3ZM17 8H22V18H17M3 6V2H7L9 4L12 2H17V6M7 10V18M12 10V18</item>
+<item name="ui_icon_stroller">M4 3H10L20 10V13H5ZM4 3H2M6 13L18 21M18 13L7 21M5 21H9M17 21H21</item>
+<item name="ui_icon_shuttle">M2 2L18 8L22 17L18 22L9 18ZM2 2L17 17M7 3L20 16M3 7L16 20</item>
+<item name="ui_icon_suitcase">M3 7H21V22H3ZM8 7V2H16V7M7 7V22M17 7V22</item>
+<item name="ui_icon_bread">M5 22V10L2 8V4L7 2H17L22 4V8L19 10V22ZM8 16H16</item>
+<item name="ui_icon_balloon">M6 3H18L21 8L17 16L12 19L7 16L3 8ZM12 19V22H9V24</item>
+<item name="ui_icon_list">M3 3H21V21H3ZM3 9H21M3 15H21M10 3V21</item>
+<item name="ui_icon_grain">M12 23V2M12 10L4 6V2L12 6L20 2V6ZM12 17L4 13V9L12 13L20 9V13Z</item>
+<item name="ui_icon_barn">M2 10L12 2L22 10V22H2ZM7 22V13H17V22M7 13L17 22M17 13L7 22</item>
+<item name="ui_icon_oil">M4 3H20V21H4ZM4 7H20M4 17H20M12 9L9 13L12 16L15 13Z</item>
+<item name="ui_icon_sink">M2 13H22V19L19 22H5L2 19ZM8 13V3H15V7M17 13V10</item>
+<item name="ui_icon_battery">M5 4H19V22H5ZM9 1H15V4M8 8H16V18H8</item>
+<item name="ui_icon_palm">M12 23V8M3 23H21M12 8L5 3L1 11L9 7M12 8L18 3L23 11L15 7M12 8V1</item>
+<item name="ui_icon_bed">M2 4V22M2 17H22V22M5 8H10V14H5ZM10 9H22V17</item>
+<item name="ui_icon_binocular">M3 2H9V9H3ZM15 2H21V9H15ZM1 9H10V22H1ZM14 9H23V22H14ZM10 11H14</item>
+<item name="ui_icon_brush">M3 2H21V9H3ZM8 9H16V14H8ZM10 14H14V23H10</item>
+<item name="ui_icon_bottle">M8 1H16V5H8ZM6 7H18V22H6ZM6 12H18</item>
+<item name="ui_icon_bow">M4 2L17 12L4 22M4 2L9 12L4 22M2 12H23M19 8L23 12L19 16</item>
+<item name="ui_icon_bowl">M2 11H22L19 21H5ZM15 11L20 2M7 24H17</item>
+<item name="ui_icon_ball">M7 3H17L22 8V17L17 22H7L2 17V8ZM12 3V22M3 12H22</item>
+<item name="ui_icon_spoon">M13 12L4 22M12 3H19L22 6V11L17 14H12L9 11V7Z</item>
+<item name="ui_icon_boxing">M3 6L6 3H18L21 6V14L18 17V22H7V17L3 13ZM7 17H18</item>
+<item name="ui_icon_moon">M14 2H8L2 8V16L8 22H16L22 16L14 17L9 12L10 6Z</item>
+<item name="ui_icon_broom">M13 11L22 2M7 6L20 19L15 24L1 11ZM5 12L14 21M8 9L17 18</item>
+<item name="ui_icon_cup">M3 4H17V17L13 21H7L3 17ZM17 7H22V15H17M2 23H21</item>
+<item name="ui_icon_cake">M3 12H21V22H3ZM3 16L6 14L10 17L14 14L18 17L21 15M10 6H14V12M12 1V3</item>
+<item name="ui_icon_aperture">M7 3H17L22 8V17L17 22H7L2 17V8ZM7 3L17 17M22 8H7M17 22L7 7M2 17H17</item>
+<item name="ui_icon_candy">M8 5H16L19 8V16L16 19H8L5 16V8ZM5 8L1 3V11ZM19 16L23 21V13Z</item>
+<item name="ui_icon_cat">M3 2L9 6H15L21 2V16L16 22H8L3 16ZM7 12H10M14 12H17M10 17H14</item>
+<item name="ui_icon_chess">M3 21H21V18L15 6H9L3 18ZM12 1V6M8 3H16M7 15H17</item>
+<item name="ui_icon_chat">M2 3H22V17H10L2 23ZM6 7H18M6 12H14</item>
+<item name="ui_icon_church">M2 22V12L12 4L22 12V22ZM8 22V15H16V22M12 0V5M9 2H15</item>
+<item name="ui_icon_code">M2 3H22V21H2ZM8 7L4 12L8 17M16 7L20 12L16 17M13 6L11 18</item>
+<item name="ui_icon_coffin">M7 2H17L21 8L17 23H7L3 8ZM12 5V15M8 9H16</item>
+<item name="ui_icon_compass">M3 3H21V21H3ZM17 6L14 14L6 18L9 10Z</item>
+<item name="ui_icon_curtain">M2 2H22M4 4H10L9 14L4 22ZM14 4H20V22L15 14Z</item>
+<item name="ui_icon_lamp">M4 23H20M10 23V16L3 8L13 1M13 1L21 9L10 12ZM15 14L19 18</item>
+<item name="ui_icon_vinyl">M8 1H16L21 6V13L16 18H8L3 13V6ZM10 7H14V11H10ZM2 20H22V23H2</item>
+<item name="ui_icon_fish">M5 12L10 5H17L23 12L17 19H10ZM5 12L1 7V17ZM17 10H18</item>
+<item name="ui_icon_egg">M12 2L4 12L3 18L7 23H17L21 18L20 12Z</item>
+<item name="ui_icon_globe">M7 3H17L22 8V17L17 22H7L2 17V8ZM12 3V22M3 12H22M5 7H19M5 17H19</item>
+<item name="ui_icon_mail">M2 4H22V20H2ZM2 5L12 13L22 5M2 20L9 12M22 20L15 12</item>
+<item name="ui_icon_fan">M12 12L5 9V3H11ZM12 12L15 5H21V11ZM12 12L19 15V21H13ZM12 12L9 19H3V13Z</item>
+<item name="ui_icon_flag">M4 23V2H13L17 5H22V16H15L11 13H4Z</item>
+<item name="ui_icon_flower">M9 9V2H15V9H22V15H15V22H9V15H2V9ZM9 9H15V15H9</item>
+<item name="ui_icon_tree">M9 2H15L21 10H17L23 20H1L7 10H3ZM10 20H14V24H10</item>
+<item name="ui_icon_fridge">M4 2H20V22H4ZM4 9H20M7 4V7M7 12V17</item>
+<item name="ui_icon_lemon">M3 17V9L9 3H17L23 9V17L17 23H9ZM8 6L20 18</item>
+<item name="ui_icon_grapes">M3 4H9V10H3ZM11 4H17V10H11ZM7 12H13V18H7ZM15 12H21V18H15ZM11 20H17V24H11M13 4L17 1</item>
+<item name="ui_icon_watermelon">M3 3L22 22H12L3 17L1 10ZM7 7L18 18H12L6 14M8 11H9M11 14H12</item>
+<item name="ui_icon_burger">M3 9V6L8 2H16L21 6V9ZM2 13H22M3 17H21V22H3ZM7 5H9M14 5H16</item>
+<item name="ui_icon_tools">M2 2L8 4L10 10L22 22M22 2L18 6V10L4 24M2 2V8L6 10M22 2H16L12 6</item>
+<item name="ui_icon_key">M5 2H11L15 6V12L11 16H5L1 12V6ZM12 13L22 23M17 18L20 15M20 21L23 18</item>
+<item name="ui_icon_shoe">M2 14L8 11L10 4H15L18 12L23 16V21H2ZM2 18H23M12 8H16M11 11H18</item>
+<item name="ui_icon_cutlery">M3 2V10H11V2M7 2V23M18 2V23M18 2L14 10V13H18</item>
+<item name="ui_icon_sprout">M12 23V12L3 11V3H7L12 8L17 2H22V9L17 13H12M3 23H21</item>
+<item name="ui_icon_umbrella">M2 11L6 4H18L22 11ZM12 11V22H7V19</item>
+<item name="ui_icon_watch">M8 1H16V5H19V19H16V23H8V19H5V5H8ZM12 8V12H16</item>
+<item name="ui_icon_sun">M8 7H16L18 10V15L15 18H9L6 15V10ZM12 1V4M12 20V23M1 12H4M20 12H23M3 3L6 6M18 18L21 21M3 21L6 18M18 6L21 3</item>
+<item name="ui_icon_tie">M7 1H17L14 7L17 19L12 24L7 19L10 7ZM10 7H14</item>
+<item name="ui_icon_stool">M4 3H20V9H4ZM7 9L3 23M17 9L21 23M5 17H19</item>
+<item name="ui_icon_hanger">M8 6V2H16V7L12 10V13L2 21H22L12 13</item>
+<item name="ui_icon_telescope">M2 11L17 3L22 12L7 20ZM10 18L7 24M14 16L19 24M17 3L20 2L24 10L22 12</item>
+<item name="ui_icon_bear">M3 2H9V8H3ZM15 2H21V8H15ZM5 7H19V19L16 22H8L5 19ZM8 12H10M14 12H16M10 17H14</item>
+<item name="ui_icon_racket">M9 1H17L21 5V13L17 17H9L5 13V5ZM9 16L1 24M10 4V14M15 4V14M8 7H18M8 11H18</item>
+<item name="ui_icon_diaper">M2 3H22V14L17 23H7L2 14ZM2 8H22M2 13L10 18V23M22 13L14 18V23</item>
+<item name="ui_icon_hat">M2 17L6 12L8 3H16L18 12L22 17L18 21H6ZM6 12H18</item>
+<item name="ui_icon_pin">M7 2H17L21 6V12L12 23L3 12V6ZM9 7H15V13H9</item>
+<item name="ui_icon_film">M2 4H22V21H2ZM2 9H22M6 4V9M12 4V9M18 4V9M9 12L16 15L9 18Z</item>
+<item name="ui_icon_scroll">M4 2H20V7H16V22H3V17H12V2M4 2V7H9M3 17V22H12</item>
+<item name="ui_icon_swim">M4 2H9V7H4ZM3 13L11 8L18 12L22 7M2 17L6 15L10 18L14 15L18 18L22 16M2 22L6 20L10 23L14 20L18 23L22 21</item>
+<item name="ui_icon_wardrobe">M2 2H22V22H2ZM12 2V22M7 9H9V15H7ZM15 9H17V15H15</item>
+<item name="ui_icon_usb">M4 11L14 1L23 10L13 20L7 23L1 17ZM10 5L19 14M14 6L17 9M18 10L20 12</item>
+<item name="ui_icon_sock">M8 1H20V15L11 24H3L1 19L8 12ZM8 7H20</item>
+<item name="ui_icon_trophy">M5 2H19V11L15 17H9L5 11ZM5 4H1V10L6 13M19 4H23V10L18 13M10 17V22H14V17M6 23H18</item>
+<item name="ui_icon_share">M2 9H8V15H2ZM16 1H22V7H16ZM16 17H22V23H16ZM8 10L16 5M8 14L16 19</item>
+<item name="ui_icon_folder">M2 4H9L12 7H22V21H2ZM2 11H22</item>
+<item name="ui_icon_scan">M2 8V2H8M16 2H22V8M2 16V22H8M16 22H22V16M7 7H17V17H7ZM2 12H22</item>
+<item name="ui_icon_fontplus">M2 21L7 3H10L15 21M5 14H12M19 6V18M15 12H23</item>
+<item name="ui_icon_fontminus">M2 21L7 3H10L15 21M5 14H12M16 11H23V13H16</item>
+<item name="ui_icon_help">M3 3H21V21H3ZM8 8V6H16V10L12 13V15M12 18V19</item>
+</style>
+<style name="UiIcons.Rail" parent="">
+<item name="ui_icon_weight">1.25</item>
+<item name="ui_icon_cap">butt</item>
+<item name="ui_icon_join">miter</item>
+<item name="ui_icon_home">M3 8H21M5 8V21H19V8M8 5H16M9 21V14H15V21</item>
+<item name="ui_icon_wallet">M3 5H19V21H3ZM3 9H19M14 12H21V17H14M17 14V15</item>
+<item name="ui_icon_bill">M4 3H20V21H4ZM8 3V21M11 7H17M11 11H17M11 15H17M11 18H14</item>
+<item name="ui_icon_chart">M3 3V21H21M6 16L11 11L15 13L21 5M6 7H10</item>
+<item name="ui_icon_pie">M4 4H20V20H4ZM4 12H12V4M12 12L20 20M12 12L20 4</item>
+<item name="ui_icon_add">M3 12H21M12 3V21M3 3H6M18 21H21</item>
+<item name="ui_icon_back">M12 5L5 12L12 19M5 12H20M20 8V16</item>
+<item name="ui_icon_right">M12 5L19 12L12 19M4 12H19M4 8V16</item>
+<item name="ui_icon_down">M4 9H20L12 17ZM12 3V9</item>
+<item name="ui_icon_up">M4 15H20L12 7ZM12 15V21</item>
+<item name="ui_icon_search">M3 3H16V16H3ZM16 16L21 21M7 7H12M7 11H10</item>
+<item name="ui_icon_menu">M3 5H21M3 12H21M3 19H21M7 5V19</item>
+<item name="ui_icon_settings">M4 4H20V20H4ZM4 9H20M9 4V20M13 13H17M15 11V17</item>
+<item name="ui_icon_book">M5 3H20V21H5ZM8 3V21M3 6H6M3 11H6M3 16H6M11 7H17M11 11H17</item>
+<item name="ui_icon_store">M3 5H21V10H3ZM5 10V21H19V10M8 14H16M12 14V21M3 3H21</item>
+<item name="ui_icon_calendar">M4 3H20V21H4ZM4 8H20M9 8V21M14 8V21M4 13H20M4 17H20</item>
+<item name="ui_icon_tag">M3 3H12L21 12L12 21L3 12ZM7 7L17 17M6 6H8</item>
+<item name="ui_icon_person">M8 3H16V10H8ZM4 21V16L12 12L20 16V21M8 17V21M16 17V21</item>
+<item name="ui_icon_cash">M2 6H22V18H2ZM7 6V18M17 6V18M10 10H14M12 8V16M10 14H14</item>
+<item name="ui_icon_card">M2 5H22V19H2ZM2 10H22M6 14H10M14 14H18M6 17H10</item>
+<item name="ui_icon_cloud">M3 18V10H7V5H16V9H21V18ZM7 21H17M11 10V16M8 13H14</item>
+<item name="ui_icon_import">M3 3H8M16 3H21V21H3V3M12 1V15M8 11L12 15L16 11M7 18H17</item>
+<item name="ui_icon_export">M3 10V21H21V10M7 18H17M12 16V2M8 6L12 2L16 6</item>
+<item name="ui_icon_save">M3 3H17L21 7V21H3ZM6 3V9H16V3M7 21V14H17V21M10 17H14</item>
+<item name="ui_icon_trash">M3 6H21M8 3H16M5 6V21H19V6M9 10V18M15 10V18M3 21H21</item>
+<item name="ui_icon_edit">M3 21H21M5 17L16 3L21 7L10 21M14 6L19 10</item>
+<item name="ui_icon_swap">M3 7H21M17 3L21 7L17 11M21 17H3M7 13L3 17L7 21</item>
+<item name="ui_icon_close">M4 4H20V20H4ZM8 8L16 16M16 8L8 16</item>
+<item name="ui_icon_check">M3 3H21V21H3ZM6 12L10 16L18 7</item>
+<item name="ui_icon_eye">M2 12L12 4L22 12L12 20ZM12 8V16M8 12H16</item>
+<item name="ui_icon_hide">M2 12L12 4L22 12L12 20M3 3L21 21M3 21L21 3</item>
+<item name="ui_icon_heart">M12 21L3 12V4H9L12 7L15 4H21V12M6 7V10L12 16</item>
+<item name="ui_icon_star">M12 2L16 8L22 12L16 16L12 22L8 16L2 12L8 8ZM12 7V17M7 12H17</item>
+<item name="ui_icon_camera">M2 7H22V21H2ZM7 7V3H17V7M7 10H17V18H7M10 10V18</item>
+<item name="ui_icon_image">M3 3H21V21H3ZM3 17L9 11L15 17L18 14L21 17M7 7H10M8 6V9</item>
+<item name="ui_icon_mic">M9 2H15V14H9ZM5 11V17H19V11M12 17V22M7 22H17M9 6H15</item>
+<item name="ui_icon_clock">M4 4H20V20H4ZM12 4V6M4 12H6M18 12H20M12 18V20M12 8V12L16 15</item>
+<item name="ui_icon_filter">M3 4H21M5 8H19M8 12H16M11 16H13M12 16V21</item>
+<item name="ui_icon_more">M4 7H20M4 12H20M4 17H20</item>
+<item name="ui_icon_calc">M4 2H20V22H4ZM4 8H20M12 8V22M7 13H9M8 12V14M15 13H17M7 18H9M15 18H17</item>
+<item name="ui_icon_minus">M3 12H21M3 9V15M21 9V15</item>
+<item name="ui_icon_equal">M3 8H21M3 16H21M3 5V19M21 5V19</item>
+<item name="ui_icon_divide">M3 12H21M12 3V7M12 17V21</item>
+<item name="ui_icon_backspace">M8 4H22V20H8L2 12ZM11 8L18 16M18 8L11 16M2 12H6</item>
+<item name="ui_icon_copy">M8 3H21V17H8ZM3 7V22H17M11 7H18M11 11H18</item>
+<item name="ui_icon_info">M3 3H21V21H3ZM9 10H13V17M10 17H16M12 6V7</item>
+<item name="ui_icon_lock">M4 10H20V21H4ZM8 10V3H16V10M12 13V18M9 15H15</item>
+<item name="ui_icon_food">M3 11H21L18 20H6ZM5 15H19M8 4V8M12 2V7M16 3V8</item>
+<item name="ui_icon_breakfast">M3 17H21M5 13L8 7H16L19 13M5 13H19M12 2V5M3 7L5 9M21 7L19 9</item>
+<item name="ui_icon_dinner">M3 17H21M5 17V13L8 9H16L19 13V17M12 9V5M9 21H15</item>
+<item name="ui_icon_drink">M6 5H18L16 21H8ZM9 5V21M15 5L18 2M5 9H19</item>
+<item name="ui_icon_fruit">M4 7H9L12 10L15 7H20V17L16 21H8L4 17ZM12 10V3M12 3H17M7 11V16</item>
+<item name="ui_icon_bus">M4 3H20V19H4ZM4 11H20M12 3V11M7 19V22M17 19V22M7 15H9M15 15H17</item>
+<item name="ui_icon_car">M3 11L7 4H17L21 11V20H3ZM3 11H21M12 4V11M5 15H9M15 15H19M6 20V22M18 20V22</item>
+<item name="ui_icon_train">M5 2H19V18H5ZM5 10H19M12 2V10M8 18L4 23M16 18L20 23M7 21H17</item>
+<item name="ui_icon_plane">M12 2V21M2 13L12 8L22 13M6 21L12 18L18 21M10 8V3H14V8</item>
+<item name="ui_icon_bike">M2 12H9V20H2ZM15 12H22V20H15ZM5 16L10 6L18 16H5M8 6H12M15 2H18V16</item>
+<item name="ui_icon_fuel">M4 2H14V21H4ZM4 9H14M14 13H18V19H21V8L18 5M2 21H16M7 14H11</item>
+<item name="ui_icon_bolt">M14 2L5 13H12L10 22L20 10H13ZM3 4H7M18 20H22</item>
+<item name="ui_icon_shopping">M4 7H20V21H4ZM8 7V3H16V7M4 12H20M9 12V21M15 12V21</item>
+<item name="ui_icon_shirt">M8 3L12 7L16 3L22 8L18 12V22H6V12L2 8ZM12 7V22M9 12H10</item>
+<item name="ui_icon_gift">M3 8H21V13H3ZM5 13V22H19V13M12 8V22M12 8L6 2H3V5ZM12 8L18 2H21V5M3 11H21</item>
+<item name="ui_icon_phone">M7 2H17V22H7ZM7 6H17M7 18H17M11 20H13</item>
+<item name="ui_icon_computer">M2 3H22V17H2ZM2 13H22M9 17V21M15 17V21M5 21H19</item>
+<item name="ui_icon_medical">M3 7H21V22H3ZM8 7V3H16V7M12 11V18M8 14H16M3 19H21</item>
+<item name="ui_icon_bookschool">M4 2H20V22H4ZM8 2V22M11 6H17M11 10H17M11 14H17M4 18H20</item>
+<item name="ui_icon_play">M5 3V21L21 12ZM3 3V21M9 8V16</item>
+<item name="ui_icon_pause">M5 3H9V21H5ZM15 3H19V21H15M3 23H21</item>
+<item name="ui_icon_music">M8 3H21V17H16V21H21M8 3V18H3V22H8M8 7H21</item>
+<item name="ui_icon_game">M4 6H20L22 21H17L14 17H10L7 21H2ZM7 9V15M4 12H10M16 10H18M18 14H20M10 3H14</item>
+<item name="ui_icon_leaf">M20 3H10L3 10V18L7 22H14L20 16ZM4 21L17 6M10 15V8M10 15H17</item>
+<item name="ui_icon_baby">M6 4H18L21 9V18L17 22H7L3 18V9ZM8 11H10M14 11H16M9 17H15M9 4V7H13</item>
+<item name="ui_icon_building">M3 2H17V22H3ZM7 2V22M3 7H17M3 12H17M3 17H17M17 8H22V22</item>
+<item name="ui_icon_water">M12 2L3 13V18L7 22H17L21 18V13ZM3 15H21M7 18H17</item>
+<item name="ui_icon_coins">M3 5H21V21H3ZM3 10H21M3 15H21M8 5V10M16 10V15M8 15V21</item>
+<item name="ui_icon_network">M3 4H21V20H3ZM6 8H18M8 12H16M11 16H13</item>
+<item name="ui_icon_bell">M5 8L8 4H16L19 8V17L21 20H3L5 17ZM12 1V4M9 23H15M5 16H19</item>
+<item name="ui_icon_horn">M3 7H8L21 2V16L8 11H3ZM8 12V21H12V14M17 5V13</item>
+<item name="ui_icon_lantern">M7 5H17L21 10V15L17 19H7L3 15V10ZM8 2H16M8 22H16M12 22V24M3 23H9M15 23H21</item>
+<item name="ui_icon_ambulance">M2 6H15V18H2ZM15 10H20L23 15V18H15M8 9V15M5 12H11M4 18H8V22H4ZM17 18H21V22H17M3 23H9M15 23H21</item>
+<item name="ui_icon_washer">M3 2H21V22H3ZM3 7H21M7 10H17V19H7ZM7 4H9M13 4H17M3 23H9M15 23H21</item>
+<item name="ui_icon_robot">M4 6H20V21H4ZM12 2V6M7 10H10V13H7ZM14 10H17V13H14ZM8 17H16M3 23H9M15 23H21</item>
+<item name="ui_icon_box">M3 3H21V21H3ZM3 8H21M8 3V8M16 3V8M8 12H16</item>
+<item name="ui_icon_arm">M3 21V12L8 3H14V8H10L9 13H18L22 17L19 22H10ZM3 23H9M15 23H21</item>
+<item name="ui_icon_motorbike">M1 13H9V21H1ZM15 13H23V21H15ZM5 17L10 9H17L19 17M3 9H9M15 4H19V9M3 23H9M15 23H21</item>
+<item name="ui_icon_wand">M3 20L16 7L20 11L7 24ZM6 3H10M8 1V5M18 1V5M16 3H20M3 23H9M15 23H21</item>
+<item name="ui_icon_axe">M5 22L16 3M10 2L21 8V14L17 16L7 8ZM3 23H9M15 23H21</item>
+<item name="ui_icon_beer">M3 6H17V22H3ZM17 8H22V18H17M3 6V2H7L9 4L12 2H17V6M7 10V18M12 10V18M3 23H9M15 23H21</item>
+<item name="ui_icon_stroller">M4 3H10L20 10V13H5ZM4 3H2M6 13L18 21M18 13L7 21M5 21H9M17 21H21M3 23H9M15 23H21</item>
+<item name="ui_icon_shuttle">M2 2L18 8L22 17L18 22L9 18ZM2 2L17 17M7 3L20 16M3 7L16 20M3 23H9M15 23H21</item>
+<item name="ui_icon_suitcase">M3 7H21V22H3ZM8 7V2H16V7M7 7V22M17 7V22M3 23H9M15 23H21</item>
+<item name="ui_icon_bread">M5 22V10L2 8V4L7 2H17L22 4V8L19 10V22ZM8 16H16M3 23H9M15 23H21</item>
+<item name="ui_icon_balloon">M6 3H18L21 8L17 16L12 19L7 16L3 8ZM12 19V22H9V24M3 23H9M15 23H21</item>
+<item name="ui_icon_list">M3 3H21V21H3ZM3 9H21M3 15H21M10 3V21M3 23H9M15 23H21</item>
+<item name="ui_icon_grain">M12 23V2M12 10L4 6V2L12 6L20 2V6ZM12 17L4 13V9L12 13L20 9V13ZM3 23H9M15 23H21</item>
+<item name="ui_icon_barn">M2 10L12 2L22 10V22H2ZM7 22V13H17V22M7 13L17 22M17 13L7 22M3 23H9M15 23H21</item>
+<item name="ui_icon_oil">M4 3H20V21H4ZM4 7H20M4 17H20M12 9L9 13L12 16L15 13ZM3 23H9M15 23H21</item>
+<item name="ui_icon_sink">M2 13H22V19L19 22H5L2 19ZM8 13V3H15V7M17 13V10M3 23H9M15 23H21</item>
+<item name="ui_icon_battery">M5 4H19V22H5ZM9 1H15V4M8 8H16V18H8M3 23H9M15 23H21</item>
+<item name="ui_icon_palm">M12 23V8M3 23H21M12 8L5 3L1 11L9 7M12 8L18 3L23 11L15 7M12 8V1M3 23H9M15 23H21</item>
+<item name="ui_icon_bed">M2 4V22M2 17H22V22M5 8H10V14H5ZM10 9H22V17M3 23H9M15 23H21</item>
+<item name="ui_icon_binocular">M3 2H9V9H3ZM15 2H21V9H15ZM1 9H10V22H1ZM14 9H23V22H14ZM10 11H14M3 23H9M15 23H21</item>
+<item name="ui_icon_brush">M3 2H21V9H3ZM8 9H16V14H8ZM10 14H14V23H10M3 23H9M15 23H21</item>
+<item name="ui_icon_bottle">M8 1H16V5H8ZM6 7H18V22H6ZM6 12H18M3 23H9M15 23H21</item>
+<item name="ui_icon_bow">M4 2L17 12L4 22M4 2L9 12L4 22M2 12H23M19 8L23 12L19 16M3 23H9M15 23H21</item>
+<item name="ui_icon_bowl">M2 11H22L19 21H5ZM15 11L20 2M7 24H17M3 23H9M15 23H21</item>
+<item name="ui_icon_ball">M7 3H17L22 8V17L17 22H7L2 17V8ZM12 3V22M3 12H22M3 23H9M15 23H21</item>
+<item name="ui_icon_spoon">M13 12L4 22M12 3H19L22 6V11L17 14H12L9 11V7ZM3 23H9M15 23H21</item>
+<item name="ui_icon_boxing">M3 6L6 3H18L21 6V14L18 17V22H7V17L3 13ZM7 17H18M3 23H9M15 23H21</item>
+<item name="ui_icon_moon">M14 2H8L2 8V16L8 22H16L22 16L14 17L9 12L10 6ZM3 23H9M15 23H21</item>
+<item name="ui_icon_broom">M13 11L22 2M7 6L20 19L15 24L1 11ZM5 12L14 21M8 9L17 18M3 23H9M15 23H21</item>
+<item name="ui_icon_cup">M3 4H17V17L13 21H7L3 17ZM17 7H22V15H17M2 23H21M3 23H9M15 23H21</item>
+<item name="ui_icon_cake">M3 12H21V22H3ZM3 16L6 14L10 17L14 14L18 17L21 15M10 6H14V12M12 1V3M3 23H9M15 23H21</item>
+<item name="ui_icon_aperture">M7 3H17L22 8V17L17 22H7L2 17V8ZM7 3L17 17M22 8H7M17 22L7 7M2 17H17M3 23H9M15 23H21</item>
+<item name="ui_icon_candy">M8 5H16L19 8V16L16 19H8L5 16V8ZM5 8L1 3V11ZM19 16L23 21V13ZM3 23H9M15 23H21</item>
+<item name="ui_icon_cat">M3 2L9 6H15L21 2V16L16 22H8L3 16ZM7 12H10M14 12H17M10 17H14M3 23H9M15 23H21</item>
+<item name="ui_icon_chess">M3 21H21V18L15 6H9L3 18ZM12 1V6M8 3H16M7 15H17M3 23H9M15 23H21</item>
+<item name="ui_icon_chat">M2 3H22V17H10L2 23ZM6 7H18M6 12H14M3 23H9M15 23H21</item>
+<item name="ui_icon_church">M2 22V12L12 4L22 12V22ZM8 22V15H16V22M12 0V5M9 2H15M3 23H9M15 23H21</item>
+<item name="ui_icon_code">M2 3H22V21H2ZM8 7L4 12L8 17M16 7L20 12L16 17M13 6L11 18M3 23H9M15 23H21</item>
+<item name="ui_icon_coffin">M7 2H17L21 8L17 23H7L3 8ZM12 5V15M8 9H16M3 23H9M15 23H21</item>
+<item name="ui_icon_compass">M3 3H21V21H3ZM17 6L14 14L6 18L9 10ZM3 23H9M15 23H21</item>
+<item name="ui_icon_curtain">M2 2H22M4 4H10L9 14L4 22ZM14 4H20V22L15 14ZM3 23H9M15 23H21</item>
+<item name="ui_icon_lamp">M4 23H20M10 23V16L3 8L13 1M13 1L21 9L10 12ZM15 14L19 18M3 23H9M15 23H21</item>
+<item name="ui_icon_vinyl">M8 1H16L21 6V13L16 18H8L3 13V6ZM10 7H14V11H10ZM2 20H22V23H2M3 23H9M15 23H21</item>
+<item name="ui_icon_fish">M5 12L10 5H17L23 12L17 19H10ZM5 12L1 7V17ZM17 10H18M3 23H9M15 23H21</item>
+<item name="ui_icon_egg">M12 2L4 12L3 18L7 23H17L21 18L20 12ZM3 23H9M15 23H21</item>
+<item name="ui_icon_globe">M7 3H17L22 8V17L17 22H7L2 17V8ZM12 3V22M3 12H22M5 7H19M5 17H19M3 23H9M15 23H21</item>
+<item name="ui_icon_mail">M2 4H22V20H2ZM2 5L12 13L22 5M2 20L9 12M22 20L15 12M3 23H9M15 23H21</item>
+<item name="ui_icon_fan">M12 12L5 9V3H11ZM12 12L15 5H21V11ZM12 12L19 15V21H13ZM12 12L9 19H3V13ZM3 23H9M15 23H21</item>
+<item name="ui_icon_flag">M4 23V2H13L17 5H22V16H15L11 13H4ZM3 23H9M15 23H21</item>
+<item name="ui_icon_flower">M9 9V2H15V9H22V15H15V22H9V15H2V9ZM9 9H15V15H9M3 23H9M15 23H21</item>
+<item name="ui_icon_tree">M9 2H15L21 10H17L23 20H1L7 10H3ZM10 20H14V24H10M3 23H9M15 23H21</item>
+<item name="ui_icon_fridge">M4 2H20V22H4ZM4 9H20M7 4V7M7 12V17M3 23H9M15 23H21</item>
+<item name="ui_icon_lemon">M3 17V9L9 3H17L23 9V17L17 23H9ZM8 6L20 18M3 23H9M15 23H21</item>
+<item name="ui_icon_grapes">M3 4H9V10H3ZM11 4H17V10H11ZM7 12H13V18H7ZM15 12H21V18H15ZM11 20H17V24H11M13 4L17 1M3 23H9M15 23H21</item>
+<item name="ui_icon_watermelon">M3 3L22 22H12L3 17L1 10ZM7 7L18 18H12L6 14M8 11H9M11 14H12M3 23H9M15 23H21</item>
+<item name="ui_icon_burger">M3 9V6L8 2H16L21 6V9ZM2 13H22M3 17H21V22H3ZM7 5H9M14 5H16M3 23H9M15 23H21</item>
+<item name="ui_icon_tools">M2 2L8 4L10 10L22 22M22 2L18 6V10L4 24M2 2V8L6 10M22 2H16L12 6M3 23H9M15 23H21</item>
+<item name="ui_icon_key">M5 2H11L15 6V12L11 16H5L1 12V6ZM12 13L22 23M17 18L20 15M20 21L23 18M3 23H9M15 23H21</item>
+<item name="ui_icon_shoe">M2 14L8 11L10 4H15L18 12L23 16V21H2ZM2 18H23M12 8H16M11 11H18M3 23H9M15 23H21</item>
+<item name="ui_icon_cutlery">M3 2V10H11V2M7 2V23M18 2V23M18 2L14 10V13H18M3 23H9M15 23H21</item>
+<item name="ui_icon_sprout">M12 23V12L3 11V3H7L12 8L17 2H22V9L17 13H12M3 23H21M3 23H9M15 23H21</item>
+<item name="ui_icon_umbrella">M2 11L6 4H18L22 11ZM12 11V22H7V19M3 23H9M15 23H21</item>
+<item name="ui_icon_watch">M8 1H16V5H19V19H16V23H8V19H5V5H8ZM12 8V12H16M3 23H9M15 23H21</item>
+<item name="ui_icon_sun">M8 7H16L18 10V15L15 18H9L6 15V10ZM12 1V4M12 20V23M1 12H4M20 12H23M3 3L6 6M18 18L21 21M3 21L6 18M18 6L21 3M3 23H9M15 23H21</item>
+<item name="ui_icon_tie">M7 1H17L14 7L17 19L12 24L7 19L10 7ZM10 7H14M3 23H9M15 23H21</item>
+<item name="ui_icon_stool">M4 3H20V9H4ZM7 9L3 23M17 9L21 23M5 17H19M3 23H9M15 23H21</item>
+<item name="ui_icon_hanger">M8 6V2H16V7L12 10V13L2 21H22L12 13M3 23H9M15 23H21</item>
+<item name="ui_icon_telescope">M2 11L17 3L22 12L7 20ZM10 18L7 24M14 16L19 24M17 3L20 2L24 10L22 12M3 23H9M15 23H21</item>
+<item name="ui_icon_bear">M3 2H9V8H3ZM15 2H21V8H15ZM5 7H19V19L16 22H8L5 19ZM8 12H10M14 12H16M10 17H14M3 23H9M15 23H21</item>
+<item name="ui_icon_racket">M9 1H17L21 5V13L17 17H9L5 13V5ZM9 16L1 24M10 4V14M15 4V14M8 7H18M8 11H18M3 23H9M15 23H21</item>
+<item name="ui_icon_diaper">M2 3H22V14L17 23H7L2 14ZM2 8H22M2 13L10 18V23M22 13L14 18V23M3 23H9M15 23H21</item>
+<item name="ui_icon_hat">M2 17L6 12L8 3H16L18 12L22 17L18 21H6ZM6 12H18M3 23H9M15 23H21</item>
+<item name="ui_icon_pin">M7 2H17L21 6V12L12 23L3 12V6ZM9 7H15V13H9M3 23H9M15 23H21</item>
+<item name="ui_icon_film">M2 4H22V21H2ZM2 9H22M6 4V9M12 4V9M18 4V9M9 12L16 15L9 18ZM3 23H9M15 23H21</item>
+<item name="ui_icon_scroll">M4 2H20V7H16V22H3V17H12V2M4 2V7H9M3 17V22H12M3 23H9M15 23H21</item>
+<item name="ui_icon_swim">M4 2H9V7H4ZM3 13L11 8L18 12L22 7M2 17L6 15L10 18L14 15L18 18L22 16M2 22L6 20L10 23L14 20L18 23L22 21M3 23H9M15 23H21</item>
+<item name="ui_icon_wardrobe">M2 2H22V22H2ZM12 2V22M7 9H9V15H7ZM15 9H17V15H15M3 23H9M15 23H21</item>
+<item name="ui_icon_usb">M4 11L14 1L23 10L13 20L7 23L1 17ZM10 5L19 14M14 6L17 9M18 10L20 12M3 23H9M15 23H21</item>
+<item name="ui_icon_sock">M8 1H20V15L11 24H3L1 19L8 12ZM8 7H20M3 23H9M15 23H21</item>
+<item name="ui_icon_trophy">M5 2H19V11L15 17H9L5 11ZM5 4H1V10L6 13M19 4H23V10L18 13M10 17V22H14V17M6 23H18M3 23H9M15 23H21</item>
+<item name="ui_icon_share">M3 9H8V15H3ZM16 1H21V7H16ZM16 17H21V23H16ZM8 10L16 5M8 14L16 19</item>
+<item name="ui_icon_folder">M3 4H9L12 7H21V21H3ZM3 11H21M7 15H17</item>
+<item name="ui_icon_scan">M2 8V2H8M16 2H22V8M2 16V22H8M16 22H22V16M7 7H17V17H7ZM2 12H22M12 2V5M12 19V22</item>
+<item name="ui_icon_fontplus">M2 21L8 3L14 21M5 14H11M19 7V17M15 12H23M1 23H15</item>
+<item name="ui_icon_fontminus">M2 21L8 3L14 21M5 14H11M16 12H23M1 23H15</item>
+<item name="ui_icon_help">M3 3H21V21H3ZM8 8V6H16V10L12 13V15M12 18V19M3 23H21</item>
+</style>
+</resources>

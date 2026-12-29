@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>转账时的优惠、补贴、手续费等如何记账 · 免费开源版</title><style>body{max-width:860px;margin:36px auto;padding:0 20px;font:16px/1.85 sans-serif;color:#263b32}a{color:#146451}img{max-width:100%;height:auto}table{border-collapse:collapse}td,th{border:1px solid #d7e1da;padding:8px}aside{padding:14px;background:#edf5ef;border-radius:8px}pre{white-space:pre-wrap}</style></head><body><p><a href="../index.html">帮助目录</a></p><aside>本应用为免费开源版，已移除内购和付费入口。以下按历史资料整理；外部平台流程可能变化。可选 AI 会向自行配置的服务发送识别文本，外部服务可能另行收费。</aside>
+                                
+                                <h3 id="&#x8F6C;&#x8D26;&#x65F6;&#x7684;&#x4F18;&#x60E0;&#x3001;&#x8865;&#x8D34;&#x3001;&#x624B;&#x7EED;&#x8D39;&#x7B49;&#x5982;&#x4F55;&#x8BB0;&#x8D26;">&#x8F6C;&#x8D26;&#x65F6;&#x7684;&#x4F18;&#x60E0;&#x3001;&#x8865;&#x8D34;&#x3001;&#x624B;&#x7EED;&#x8D39;&#x7B49;&#x5982;&#x4F55;&#x8BB0;&#x8D26;</h3>
+<p>&#x5728;&#x8BB0;&#x5F55;&#x3010;&#x8F6C;&#x8D26;&#x3011;&#x660E;&#x7EC6;&#x65F6;&#xFF0C;&#x82E5;&#x56E0;&#x4F18;&#x60E0;&#x3001;&#x8865;&#x8D34;&#x3001;&#x624B;&#x7EED;&#x8D39;&#x7B49;&#x4EA7;&#x751F;&#x91D1;&#x989D;&#x5DEE;&#x989D;&#xFF0C;&#x9700;&#x5C06;&#x5DEE;&#x989D;&#x90E8;&#x5206;&#x5355;&#x72EC;&#x8BB0;&#x4E3A;&#x3010;&#x6536;&#x5165;&#x3011;&#x6216;&#x3010;&#x652F;&#x51FA;&#x3011;&#xFF0C;&#x4EE5;&#x4FDD;&#x8BC1;&#x8D26;&#x6237;&#x603B;&#x8D44;&#x4EA7;&#x6838;&#x7B97;&#x51C6;&#x786E;&#x3002;</p>
+<h4 id="&#x5177;&#x4F53;&#x573A;&#x666F;&#x8BF4;&#x660E;">&#x5177;&#x4F53;&#x573A;&#x666F;&#x8BF4;&#x660E;</h4>
+<p>&#x5047;&#x8BBE;&#x60A8;&#x5F53;&#x524D;&#x53EA;&#x6709;&#x4E24;&#x4E2A;&#x8D26;&#x6237;&#xFF0C;&#x8D26;&#x6237; A &#x4F59;&#x989D; 1000 &#x5143;&#xFF0C;&#x8D26;&#x6237; B &#x4F59;&#x989D; 0 &#x5143;&#xFF0C;&#x603B;&#x8D44;&#x4EA7; 1000 &#x5143;&#x3002;</p>
+<ol>
+<li><strong>&#x624B;&#x7EED;&#x8D39;&#x573A;&#x666F;</strong>
+&#x8D26;&#x6237; A &#x5411;&#x8D26;&#x6237; B &#x8F6C;&#x8D26; 1000 &#x5143;&#xFF0C;&#x9700;&#x6263;&#x9664;&#x624B;&#x7EED;&#x8D39; 1 &#x5143;&#x3002;<ul>
+<li>&#x8F6C;&#x8D26;&#x540E;&#xFF1A;&#x8D26;&#x6237; A &#x4F59;&#x989D; 0 &#x5143;&#xFF0C;&#x8D26;&#x6237; B &#x4F59;&#x989D; 999 &#x5143;&#xFF0C;&#x603B;&#x8D44;&#x4EA7; 999 &#x5143;&#x3002;</li>
+<li>&#x5DEE;&#x989D;&#x5904;&#x7406;&#xFF1A;&#x4F7F;&#x4E2A;&#x4EBA;&#x603B;&#x8D44;&#x4EA7;&#x51CF;&#x5C11; 1 &#x5143;&#x7684;&#x624B;&#x7EED;&#x8D39;&#x9700;&#x5355;&#x72EC;&#x8BB0;&#x4E00;&#x7B14;&#x3010;&#x652F;&#x51FA;&#x3011;&#x660E;&#x7EC6;&#x3002;</li>
+</ul>
+</li>
+<li><strong>&#x4F18;&#x60E0; / &#x8865;&#x8D34;&#x573A;&#x666F;</strong>
+&#x8D26;&#x6237; A &#x5411;&#x8D26;&#x6237; B &#x8F6C;&#x8D26; 1000 &#x5143;&#xFF0C;&#x4F7F;&#x7528; 5 &#x5143;&#x4F18;&#x60E0;&#x5238;&#x540E;&#xFF0C;&#x5B9E;&#x9645;&#x4EC5;&#x4ECE;&#x8D26;&#x6237; A &#x6263;&#x9664; 995 &#x5143;&#x3002;<ul>
+<li>&#x8F6C;&#x8D26;&#x540E;&#xFF1A;&#x8D26;&#x6237; A &#x4F59;&#x989D; 5 &#x5143;&#xFF0C;&#x8D26;&#x6237; B &#x4F59;&#x989D; 1000 &#x5143;&#xFF0C;&#x603B;&#x8D44;&#x4EA7; 1005 &#x5143;&#x3002;</li>
+<li>&#x5DEE;&#x989D;&#x5904;&#x7406;&#xFF1A;&#x4F7F;&#x4E2A;&#x4EBA;&#x603B;&#x8D44;&#x4EA7;&#x589E;&#x52A0; 5 &#x5143;&#x7684;&#x4F18;&#x60E0;&#x91D1;&#x989D;&#x9700;&#x5355;&#x72EC;&#x8BB0;&#x4E00;&#x7B14;&#x3010;&#x6536;&#x5165;&#x3011;&#x660E;&#x7EC6;&#x3002;</li>
+</ul>
+</li>
+</ol>
+<h4 id="&#x64CD;&#x4F5C;&#x63D0;&#x793A;">&#x64CD;&#x4F5C;&#x63D0;&#x793A;</h4>
+<p>&#x5728;&#x65B0;&#x5EFA;&#x3010;&#x8F6C;&#x8D26;&#x3011;&#x660E;&#x7EC6;&#x65F6;&#xFF0C;&#x53EF;&#x70B9;&#x51FB;&#x754C;&#x9762;&#x4E2D;&#x7684;&#x3010;&#x65E0;&#x624B;&#x7EED;&#x8D39; / &#x8865;&#x8D34;&#x3011;&#x6309;&#x94AE;&#x5FEB;&#x6377;&#x521B;&#x5EFA;&#x5DEE;&#x989D;&#x6536;&#x652F;&#x660E;&#x7EC6;&#x3002;</p>
+
+                                
+                                </body></html>

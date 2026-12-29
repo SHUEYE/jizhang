@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="AmountTextView">
+        <attr name="lightFont" />
+    </declare-styleable>
+    <declare-styleable name="CommonErrorTipView">
+        <attr name="error_tip_cancelable" />
+        <attr name="error_tip_text" />
+    </declare-styleable>
+    <declare-styleable name="CommonOptionTextView">
+        <attr name="optionHint" />
+        <attr name="optionPosition" />
+        <attr name="optionTitle" />
+        <attr name="optionValue" />
+        <attr name="optionValueIsAmount" />
+    </declare-styleable>
+    <declare-styleable name="CommonSettingSwitch">
+        <attr name="cs_click_layout" />
+        <attr name="cs_icon" />
+        <attr name="cs_sub_title" />
+        <attr name="cs_switch_clickable" />
+        <attr name="cs_tip_text" />
+        <attr name="cs_tip_title" />
+        <attr name="cs_title" />
+    </declare-styleable>
+    <declare-styleable name="CommonSettingTextView">
+        <attr name="ct_popup_mode" />
+        <attr name="ct_tip_text" />
+        <attr name="ct_tip_title" />
+        <attr name="icon_padding" />
+        <attr name="icon_size" />
+        <attr name="icon_src" />
+        <attr name="icon_tint" />
+        <attr name="show_icon" />
+        <attr name="sub_title_text" />
+        <attr name="title_text" />
+        <attr name="value_hint" />
+        <attr name="value_is_amount" />
+        <attr name="value_text" />
+    </declare-styleable>
+    <declare-styleable name="CommonTextTipView">
+        <attr name="config_key" />
+        <attr name="help_enter" />
+        <attr name="text_tip_cancelable" />
+        <attr name="text_tip_text" />
+        <attr name="tip_icon" />
+    </declare-styleable>
+    <declare-styleable name="CommonTipView">
+        <attr name="tip_text" />
+        <attr name="tip_title" />
+    </declare-styleable>
+    <declare-styleable name="EmptyView">
+        <attr name="anim" />
+        <attr name="text" />
+    </declare-styleable>
+    <declare-styleable name="HorizontalScrollBar">
+        <attr name="scrollBarBackground" />
+        <attr name="scrollBarCornerRadius" />
+        <attr name="scrollBarHeight" />
+        <attr name="scrollBarPadding" />
+        <attr name="scrollBarProgress" />
+    </declare-styleable>
+    <declare-styleable name="PositionCardView">
+        <attr name="position_mode" />
+    </declare-styleable>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_chart_marker" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tv_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="80.0dip" style="@style/Text.Min.Body.SingleLine" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:text="@string/account_balance" style="@style/Text.Min.Body.SingleLine" />
+        <com.cxincx.jz.widget.AmountTextView android:textSize="11.0sp" android:id="@id/tv_balance" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Amount" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:text="@string/account_chart_assets_change" style="@style/Text.Min.Body.SingleLine" />
+        <com.cxincx.jz.widget.AmountTextView android:textSize="11.0sp" android:id="@id/tv_change" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Amount" />
+    </LinearLayout>
+</LinearLayout>

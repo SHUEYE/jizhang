@@ -1,0 +1,1344 @@
+{
+  "resources": {
+    "ic_account": "wallet",
+    "ic_account_borrow": "swap",
+    "ic_account_car": "car",
+    "ic_account_card": "card",
+    "ic_account_card2": "card",
+    "ic_account_card3": "card",
+    "ic_account_card4": "card",
+    "ic_account_cash": "cash",
+    "ic_account_chongdian": "bolt",
+    "ic_account_cloud": "cloud",
+    "ic_account_custom": "wallet",
+    "ic_account_empty": "wallet",
+    "ic_account_jiayou": "fuel",
+    "ic_account_net": "network",
+    "ic_account_outline": "wallet",
+    "ic_action_add": "add",
+    "ic_action_add_circle": "add",
+    "ic_action_arrow_left": "back",
+    "ic_action_arrow_right": "right",
+    "ic_action_auto": "bolt",
+    "ic_action_back": "back",
+    "ic_action_backspace": "backspace",
+    "ic_action_backup": "back",
+    "ic_action_back_black": "back",
+    "ic_action_book": "book",
+    "ic_action_chart": "chart",
+    "ic_action_chart_line": "chart",
+    "ic_action_click": "person",
+    "ic_action_copy": "copy",
+    "ic_action_delete": "trash",
+    "ic_action_eco": "leaf",
+    "ic_action_edit": "edit",
+    "ic_action_feedback": "chat",
+    "ic_action_filter": "filter",
+    "ic_action_filter_check": "filter",
+    "ic_action_image": "image",
+    "ic_action_import": "import",
+    "ic_action_import2": "import",
+    "ic_action_info": "info",
+    "ic_action_menu": "menu",
+    "ic_action_more": "more",
+    "ic_action_save": "save",
+    "ic_action_save_dark": "save",
+    "ic_action_search": "search",
+    "ic_action_share": "share",
+    "ic_action_voice": "mic",
+    "ic_add_outline": "add",
+    "ic_app_widget": "settings",
+    "ic_arrow_guide": "swap",
+    "ic_arrow_left": "back",
+    "ic_arrow_right": "right",
+    "ic_arrow_right_small": "right",
+    "ic_arrow_swap": "swap",
+    "ic_arrow_transfer": "swap",
+    "ic_arrow_up_down": "swap",
+    "ic_auto_widget_arrow": "swap",
+    "ic_auto_widget_cancel": "close",
+    "ic_backup_file": "bill",
+    "ic_backup_local_empty": "bill",
+    "ic_backup_web2": "cloud",
+    "ic_backup_web_empty": "cloud",
+    "ic_back_local": "import",
+    "ic_bank_gjj": "building",
+    "ic_bank_ylbz": "medical",
+    "ic_batch": "bill",
+    "ic_bell_outline": "bell",
+    "ic_book": "book",
+    "ic_bookmark_multiple_outline": "book",
+    "ic_book_check_outline": "book",
+    "ic_book_move": "book",
+    "ic_book_outline": "book",
+    "ic_budget_class": "coins",
+    "ic_bx": "coins",
+    "ic_calculate": "calc",
+    "ic_calendar": "calendar",
+    "ic_cal_chu": "divide",
+    "ic_cal_clear": "close",
+    "ic_cal_equal": "equal",
+    "ic_cal_jian": "minus",
+    "ic_camera": "camera",
+    "ic_car_bywx": "car",
+    "ic_car_cb": "car",
+    "ic_car_changtuqiche": "bus",
+    "ic_car_chongdian": "bolt",
+    "ic_car_chuzuche": "car",
+    "ic_car_ckcd": "car",
+    "ic_car_ditie": "train",
+    "ic_car_feiji": "plane",
+    "ic_car_gjkcz": "car",
+    "ic_car_glgq": "car",
+    "ic_car_huoche": "train",
+    "ic_car_jiayou": "fuel",
+    "ic_car_tingchefei": "car",
+    "ic_car_zxc": "bike",
+    "ic_cash_100": "cash",
+    "ic_cash_minus": "minus",
+    "ic_cash_plus": "add",
+    "ic_chart": "chart",
+    "ic_chart_outline": "chart",
+    "ic_chart_pie": "pie",
+    "ic_chart_summary": "chart",
+    "ic_checked": "check",
+    "ic_check_circle_outline": "check",
+    "ic_circle_small": "more",
+    "ic_circle_small_alpha": "more",
+    "ic_clear": "close",
+    "ic_close_circle": "close",
+    "ic_cloud_outline": "cloud",
+    "ic_copy": "copy",
+    "ic_credit_card_outline": "card",
+    "ic_currency_custom": "coins",
+    "ic_currency_usd": "coins",
+    "ic_custom_cover": "image",
+    "ic_custom_icon": "settings",
+    "ic_cycle_pause": "pause",
+    "ic_cycle_play": "clock",
+    "ic_default_budget": "coins",
+    "ic_delete": "trash",
+    "ic_detail": "bill",
+    "ic_detail_check": "check",
+    "ic_detail_create_shortcut_monochrome": "add",
+    "ic_detail_sort": "bill",
+    "ic_device_safe": "lock",
+    "ic_draft": "bill",
+    "ic_edit": "edit",
+    "ic_edit_account_amount": "wallet",
+    "ic_export": "export",
+    "ic_eye_hide": "hide",
+    "ic_eye_off_outline": "hide",
+    "ic_eye_outline": "eye",
+    "ic_eye_show": "eye",
+    "ic_file_cloud": "cloud",
+    "ic_filter_vip": "filter",
+    "ic_folder": "folder",
+    "ic_food_ckcz": "food",
+    "ic_food_hsf": "food",
+    "ic_food_jiushui": "drink",
+    "ic_food_linshi": "food",
+    "ic_food_maicai": "leaf",
+    "ic_food_shuiguo": "fruit",
+    "ic_food_tingtao": "fruit",
+    "ic_food_wancan": "dinner",
+    "ic_food_wmhy": "food",
+    "ic_food_wucan": "food",
+    "ic_food_xiaochi": "food",
+    "ic_food_xiawucha": "food",
+    "ic_food_xwc": "food",
+    "ic_food_yexiao": "dinner",
+    "ic_food_yingliao": "drink",
+    "ic_food_youyanjiangcu": "drink",
+    "ic_food_zaocan": "breakfast",
+    "ic_format_font_size_decrease": "fontminus",
+    "ic_format_font_size_increase": "fontplus",
+    "ic_forum": "chat",
+    "ic_group_arrow_bottom": "down",
+    "ic_group_arrow_right": "right",
+    "ic_group_arrow_up": "down",
+    "ic_hand_down": "person",
+    "ic_help": "help",
+    "ic_history": "clock",
+    "ic_home": "home",
+    "ic_home_cljc": "home",
+    "ic_home_dnkd": "network",
+    "ic_home_fkfd": "home",
+    "ic_home_hf": "phone",
+    "ic_home_hssy": "building",
+    "ic_home_kdyz": "network",
+    "ic_home_mfmr": "home",
+    "ic_home_outline": "home",
+    "ic_home_sdrq": "water",
+    "ic_home_wyf": "home",
+    "ic_home_yhbj": "home",
+    "ic_home_zjfw": "home",
+    "ic_home_zsfz": "home",
+    "ic_image_error": "image",
+    "ic_image_outline": "image",
+    "ic_income_gzsl": "cash",
+    "ic_income_ljk": "gift",
+    "ic_income_type_vip": "star",
+    "ic_info": "info",
+    "ic_information_outline": "info",
+    "ic_jt_chexian": "car",
+    "ic_jt_xiche": "water",
+    "ic_like": "heart",
+    "ic_line_chart_empty": "chart",
+    "ic_link": "swap",
+    "ic_link_circle": "swap",
+    "ic_link_off": "close",
+    "ic_local_export": "export",
+    "ic_location": "pin",
+    "ic_lock": "lock",
+    "ic_lock_outline": "lock",
+    "ic_logout": "export",
+    "ic_member_outline": "person",
+    "ic_menu_auto": "bolt",
+    "ic_menu_backup": "cloud",
+    "ic_menu_bx": "coins",
+    "ic_menu_cycle": "clock",
+    "ic_menu_delete": "trash",
+    "ic_menu_down": "down",
+    "ic_menu_import": "import",
+    "ic_menu_setting": "settings",
+    "ic_menu_ysyf": "building",
+    "ic_merge": "swap",
+    "ic_month_start": "calendar",
+    "ic_more_account_icon": "wallet",
+    "ic_more_circle": "more",
+    "ic_more_horizontal": "more",
+    "ic_palette_outline": "settings",
+    "ic_pencil_outline": "edit",
+    "ic_photo_manage": "image",
+    "ic_play_cjkf": "play",
+    "ic_play_dy": "play",
+    "ic_play_gwyc": "play",
+    "ic_play_hncw": "leaf",
+    "ic_play_jhwl": "play",
+    "ic_play_ktv": "music",
+    "ic_play_lydj": "plane",
+    "ic_play_mjqp": "play",
+    "ic_play_myzy": "music",
+    "ic_play_wydw": "game",
+    "ic_play_ydjs": "person",
+    "ic_play_yshy": "play",
+    "ic_pre_income_small": "coins",
+    "ic_reconciliation": "chart",
+    "ic_rename": "edit",
+    "ic_rename_box_outline": "edit",
+    "ic_report": "chart",
+    "ic_rq_csjk": "gift",
+    "ic_rq_gy": "gift",
+    "ic_rq_rqhb": "gift",
+    "ic_rq_wp": "gift",
+    "ic_rq_xj": "gift",
+    "ic_scheme": "settings",
+    "ic_setting": "settings",
+    "ic_shield_lock_outline": "lock",
+    "ic_shop_bbyp": "baby",
+    "ic_shop_bjyp": "medical",
+    "ic_shop_bksj": "bookschool",
+    "ic_shop_dq": "computer",
+    "ic_shop_dzsm": "phone",
+    "ic_shop_fsxb": "shirt",
+    "ic_shop_hzhf": "shopping",
+    "ic_shop_jjbh": "shopping",
+    "ic_shop_jjjf": "shopping",
+    "ic_shop_pyj": "shopping",
+    "ic_shop_shyp": "shopping",
+    "ic_shop_sywy": "shopping",
+    "ic_shop_wjwj": "shopping",
+    "ic_shop_xncz": "shopping",
+    "ic_shop_yj": "drink",
+    "ic_shop_zbss": "star",
+    "ic_sms": "chat",
+    "ic_sort": "filter",
+    "ic_split": "swap",
+    "ic_star": "star",
+    "ic_star_outline": "star",
+    "ic_storefront_outline": "store",
+    "ic_swap": "swap",
+    "ic_swap_arrow": "swap",
+    "ic_swap_horizontal_circle_outline": "swap",
+    "ic_swap_small": "swap",
+    "ic_system_yybg": "building",
+    "ic_sy_bgfy": "building",
+    "ic_sy_dmzj": "building",
+    "ic_sy_gcfk": "building",
+    "ic_sy_hwf": "building",
+    "ic_sy_rgzc": "building",
+    "ic_sy_yxgg": "building",
+    "ic_sy_yyf": "building",
+    "ic_sy_zcdj": "building",
+    "ic_tag_outline": "tag",
+    "ic_tag_select": "tag",
+    "ic_template": "heart",
+    "ic_template_tile": "heart",
+    "ic_template_vip": "heart",
+    "ic_theme": "settings",
+    "ic_theme_circle": "settings",
+    "ic_tip": "bell",
+    "ic_title_down_round": "down",
+    "ic_today": "calendar",
+    "ic_today_empty": "calendar",
+    "ic_type_baby": "baby",
+    "ic_type_borrow": "swap",
+    "ic_type_car": "bus",
+    "ic_type_card": "card",
+    "ic_type_custom1": "person",
+    "ic_type_custom10": "motorbike",
+    "ic_type_custom100": "burger",
+    "ic_type_custom101": "tools",
+    "ic_type_custom102": "plane",
+    "ic_type_custom103": "box",
+    "ic_type_custom104": "person",
+    "ic_type_custom105": "person",
+    "ic_type_custom106": "image",
+    "ic_type_custom107": "swim",
+    "ic_type_custom108": "water",
+    "ic_type_custom109": "key",
+    "ic_type_custom11": "code",
+    "ic_type_custom110": "tag",
+    "ic_type_custom111": "computer",
+    "ic_type_custom112": "calc",
+    "ic_type_custom113": "music",
+    "ic_type_custom114": "phone",
+    "ic_type_custom115": "trophy",
+    "ic_type_custom116": "building",
+    "ic_type_custom117": "lock",
+    "ic_type_custom118": "shopping",
+    "ic_type_custom119": "globe",
+    "ic_type_custom12": "wand",
+    "ic_type_custom120": "hat",
+    "ic_type_custom121": "scroll",
+    "ic_type_custom122": "shoe",
+    "ic_type_custom123": "shopping",
+    "ic_type_custom124": "play",
+    "ic_type_custom125": "cutlery",
+    "ic_type_custom126": "cutlery",
+    "ic_type_custom127": "bottle",
+    "ic_type_custom128": "sprout",
+    "ic_type_custom129": "star",
+    "ic_type_custom13": "axe",
+    "ic_type_custom130": "sock",
+    "ic_type_custom131": "stool",
+    "ic_type_custom132": "building",
+    "ic_type_custom133": "ball",
+    "ic_type_custom134": "computer",
+    "ic_type_custom135": "computer",
+    "ic_type_custom136": "telescope",
+    "ic_type_custom137": "bear",
+    "ic_type_custom138": "ball",
+    "ic_type_custom139": "racket",
+    "ic_type_custom14": "beer",
+    "ic_type_custom140": "tie",
+    "ic_type_custom141": "umbrella",
+    "ic_type_custom142": "usb",
+    "ic_type_custom143": "watch",
+    "ic_type_custom144": "film",
+    "ic_type_custom145": "drink",
+    "ic_type_custom146": "pin",
+    "ic_type_custom147": "sun",
+    "ic_type_custom148": "wand",
+    "ic_type_custom149": "wardrobe",
+    "ic_type_custom15": "stroller",
+    "ic_type_custom150": "diaper",
+    "ic_type_custom151": "network",
+    "ic_type_custom152": "ball",
+    "ic_type_custom153": "church",
+    "ic_type_custom154": "film",
+    "ic_type_custom16": "fuel",
+    "ic_type_custom17": "shuttle",
+    "ic_type_custom18": "medical",
+    "ic_type_custom19": "suitcase",
+    "ic_type_custom2": "horn",
+    "ic_type_custom20": "bread",
+    "ic_type_custom21": "balloon",
+    "ic_type_custom22": "list",
+    "ic_type_custom23": "grain",
+    "ic_type_custom24": "barn",
+    "ic_type_custom25": "oil",
+    "ic_type_custom26": "sink",
+    "ic_type_custom27": "battery",
+    "ic_type_custom28": "palm",
+    "ic_type_custom29": "bed",
+    "ic_type_custom3": "lantern",
+    "ic_type_custom30": "bell",
+    "ic_type_custom31": "binocular",
+    "ic_type_custom32": "brush",
+    "ic_type_custom33": "book",
+    "ic_type_custom34": "bottle",
+    "ic_type_custom35": "medical",
+    "ic_type_custom36": "bow",
+    "ic_type_custom37": "bowl",
+    "ic_type_custom38": "ball",
+    "ic_type_custom39": "edit",
+    "ic_type_custom4": "ambulance",
+    "ic_type_custom40": "boxing",
+    "ic_type_custom41": "bread",
+    "ic_type_custom42": "suitcase",
+    "ic_type_custom43": "moon",
+    "ic_type_custom44": "broom",
+    "ic_type_custom45": "spoon",
+    "ic_type_custom46": "drink",
+    "ic_type_custom47": "horn",
+    "ic_type_custom48": "cake",
+    "ic_type_custom49": "calc",
+    "ic_type_custom5": "washer",
+    "ic_type_custom50": "camera",
+    "ic_type_custom51": "aperture",
+    "ic_type_custom52": "candy",
+    "ic_type_custom53": "leaf",
+    "ic_type_custom54": "cat",
+    "ic_type_custom55": "chess",
+    "ic_type_custom56": "phone",
+    "ic_type_custom57": "chat",
+    "ic_type_custom58": "church",
+    "ic_type_custom59": "building",
+    "ic_type_custom6": "fruit",
+    "ic_type_custom60": "bill",
+    "ic_type_custom61": "check",
+    "ic_type_custom62": "play",
+    "ic_type_custom63": "code",
+    "ic_type_custom64": "cup",
+    "ic_type_custom65": "coffin",
+    "ic_type_custom66": "settings",
+    "ic_type_custom67": "compass",
+    "ic_type_custom68": "save",
+    "ic_type_custom69": "curtain",
+    "ic_type_custom7": "robot",
+    "ic_type_custom70": "coins",
+    "ic_type_custom71": "trash",
+    "ic_type_custom72": "lamp",
+    "ic_type_custom73": "vinyl",
+    "ic_type_custom74": "fish",
+    "ic_type_custom75": "cutlery",
+    "ic_type_custom76": "car",
+    "ic_type_custom77": "egg",
+    "ic_type_custom78": "globe",
+    "ic_type_custom79": "mail",
+    "ic_type_custom8": "box",
+    "ic_type_custom80": "fan",
+    "ic_type_custom81": "chart",
+    "ic_type_custom82": "chart",
+    "ic_type_custom83": "star",
+    "ic_type_custom84": "leaf",
+    "ic_type_custom85": "fish",
+    "ic_type_custom86": "fish",
+    "ic_type_custom87": "flag",
+    "ic_type_custom88": "bolt",
+    "ic_type_custom89": "flower",
+    "ic_type_custom9": "arm",
+    "ic_type_custom90": "food",
+    "ic_type_custom91": "ball",
+    "ic_type_custom92": "tree",
+    "ic_type_custom93": "fridge",
+    "ic_type_custom94": "lemon",
+    "ic_type_custom95": "grapes",
+    "ic_type_custom96": "watermelon",
+    "ic_type_custom97": "game",
+    "ic_type_custom98": "coins",
+    "ic_type_custom99": "medical",
+    "ic_type_date": "gift",
+    "ic_type_home": "home",
+    "ic_type_medical": "medical",
+    "ic_type_play": "play",
+    "ic_type_shopping": "shopping",
+    "ic_type_speeding": "food",
+    "ic_type_transfer": "swap",
+    "ic_type_user": "person",
+    "ic_tz_bx": "coins",
+    "ic_tz_gjs": "coins",
+    "ic_tz_gp": "coins",
+    "ic_tz_jj": "coins",
+    "ic_tz_lccp": "coins",
+    "ic_tz_p2p": "coins",
+    "ic_tz_scp": "coins",
+    "ic_tz_szhb": "coins",
+    "ic_tz_tzdk": "coins",
+    "ic_tz_wh": "coins",
+    "ic_tz_yhck": "coins",
+    "ic_tz_zqqh": "coins",
+    "ic_user_outline": "person",
+    "ic_vip_active": "star",
+    "ic_vip_active_small": "star",
+    "ic_vip_no": "star",
+    "ic_vip_notify": "star",
+    "ic_vip_yes": "star",
+    "ic_web_export": "export",
+    "ic_widgets_outline": "settings",
+    "ic_wran": "bell",
+    "ic_yfk": "coins",
+    "ic_yj_bxk": "medical",
+    "ic_yj_cglx": "medical",
+    "ic_yj_cjf": "medical",
+    "ic_yj_ghmz": "medical",
+    "ic_yj_jj": "medical",
+    "ic_yj_jjbx": "medical",
+    "ic_yj_jzwk": "medical",
+    "ic_yj_pxks": "medical",
+    "ic_yj_shf": "medical",
+    "ic_yj_tjf": "medical",
+    "ic_yj_tkfk": "medical",
+    "ic_yj_xyby": "medical",
+    "ic_yj_yf": "medical",
+    "ic_yj_yly": "medical",
+    "ic_yj_ylyp": "medical",
+    "ic_yj_ymf": "medical",
+    "ic_yj_ysbj": "medical",
+    "ic_yj_ysk": "medical",
+    "ic_yj_yzjc": "medical",
+    "ic_yj_zyf": "medical",
+    "ic_yl_qzhd": "play",
+    "ic_chart_style": "chart",
+    "ic_expand_less_22px": "up",
+    "ic_expand_more_22px": "down",
+    "ic_tile_ocr": "scan",
+    "ic_ui_bill": "bill",
+    "ic_ui_store": "store"
+  },
+  "families": {
+    "home": [
+      "M3 11L12 3L21 11M5 10V21H10V15H14V21H19V10",
+      "M4 10L12 4L20 10V20H14V14H10V20H4ZM8 9H16",
+      "M3 8H21M5 8V21H19V8M8 5H16M9 21V14H15V21"
+    ],
+    "wallet": [
+      "M4 6H19V20H4ZM4 6V4H17M15 11H21V16H15ZM18 13V14",
+      "M4 5H18V9H21V20H4ZM14 11H21V16H14ZM7 8H11",
+      "M3 5H19V21H3ZM3 9H19M14 12H21V17H14M17 14V15"
+    ],
+    "bill": [
+      "M6 3H18V21L15 19L12 21L9 19L6 21ZM9 7H15M9 11H15M9 15H13",
+      "M5 3H19V21H5ZM8 7H16M8 11H16M8 15H12M15 15H16",
+      "M4 3H20V21H4ZM8 3V21M11 7H17M11 11H17M11 15H17M11 18H14"
+    ],
+    "chart": [
+      "M3 20H21M6 17V11M12 17V4M18 17V8",
+      "M4 20V12H8V20ZM10 20V4H14V20ZM16 20V8H20V20Z",
+      "M3 3V21H21M6 16L11 11L15 13L21 5M6 7H10"
+    ],
+    "pie": [
+      "M11 3A9 9 0 1 0 21 13H11ZM15 3V9H21A8 8 0 0 0 15 3",
+      "M3 12A9 9 0 0 0 12 21V12ZM3 9H12V3A9 9 0 0 0 3 9M15 3V21A9 9 0 0 0 15 3",
+      "M4 4H20V20H4ZM4 12H12V4M12 12L20 20M12 12L20 4"
+    ],
+    "add": [
+      "M12 5V19M5 12H19",
+      "M5 9H9V5H15V9H19V15H15V19H9V15H5Z",
+      "M3 12H21M12 3V21M3 3H6M18 21H21"
+    ],
+    "back": [
+      "M15 4L7 12L15 20",
+      "M14 4L6 12L14 20M7 12H21",
+      "M12 5L5 12L12 19M5 12H20M20 8V16"
+    ],
+    "right": [
+      "M9 4L17 12L9 20",
+      "M10 4L18 12L10 20M3 12H17",
+      "M12 5L19 12L12 19M4 12H19M4 8V16"
+    ],
+    "down": [
+      "M4 8L12 16L20 8",
+      "M4 7L12 15L20 7M8 18H16",
+      "M4 9H20L12 17ZM12 3V9"
+    ],
+    "up": [
+      "M4 16L12 8L20 16",
+      "M4 17L12 9L20 17M8 6H16",
+      "M4 15H20L12 7ZM12 15V21"
+    ],
+    "search": [
+      "M16 10A6 6 0 1 1 4 10A6 6 0 1 1 16 10M15 15L21 21",
+      "M4 4H15V15H4ZM15 15L21 21M7 7H12",
+      "M3 3H16V16H3ZM16 16L21 21M7 7H12M7 11H10"
+    ],
+    "menu": [
+      "M4 6H20M4 12H16M4 18H20",
+      "M3 4H8V9H3ZM11 5H21M3 15H8V20H3ZM11 16H21",
+      "M3 5H21M3 12H21M3 19H21M7 5V19"
+    ],
+    "settings": [
+      "M4 7H20M4 17H20M8 4V10M16 14V20",
+      "M3 5H21V9H3ZM3 15H21V19H3ZM8 3V11M16 13V21",
+      "M4 4H20V20H4ZM4 9H20M9 4V20M13 13H17M15 11V17"
+    ],
+    "book": [
+      "M4 4H10Q12 4 12 6Q12 4 14 4H20V20H14Q12 20 12 22Q12 20 10 20H4ZM12 6V19",
+      "M3 4H11V20H3ZM14 4H21V20H14ZM6 8H8M17 8H19",
+      "M5 3H20V21H5ZM8 3V21M3 6H6M3 11H6M3 16H6M11 7H17M11 11H17"
+    ],
+    "store": [
+      "M4 9V21H20V9M3 9L5 3H19L21 9ZM9 21V14H15V21M8 3V9M16 3V9",
+      "M3 3H21V9H3ZM5 12H19V21H5ZM9 15H15V21M7 3V9M17 3V9",
+      "M3 5H21V10H3ZM5 10V21H19V10M8 14H16M12 14V21M3 3H21"
+    ],
+    "calendar": [
+      "M4 5H20V21H4ZM4 10H20M8 3V7M16 3V7M8 14H11M14 14H16M8 17H11",
+      "M3 5H21V21H3ZM3 10H21M8 3V7M16 3V7M7 14H11V18H7Z",
+      "M4 3H20V21H4ZM4 8H20M9 8V21M14 8V21M4 13H20M4 17H20"
+    ],
+    "tag": [
+      "M3 3H11L21 13L13 21L3 11ZM7 7H8",
+      "M3 4H12L21 13L13 21L3 11ZM6 7H9V10H6Z",
+      "M3 3H12L21 12L12 21L3 12ZM7 7L17 17M6 6H8"
+    ],
+    "person": [
+      "M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7M4 21V19Q4 14 12 14Q20 14 20 19V21",
+      "M8 3H16V10H8ZM4 15L8 12H16L20 15V21H4Z",
+      "M8 3H16V10H8ZM4 21V16L12 12L20 16V21M8 17V21M16 17V21"
+    ],
+    "cash": [
+      "M3 5H21V19H3ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12M6 9V15M18 9V15",
+      "M3 5H21V19H3ZM9 9H15V15H9ZM3 9H6M18 15H21",
+      "M2 6H22V18H2ZM7 6V18M17 6V18M10 10H14M12 8V16M10 14H14"
+    ],
+    "card": [
+      "M3 5H21V19H3ZM3 10H21M6 15H10",
+      "M3 4H21V20H3ZM3 8H21V12H3ZM7 16H11",
+      "M2 5H22V19H2ZM2 10H22M6 14H10M14 14H18M6 17H10"
+    ],
+    "cloud": [
+      "M6 18A4 4 0 0 1 5 10A7 7 0 0 1 18 9A5 5 0 0 1 19 18Z",
+      "M3 12L7 8H10V4H17V9H21V19H3ZM8 15H16",
+      "M3 18V10H7V5H16V9H21V18ZM7 21H17M11 10V16M8 13H14"
+    ],
+    "import": [
+      "M4 4H20V20H4M12 3V15M8 11L12 15L16 11",
+      "M3 4H8V8H6V20H18V8H16V4H21V22H3M12 2V14M8 10L12 14L16 10",
+      "M3 3H8M16 3H21V21H3V3M12 1V15M8 11L12 15L16 11M7 18H17"
+    ],
+    "export": [
+      "M4 9V20H20V9M12 16V3M8 7L12 3L16 7",
+      "M3 22V8H8V12H6V20H18V12H16V8H21V22ZM12 16V2M8 6L12 2L16 6",
+      "M3 10V21H21V10M7 18H17M12 16V2M8 6L12 2L16 6"
+    ],
+    "save": [
+      "M4 3H17L21 7V21H4ZM8 3V10H16V3M8 21V15H17V21",
+      "M3 3H18L21 6V21H3ZM7 3V9H16V3M7 14H17V21H7Z",
+      "M3 3H17L21 7V21H3ZM6 3V9H16V3M7 21V14H17V21M10 17H14"
+    ],
+    "trash": [
+      "M4 6H20M9 3H15M6 6L7 21H17L18 6M10 10V17M14 10V17",
+      "M3 5H21V8H3ZM6 10H18L17 21H7ZM9 2H15M10 12V18M14 12V18",
+      "M3 6H21M8 3H16M5 6V21H19V6M9 10V18M15 10V18M3 21H21"
+    ],
+    "edit": [
+      "M4 16L16 4L20 8L8 20H4ZM13 7L17 11",
+      "M3 21V15L15 3L21 9L9 21ZM12 6L18 12M3 21H21",
+      "M3 21H21M5 17L16 3L21 7L10 21M14 6L19 10"
+    ],
+    "swap": [
+      "M3 7H20L16 3M21 17H4L8 21",
+      "M3 5H17V2L22 7L17 12V9H3M21 19H7V22L2 17L7 12V15H21",
+      "M3 7H21M17 3L21 7L17 11M21 17H3M7 13L3 17L7 21"
+    ],
+    "close": [
+      "M5 5L19 19M19 5L5 19",
+      "M4 4L20 20M20 4L4 20M3 10V3H10M14 21H21V14",
+      "M4 4H20V20H4ZM8 8L16 16M16 8L8 16"
+    ],
+    "check": [
+      "M4 12L9 18L20 5",
+      "M3 11L9 17L21 5M3 18V21H21V14",
+      "M3 3H21V21H3ZM6 12L10 16L18 7"
+    ],
+    "eye": [
+      "M2 12Q12 0 22 12Q12 24 2 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12",
+      "M2 12L8 6H16L22 12L16 18H8ZM9 9H15V15H9Z",
+      "M2 12L12 4L22 12L12 20ZM12 8V16M8 12H16"
+    ],
+    "hide": [
+      "M2 12Q12 0 22 12Q12 24 2 12M3 3L21 21",
+      "M2 12L8 6H16L22 12L16 18H8M3 3L21 21M10 10H14V14",
+      "M2 12L12 4L22 12L12 20M3 3L21 21M3 21L21 3"
+    ],
+    "heart": [
+      "M12 21L4 13C-3 5 8 0 12 7C16 0 27 5 20 13Z",
+      "M12 21L3 12V5H9L12 8L15 5H21V12Z",
+      "M12 21L3 12V4H9L12 7L15 4H21V12M6 7V10L12 16"
+    ],
+    "star": [
+      "M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8Z",
+      "M12 2L16 8H22L18 14V21L12 18L6 21V14L2 8H8Z",
+      "M12 2L16 8L22 12L16 16L12 22L8 16L2 12L8 8ZM12 7V17M7 12H17"
+    ],
+    "camera": [
+      "M3 7H7L9 3H15L17 7H21V21H3ZM16 14A4 4 0 1 1 8 14A4 4 0 1 1 16 14",
+      "M3 7H8V3H16V7H21V21H3ZM8 10H16V18H8ZM18 9H19",
+      "M2 7H22V21H2ZM7 7V3H17V7M7 10H17V18H7M10 10V18"
+    ],
+    "image": [
+      "M3 3H21V21H3ZM3 17L9 11L14 16L17 13L21 17M15 7H16",
+      "M3 3H21V21H3ZM3 18L10 10L16 16L21 12M15 6H18V9H15Z",
+      "M3 3H21V21H3ZM3 17L9 11L15 17L18 14L21 17M7 7H10M8 6V9"
+    ],
+    "mic": [
+      "M9 3H15V13Q12 17 9 13ZM5 11V13Q12 23 19 13V11M12 19V22M8 22H16",
+      "M8 2H16V14H8ZM4 10V16L8 20H16L20 16V10M12 20V23",
+      "M9 2H15V14H9ZM5 11V17H19V11M12 17V22M7 22H17M9 6H15"
+    ],
+    "clock": [
+      "M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 6V12L16 15",
+      "M3 3H21V21H3ZM12 6V12H17M6 6H7M17 17H18",
+      "M4 4H20V20H4ZM12 4V6M4 12H6M18 12H20M12 18V20M12 8V12L16 15"
+    ],
+    "filter": [
+      "M3 4H21L14 12V20L10 22V12Z",
+      "M3 3H21V7L15 13V20L9 22V13L3 7ZM7 7H17",
+      "M3 4H21M5 8H19M8 12H16M11 16H13M12 16V21"
+    ],
+    "more": [
+      "M4 12H5M11 12H12M18 12H19",
+      "M3 10H7V14H3ZM10 10H14V14H10ZM17 10H21V14H17Z",
+      "M4 7H20M4 12H20M4 17H20"
+    ],
+    "calc": [
+      "M4 2H20V22H4ZM7 5H17V9H7ZM7 13H9M15 13H17M7 18H9M15 18H17",
+      "M3 2H21V22H3ZM6 5H18V10H6ZM7 13V18M5 15H9M13 15H17M13 18H17",
+      "M4 2H20V22H4ZM4 8H20M12 8V22M7 13H9M8 12V14M15 13H17M7 18H9M15 18H17"
+    ],
+    "minus": [
+      "M5 12H19",
+      "M4 10H20V14H4Z",
+      "M3 12H21M3 9V15M21 9V15"
+    ],
+    "equal": [
+      "M5 8H19M5 16H19",
+      "M4 6H20V10H4ZM4 14H20V18H4Z",
+      "M3 8H21M3 16H21M3 5V19M21 5V19"
+    ],
+    "divide": [
+      "M4 12H20M12 5V6M12 18V19",
+      "M4 10H20V14H4ZM10 3H14V7H10ZM10 17H14V21H10Z",
+      "M3 12H21M12 3V7M12 17V21"
+    ],
+    "backspace": [
+      "M8 4H22V20H8L2 12ZM12 8L18 16M18 8L12 16",
+      "M8 3H22V21H8L1 12ZM12 8L18 16M18 8L12 16M7 12H9",
+      "M8 4H22V20H8L2 12ZM11 8L18 16M18 8L11 16M2 12H6"
+    ],
+    "copy": [
+      "M8 3H21V17H8ZM3 7V22H17",
+      "M8 2H22V17H8ZM2 8H5V21H16V24H2",
+      "M8 3H21V17H8ZM3 7V22H17M11 7H18M11 11H18"
+    ],
+    "info": [
+      "M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 10V17M12 6V7",
+      "M3 3H21V21H3ZM12 10V17M12 6V7",
+      "M3 3H21V21H3ZM9 10H13V17M10 17H16M12 6V7"
+    ],
+    "lock": [
+      "M5 10H19V21H5ZM8 10V6A4 4 0 0 1 16 6V10M12 14V17",
+      "M4 9H20V22H4ZM8 9V3H16V9M10 13H14V17H10",
+      "M4 10H20V21H4ZM8 10V3H16V10M12 13V18M9 15H15"
+    ],
+    "food": [
+      "M4 11H20Q20 20 12 20Q4 20 4 11ZM3 11H21M9 4V7M15 3V7",
+      "M3 11H21L18 20H6ZM6 8H18M9 2V6M15 3V7",
+      "M3 11H21L18 20H6ZM5 15H19M8 4V8M12 2V7M16 3V8"
+    ],
+    "breakfast": [
+      "M4 13A8 8 0 0 1 20 13M3 17H21M8 21H16M12 2V5M3 5L6 8M21 5L18 8",
+      "M4 11L8 7H16L20 11V15H4ZM3 19H21M12 2V5",
+      "M3 17H21M5 13L8 7H16L19 13M5 13H19M12 2V5M3 7L5 9M21 7L19 9"
+    ],
+    "dinner": [
+      "M3 17H21M5 16A7 7 0 0 1 19 16M12 9V7M9 21H15",
+      "M3 16L7 9H17L21 16ZM2 20H22M10 5H14",
+      "M3 17H21M5 17V13L8 9H16L19 13V17M12 9V5M9 21H15"
+    ],
+    "drink": [
+      "M6 6H18L16 21H8ZM5 6H19M14 6L16 2M9 11H15",
+      "M5 5H19L17 21H7ZM5 10H19M14 5V2H19",
+      "M6 5H18L16 21H8ZM9 5V21M15 5L18 2M5 9H19"
+    ],
+    "fruit": [
+      "M12 7Q3 2 3 12Q3 22 9 21L12 20L15 21Q21 22 21 12Q21 3 12 7ZM12 7Q10 2 16 2",
+      "M4 7H9L12 9L15 7H20V17L16 21H8L4 17ZM12 9V3H17",
+      "M4 7H9L12 10L15 7H20V17L16 21H8L4 17ZM12 10V3M12 3H17M7 11V16"
+    ],
+    "bus": [
+      "M5 3H19V19H5ZM5 11H19M8 19V22M16 19V22M8 15H9M15 15H16",
+      "M4 3H20V19H4ZM7 6H17V11H7ZM7 19V22M17 19V22M7 15H9M15 15H17",
+      "M4 3H20V19H4ZM4 11H20M12 3V11M7 19V22M17 19V22M7 15H9M15 15H17"
+    ],
+    "car": [
+      "M3 11L6 4H18L21 11V19H3ZM3 11H21M6 19V22M18 19V22M6 15H8M16 15H18",
+      "M2 11L6 4H18L22 11V20H2ZM6 7H18M6 15H9M15 15H18M6 20V22M18 20V22",
+      "M3 11L7 4H17L21 11V20H3ZM3 11H21M12 4V11M5 15H9M15 15H19M6 20V22M18 20V22"
+    ],
+    "train": [
+      "M5 3H19V18H5ZM5 10H19M8 18L4 22M16 18L20 22M8 14H9M15 14H16",
+      "M4 3H20V17L17 20H7L4 17ZM7 6H17V11H7ZM7 20L5 23M17 20L19 23",
+      "M5 2H19V18H5ZM5 10H19M12 2V10M8 18L4 23M16 18L20 23M7 21H17"
+    ],
+    "plane": [
+      "M2 11L10 9L10 3L12 1L14 3V9L22 11V14L14 13V19L17 21V23L12 21L7 23V21L10 19V13L2 14Z",
+      "M2 10H10V2H14V10H22V14H14V19L17 21V23H7V21L10 19V14H2Z",
+      "M12 2V21M2 13L12 8L22 13M6 21L12 18L18 21M10 8V3H14V8"
+    ],
+    "bike": [
+      "M10 16A4 4 0 1 1 2 16A4 4 0 1 1 10 16M22 16A4 4 0 1 1 14 16A4 4 0 1 1 22 16M6 16L10 7L16 16H6M8 7H12M15 3H18L18 16",
+      "M2 12H9V20H2ZM15 12H22V20H15ZM6 16L10 6L18 16H6M8 6H12M15 2H18V16",
+      "M2 12H9V20H2ZM15 12H22V20H15ZM5 16L10 6L18 16H5M8 6H12M15 2H18V16"
+    ],
+    "fuel": [
+      "M4 3H14V21H4ZM4 9H14M14 12H17V18H21V8L18 5M2 21H16",
+      "M3 2H15V22H3ZM6 5H12V10H6ZM15 13H18V19H21V7L18 4",
+      "M4 2H14V21H4ZM4 9H14M14 13H18V19H21V8L18 5M2 21H16M7 14H11"
+    ],
+    "bolt": [
+      "M13 2L4 14H11L10 22L20 9H13Z",
+      "M11 2H17L13 9H21L9 23L11 14H3Z",
+      "M14 2L5 13H12L10 22L20 10H13ZM3 4H7M18 20H22"
+    ],
+    "shopping": [
+      "M4 7H20L19 22H5ZM8 8V5A4 4 0 0 1 16 5V8",
+      "M3 7H21V21H3ZM7 7V3H17V7M7 11V13M17 11V13",
+      "M4 7H20V21H4ZM8 7V3H16V7M4 12H20M9 12V21M15 12V21"
+    ],
+    "shirt": [
+      "M8 3L12 6L16 3L22 7L19 12L17 10V22H7V10L5 12L2 7Z",
+      "M7 3H10L12 6L14 3H17L22 8L18 12V22H6V12L2 8ZM9 18H15",
+      "M8 3L12 7L16 3L22 8L18 12V22H6V12L2 8ZM12 7V22M9 12H10"
+    ],
+    "gift": [
+      "M3 8H21V13H3ZM5 13V22H19V13M12 8V22M12 8Q1 8 5 3Q9 0 12 8Q15 0 19 3Q23 8 12 8",
+      "M2 8H22V13H2ZM4 13V22H20V13M10 8V22H14V8M12 8L6 2H3V6ZM12 8L18 2H21V6Z",
+      "M3 8H21V13H3ZM5 13V22H19V13M12 8V22M12 8L6 2H3V5ZM12 8L18 2H21V5M3 11H21"
+    ],
+    "phone": [
+      "M7 2H17V22H7ZM7 6H17M11 18H13",
+      "M6 2H18V22H6ZM9 5H15V17H9ZM11 20H13",
+      "M7 2H17V22H7ZM7 6H17M7 18H17M11 20H13"
+    ],
+    "computer": [
+      "M3 3H21V16H3ZM12 16V21M7 21H17",
+      "M2 3H22V17H2ZM5 6H19V14H5ZM10 17V21H14V17M6 22H18",
+      "M2 3H22V17H2ZM2 13H22M9 17V21M15 17V21M5 21H19"
+    ],
+    "medical": [
+      "M4 7H20V22H4ZM8 7V3H16V7M12 11V18M8 14H16",
+      "M3 7H21V22H3ZM8 7V2H16V7M9 11H15V13H17V17H15V19H9V17H7V13H9Z",
+      "M3 7H21V22H3ZM8 7V3H16V7M12 11V18M8 14H16M3 19H21"
+    ],
+    "bookschool": [
+      "M4 3H19V21H4ZM4 17H19M8 7H15M8 11H15",
+      "M3 2H20V22H3ZM7 2V17H20M10 6H16M10 10H16M7 20H16",
+      "M4 2H20V22H4ZM8 2V22M11 6H17M11 10H17M11 14H17M4 18H20"
+    ],
+    "play": [
+      "M8 3L21 12L8 21Z",
+      "M5 3H8L21 12L8 21H5ZM10 8V16L16 12Z",
+      "M5 3V21L21 12ZM3 3V21M9 8V16"
+    ],
+    "pause": [
+      "M7 4V20M17 4V20",
+      "M4 3H9V21H4ZM15 3H20V21H15Z",
+      "M5 3H9V21H5ZM15 3H19V21H15M3 23H21"
+    ],
+    "music": [
+      "M9 17V4L21 2V15M9 4V9L21 7M9 18A3 3 0 1 1 3 18A3 3 0 1 1 9 18M21 16A3 3 0 1 1 15 16A3 3 0 1 1 21 16",
+      "M8 3H21V16H16V20H21V3M8 3V18H3V22H8M8 8H21",
+      "M8 3H21V17H16V21H21M8 3V18H3V22H8M8 7H21"
+    ],
+    "game": [
+      "M7 7H17Q20 7 21 12L23 20H17L14 16H10L7 20H1L3 12Q4 7 7 7ZM6 10V15M3 13H9M16 11H17M19 14H20",
+      "M4 6H20L23 21H17L14 17H10L7 21H1ZM7 9V15M4 12H10M16 10H18M18 14H20",
+      "M4 6H20L22 21H17L14 17H10L7 21H2ZM7 9V15M4 12H10M16 10H18M18 14H20M10 3H14"
+    ],
+    "leaf": [
+      "M20 3Q2 2 3 15Q4 23 12 20Q22 17 20 3ZM4 21L16 8",
+      "M20 2H9L3 8V18L7 22H14L20 16ZM4 21L16 7",
+      "M20 3H10L3 10V18L7 22H14L20 16ZM4 21L17 6M10 15V8M10 15H17"
+    ],
+    "baby": [
+      "M20 12A8 8 0 1 1 4 12A8 8 0 1 1 20 12M9 3Q9 8 14 5M8 11H9M15 11H16M9 16Q12 18 15 16",
+      "M6 4H18L22 10V17L17 22H7L2 17V10ZM8 11H10M14 11H16M9 17H15M10 4V7H14",
+      "M6 4H18L21 9V18L17 22H7L3 18V9ZM8 11H10M14 11H16M9 17H15M9 4V7H13"
+    ],
+    "building": [
+      "M4 21V3H16V21M16 9H21V21M2 21H23M8 7H12M8 11H12M8 15H12",
+      "M3 2H17V22H3ZM17 8H22V22H17M7 6H10M7 10H10M7 14H10M12 18V22",
+      "M3 2H17V22H3ZM7 2V22M3 7H17M3 12H17M3 17H17M17 8H22V22"
+    ],
+    "water": [
+      "M12 2Q3 12 3 15A9 9 0 0 0 21 15Q21 12 12 2ZM7 15Q7 19 11 19",
+      "M12 2L3 13V18L7 22H17L21 18V13ZM7 15V18H11",
+      "M12 2L3 13V18L7 22H17L21 18V13ZM3 15H21M7 18H17"
+    ],
+    "coins": [
+      "M3 7Q12 1 21 7Q12 13 3 7ZM3 7V12Q12 18 21 12V7M3 12V17Q12 23 21 17V12",
+      "M3 4H21V10H3ZM3 10V16H21V10M3 16V22H21V16M7 4V10M16 10V16M7 16V22",
+      "M3 5H21V21H3ZM3 10H21M3 15H21M8 5V10M16 10V15M8 15V21"
+    ],
+    "network": [
+      "M3 8Q12 0 21 8M6 12Q12 6 18 12M9 16Q12 13 15 16M12 20V21",
+      "M2 7L7 3H17L22 7M6 12L9 9H15L18 12M10 17L12 15L14 17M12 21V22",
+      "M3 4H21V20H3ZM6 8H18M8 12H16M11 16H13"
+    ],
+    "bell": [
+      "M5 17V10A7 7 0 0 1 19 10V17L21 19H3ZM10 22H14M12 2V3",
+      "M4 8L8 3H16L20 8V17L22 20H2L4 17ZM9 23H15",
+      "M5 8L8 4H16L19 8V17L21 20H3L5 17ZM12 1V4M9 23H15M5 16H19"
+    ],
+    "horn": [
+      "M3 8H7L20 3V15L7 10H3ZM7 10V21H12L10 12",
+      "M3 7H8L21 2V16L8 11H3ZM8 12H12V21H8",
+      "M3 7H8L21 2V16L8 11H3ZM8 12V21H12V14M17 5V13"
+    ],
+    "lantern": [
+      "M8 3H16M12 1V3M7 6Q2 12 7 18H17Q22 12 17 6ZM8 21H16M12 21V24",
+      "M7 5H17L21 10V15L17 19H7L3 15V10ZM8 2H16M8 22H16M12 22V24",
+      "M7 5H17L21 10V15L17 19H7L3 15V10ZM8 2H16M8 22H16M12 22V24M3 23H9M15 23H21"
+    ],
+    "ambulance": [
+      "M3 7H15V18H3ZM15 10H20L23 15V18H15M8 9V15M5 12H11M9 20A2 2 0 1 1 5 20A2 2 0 1 1 9 20M21 20A2 2 0 1 1 17 20A2 2 0 1 1 21 20",
+      "M2 6H15V18H2ZM15 10H20L23 15V18H15M8 9V15M5 12H11M4 18H8V22H4ZM17 18H21V22H17",
+      "M2 6H15V18H2ZM15 10H20L23 15V18H15M8 9V15M5 12H11M4 18H8V22H4ZM17 18H21V22H17M3 23H9M15 23H21"
+    ],
+    "washer": [
+      "M4 2H20V22H4ZM4 7H20M17 14A5 5 0 1 1 7 14A5 5 0 1 1 17 14M7 4H8M11 4H12",
+      "M3 2H21V22H3ZM3 7H21M7 10H17V19H7ZM7 4H9M13 4H17",
+      "M3 2H21V22H3ZM3 7H21M7 10H17V19H7ZM7 4H9M13 4H17M3 23H9M15 23H21"
+    ],
+    "robot": [
+      "M5 7H19V20H5ZM8 11H9M15 11H16M8 16H16M12 7V3M3 10V17M21 10V17",
+      "M4 6H20V21H4ZM12 2V6M7 10H10V13H7ZM14 10H17V13H14ZM8 17H16",
+      "M4 6H20V21H4ZM12 2V6M7 10H10V13H7ZM14 10H17V13H14ZM8 17H16M3 23H9M15 23H21"
+    ],
+    "box": [
+      "M3 6H21V21H3ZM3 6L7 2H17L21 6M8 11H16",
+      "M3 3H21V21H3ZM3 8H21M8 12H16V16H8",
+      "M3 3H21V21H3ZM3 8H21M8 3V8M16 3V8M8 12H16"
+    ],
+    "arm": [
+      "M4 21V13L8 4H13V8H10L9 13Q20 8 21 17Q20 22 13 22Z",
+      "M3 21V12L8 3H14V8H10L9 13H18L22 17L19 22H10Z",
+      "M3 21V12L8 3H14V8H10L9 13H18L22 17L19 22H10ZM3 23H9M15 23H21"
+    ],
+    "motorbike": [
+      "M9 17A4 4 0 1 1 1 17A4 4 0 1 1 9 17M23 17A4 4 0 1 1 15 17A4 4 0 1 1 23 17M5 17L10 9H17L19 17M3 9H9M15 4H19L21 9",
+      "M1 13H9V21H1ZM15 13H23V21H15ZM5 17L10 9H17L19 17M3 9H9M15 4H19V9",
+      "M1 13H9V21H1ZM15 13H23V21H15ZM5 17L10 9H17L19 17M3 9H9M15 4H19V9M3 23H9M15 23H21"
+    ],
+    "wand": [
+      "M4 21L17 8L21 12L8 25M8 3V7M6 5H10M18 1V5M16 3H20",
+      "M3 20L16 7L20 11L7 24ZM6 3H10M8 1V5M18 1V5M16 3H20",
+      "M3 20L16 7L20 11L7 24ZM6 3H10M8 1V5M18 1V5M16 3H20M3 23H9M15 23H21"
+    ],
+    "axe": [
+      "M5 22L16 3M11 3L19 7Q24 10 20 15L8 8",
+      "M5 22L16 3M10 2L21 8V14L17 16L7 8Z",
+      "M5 22L16 3M10 2L21 8V14L17 16L7 8ZM3 23H9M15 23H21"
+    ],
+    "beer": [
+      "M4 7H16V21H4ZM16 8H21V17H16M4 7Q1 3 5 2Q8 0 11 3Q15 0 17 4V7M8 10V17M12 10V17",
+      "M3 6H17V22H3ZM17 8H22V18H17M3 6V2H7L9 4L12 2H17V6M7 10V18M12 10V18",
+      "M3 6H17V22H3ZM17 8H22V18H17M3 6V2H7L9 4L12 2H17V6M7 10V18M12 10V18M3 23H9M15 23H21"
+    ],
+    "stroller": [
+      "M4 3H10Q19 3 20 12H5ZM4 3L2 2M6 13L17 20M18 12L7 20M7 22H8M18 22H19",
+      "M4 3H10L20 10V13H5ZM4 3H2M6 13L18 21M18 13L7 21M5 21H9M17 21H21",
+      "M4 3H10L20 10V13H5ZM4 3H2M6 13L18 21M18 13L7 21M5 21H9M17 21H21M3 23H9M15 23H21"
+    ],
+    "shuttle": [
+      "M3 3L18 9L21 17Q18 23 13 20ZM3 3L15 16M7 3L19 15M3 7L15 19",
+      "M2 2L18 8L22 17L18 22L9 18ZM2 2L17 17M7 3L20 16M3 7L16 20",
+      "M2 2L18 8L22 17L18 22L9 18ZM2 2L17 17M7 3L20 16M3 7L16 20M3 23H9M15 23H21"
+    ],
+    "suitcase": [
+      "M4 7H20V22H4ZM8 7V3H16V7M8 11V18M16 11V18",
+      "M3 7H21V22H3ZM8 7V2H16V7M7 7V22M17 7V22",
+      "M3 7H21V22H3ZM8 7V2H16V7M7 7V22M17 7V22M3 23H9M15 23H21"
+    ],
+    "bread": [
+      "M5 22V10Q0 8 3 4Q7 0 12 3Q17 0 21 4Q24 8 19 10V22ZM8 17H16",
+      "M5 22V10L2 8V4L7 2H17L22 4V8L19 10V22ZM8 16H16",
+      "M5 22V10L2 8V4L7 2H17L22 4V8L19 10V22ZM8 16H16M3 23H9M15 23H21"
+    ],
+    "balloon": [
+      "M18 9Q18 17 12 18Q6 17 6 9A6 6 0 1 1 18 9ZM12 18V22L9 24",
+      "M6 3H18L21 8L17 16L12 19L7 16L3 8ZM12 19V22H9V24",
+      "M6 3H18L21 8L17 16L12 19L7 16L3 8ZM12 19V22H9V24M3 23H9M15 23H21"
+    ],
+    "list": [
+      "M4 3H20V21H4ZM7 7H9M12 7H17M7 12H9M12 12H17M7 17H9M12 17H17",
+      "M3 3H21V21H3ZM3 9H21M3 15H21M10 3V21",
+      "M3 3H21V21H3ZM3 9H21M3 15H21M10 3V21M3 23H9M15 23H21"
+    ],
+    "grain": [
+      "M12 23V3M12 10Q3 8 4 3Q11 3 12 10M12 16Q3 14 4 9Q11 9 12 16M12 10Q21 8 20 3Q13 3 12 10M12 16Q21 14 20 9Q13 9 12 16",
+      "M12 23V2M12 10L4 6V2L12 6L20 2V6ZM12 17L4 13V9L12 13L20 9V13Z",
+      "M12 23V2M12 10L4 6V2L12 6L20 2V6ZM12 17L4 13V9L12 13L20 9V13ZM3 23H9M15 23H21"
+    ],
+    "barn": [
+      "M3 10L12 3L21 10V22H3ZM3 10H21M7 22V14H17V22M7 14L17 22M17 14L7 22",
+      "M2 10L12 2L22 10V22H2ZM7 22V13H17V22M7 13L17 22M17 13L7 22",
+      "M2 10L12 2L22 10V22H2ZM7 22V13H17V22M7 13L17 22M17 13L7 22M3 23H9M15 23H21"
+    ],
+    "oil": [
+      "M4 3H20M4 21H20M6 3V21M18 3V21M12 7Q7 13 10 15Q16 18 16 13Z",
+      "M4 3H20V21H4ZM4 7H20M4 17H20M12 9L9 13L12 16L15 13Z",
+      "M4 3H20V21H4ZM4 7H20M4 17H20M12 9L9 13L12 16L15 13ZM3 23H9M15 23H21"
+    ],
+    "sink": [
+      "M3 13H21V18Q21 22 17 22H7Q3 22 3 18ZM8 13V6Q8 1 14 3V7M16 13V10",
+      "M2 13H22V19L19 22H5L2 19ZM8 13V3H15V7M17 13V10",
+      "M2 13H22V19L19 22H5L2 19ZM8 13V3H15V7M17 13V10M3 23H9M15 23H21"
+    ],
+    "battery": [
+      "M6 4H18V22H6ZM10 1H14M10 8H14M10 12H14M10 16H14",
+      "M5 4H19V22H5ZM9 1H15V4M8 8H16V18H8",
+      "M5 4H19V22H5ZM9 1H15V4M8 8H16V18H8M3 23H9M15 23H21"
+    ],
+    "palm": [
+      "M12 22V8M3 22H21M12 8Q3 0 2 10Q8 7 12 8Q20 1 22 11Q17 9 12 8M12 8Q15 2 12 1",
+      "M12 23V8M3 23H21M12 8L5 3L1 11L9 7M12 8L18 3L23 11L15 7M12 8V1",
+      "M12 23V8M3 23H21M12 8L5 3L1 11L9 7M12 8L18 3L23 11L15 7M12 8V1M3 23H9M15 23H21"
+    ],
+    "bed": [
+      "M3 5V21M3 17H21V21M3 10H8V17M8 9H18Q21 9 21 12V17",
+      "M2 4V22M2 17H22V22M5 8H10V14H5ZM10 9H22V17",
+      "M2 4V22M2 17H22V22M5 8H10V14H5ZM10 9H22V17M3 23H9M15 23H21"
+    ],
+    "binocular": [
+      "M4 3H9V10H4ZM15 3H20V10H15ZM2 10H10V22H2ZM14 10H22V22H14ZM10 12H14",
+      "M3 2H9V9H3ZM15 2H21V9H15ZM1 9H10V22H1ZM14 9H23V22H14ZM10 11H14",
+      "M3 2H9V9H3ZM15 2H21V9H15ZM1 9H10V22H1ZM14 9H23V22H14ZM10 11H14M3 23H9M15 23H21"
+    ],
+    "brush": [
+      "M5 2H19V9H5ZM9 9V14H15V9M12 14V23",
+      "M3 2H21V9H3ZM8 9H16V14H8ZM10 14H14V23H10",
+      "M3 2H21V9H3ZM8 9H16V14H8ZM10 14H14V23H10M3 23H9M15 23H21"
+    ],
+    "bottle": [
+      "M9 2H15M12 2V6M7 6H17V22H7ZM7 13H17",
+      "M8 1H16V5H8ZM6 7H18V22H6ZM6 12H18",
+      "M8 1H16V5H8ZM6 7H18V22H6ZM6 12H18M3 23H9M15 23H21"
+    ],
+    "bow": [
+      "M4 3Q22 12 4 21M4 3L10 12L4 21M3 12H22M18 8L22 12L18 16",
+      "M4 2L17 12L4 22M4 2L9 12L4 22M2 12H23M19 8L23 12L19 16",
+      "M4 2L17 12L4 22M4 2L9 12L4 22M2 12H23M19 8L23 12L19 16M3 23H9M15 23H21"
+    ],
+    "bowl": [
+      "M3 11H21Q20 22 12 22Q4 22 3 11ZM16 11L20 3",
+      "M2 11H22L19 21H5ZM15 11L20 2M7 24H17",
+      "M2 11H22L19 21H5ZM15 11L20 2M7 24H17M3 23H9M15 23H21"
+    ],
+    "ball": [
+      "M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M9 3Q18 12 9 21M3 12H21",
+      "M7 3H17L22 8V17L17 22H7L2 17V8ZM12 3V22M3 12H22",
+      "M7 3H17L22 8V17L17 22H7L2 17V8ZM12 3V22M3 12H22M3 23H9M15 23H21"
+    ],
+    "spoon": [
+      "M14 11L5 22M20 4Q24 8 18 12Q13 15 11 11Q8 7 15 3Q18 1 20 4",
+      "M13 12L4 22M12 3H19L22 6V11L17 14H12L9 11V7Z",
+      "M13 12L4 22M12 3H19L22 6V11L17 14H12L9 11V7ZM3 23H9M15 23H21"
+    ],
+    "boxing": [
+      "M3 7Q4 2 9 3H17Q21 3 21 7V14L18 17V22H7V17Q3 15 3 11ZM7 17H18",
+      "M3 6L6 3H18L21 6V14L18 17V22H7V17L3 13ZM7 17H18",
+      "M3 6L6 3H18L21 6V14L18 17V22H7V17L3 13ZM7 17H18M3 23H9M15 23H21"
+    ],
+    "moon": [
+      "M16 2A10 10 0 1 0 22 18A10 10 0 0 1 16 2",
+      "M14 2H8L2 8V16L8 22H16L22 16L14 17L9 12L10 6Z",
+      "M14 2H8L2 8V16L8 22H16L22 16L14 17L9 12L10 6ZM3 23H9M15 23H21"
+    ],
+    "broom": [
+      "M13 11L21 2M12 10L19 17L14 23L2 12L7 6ZM6 12L14 20",
+      "M13 11L22 2M7 6L20 19L15 24L1 11ZM5 12L14 21M8 9L17 18",
+      "M13 11L22 2M7 6L20 19L15 24L1 11ZM5 12L14 21M8 9L17 18M3 23H9M15 23H21"
+    ],
+    "cup": [
+      "M4 5H17V16Q15 21 10 21Q5 21 4 16ZM17 7H21V14H17M2 23H20",
+      "M3 4H17V17L13 21H7L3 17ZM17 7H22V15H17M2 23H21",
+      "M3 4H17V17L13 21H7L3 17ZM17 7H22V15H17M2 23H21M3 23H9M15 23H21"
+    ],
+    "cake": [
+      "M3 12H21V22H3ZM3 16Q6 12 9 16Q12 20 15 16Q18 12 21 16M12 12V6M12 2Q7 7 12 7Q17 7 12 2",
+      "M3 12H21V22H3ZM3 16L6 14L10 17L14 14L18 17L21 15M10 6H14V12M12 1V3",
+      "M3 12H21V22H3ZM3 16L6 14L10 17L14 14L18 17L21 15M10 6H14V12M12 1V3M3 23H9M15 23H21"
+    ],
+    "aperture": [
+      "M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M8 4L15 16M3 12H17M8 20L15 8M16 4L9 16M21 12H7M16 20L9 8",
+      "M7 3H17L22 8V17L17 22H7L2 17V8ZM7 3L17 17M22 8H7M17 22L7 7M2 17H17",
+      "M7 3H17L22 8V17L17 22H7L2 17V8ZM7 3L17 17M22 8H7M17 22L7 7M2 17H17M3 23H9M15 23H21"
+    ],
+    "candy": [
+      "M7 7Q12 2 17 7Q22 12 17 17Q12 22 7 17Q2 12 7 7ZM7 7L2 3V9ZM17 17L22 21V15Z",
+      "M8 5H16L19 8V16L16 19H8L5 16V8ZM5 8L1 3V11ZM19 16L23 21V13Z",
+      "M8 5H16L19 8V16L16 19H8L5 16V8ZM5 8L1 3V11ZM19 16L23 21V13ZM3 23H9M15 23H21"
+    ],
+    "cat": [
+      "M4 7V2L9 6H15L20 2V14Q19 22 12 22Q5 22 4 14ZM8 12H9M15 12H16M10 17H14",
+      "M3 2L9 6H15L21 2V16L16 22H8L3 16ZM7 12H10M14 12H17M10 17H14",
+      "M3 2L9 6H15L21 2V16L16 22H8L3 16ZM7 12H10M14 12H17M10 17H14M3 23H9M15 23H21"
+    ],
+    "chess": [
+      "M6 21H18M4 18L9 7H15L20 18ZM12 1V6M9 4H15",
+      "M3 21H21V18L15 6H9L3 18ZM12 1V6M8 3H16M7 15H17",
+      "M3 21H21V18L15 6H9L3 18ZM12 1V6M8 3H16M7 15H17M3 23H9M15 23H21"
+    ],
+    "chat": [
+      "M3 3H21V17H9L3 22ZM7 8H17M7 12H14",
+      "M2 3H22V17H10L2 23ZM6 7H18M6 12H14",
+      "M2 3H22V17H10L2 23ZM6 7H18M6 12H14M3 23H9M15 23H21"
+    ],
+    "church": [
+      "M3 22V12L12 5L21 12V22ZM9 22V16H15V22M12 1V7M9 3H15",
+      "M2 22V12L12 4L22 12V22ZM8 22V15H16V22M12 0V5M9 2H15",
+      "M2 22V12L12 4L22 12V22ZM8 22V15H16V22M12 0V5M9 2H15M3 23H9M15 23H21"
+    ],
+    "code": [
+      "M3 3H21V21H3ZM9 7L5 12L9 17M15 7L19 12L15 17",
+      "M2 3H22V21H2ZM8 7L4 12L8 17M16 7L20 12L16 17M13 6L11 18",
+      "M2 3H22V21H2ZM8 7L4 12L8 17M16 7L20 12L16 17M13 6L11 18M3 23H9M15 23H21"
+    ],
+    "coffin": [
+      "M8 2H16L20 8L16 22H8L4 8ZM12 5V14M9 8H15",
+      "M7 2H17L21 8L17 23H7L3 8ZM12 5V15M8 9H16",
+      "M7 2H17L21 8L17 23H7L3 8ZM12 5V15M8 9H16M3 23H9M15 23H21"
+    ],
+    "compass": [
+      "M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M16 6L14 14L6 18L10 10Z",
+      "M3 3H21V21H3ZM17 6L14 14L6 18L9 10Z",
+      "M3 3H21V21H3ZM17 6L14 14L6 18L9 10ZM3 23H9M15 23H21"
+    ],
+    "curtain": [
+      "M3 2H21M4 3V22Q11 17 10 3M20 3V22Q13 17 14 3",
+      "M2 2H22M4 4H10L9 14L4 22ZM14 4H20V22L15 14Z",
+      "M2 2H22M4 4H10L9 14L4 22ZM14 4H20V22L15 14ZM3 23H9M15 23H21"
+    ],
+    "lamp": [
+      "M4 22H19M10 22V16L4 8L13 2M13 2L20 9L11 11ZM15 14L18 17",
+      "M4 23H20M10 23V16L3 8L13 1M13 1L21 9L10 12ZM15 14L19 18",
+      "M4 23H20M10 23V16L3 8L13 1M13 1L21 9L10 12ZM15 14L19 18M3 23H9M15 23H21"
+    ],
+    "vinyl": [
+      "M20 9A8 8 0 1 1 4 9A8 8 0 1 1 20 9M13 9A1 1 0 1 1 11 9A1 1 0 1 1 13 9M3 19H21V23H3Z",
+      "M8 1H16L21 6V13L16 18H8L3 13V6ZM10 7H14V11H10ZM2 20H22V23H2",
+      "M8 1H16L21 6V13L16 18H8L3 13V6ZM10 7H14V11H10ZM2 20H22V23H2M3 23H9M15 23H21"
+    ],
+    "fish": [
+      "M4 12Q12 1 21 12Q12 23 4 12ZM4 12L1 7V17ZM16 10H17",
+      "M5 12L10 5H17L23 12L17 19H10ZM5 12L1 7V17ZM17 10H18",
+      "M5 12L10 5H17L23 12L17 19H10ZM5 12L1 7V17ZM17 10H18M3 23H9M15 23H21"
+    ],
+    "egg": [
+      "M12 2Q22 13 20 18Q18 23 12 23Q6 23 4 18Q2 13 12 2",
+      "M12 2L4 12L3 18L7 23H17L21 18L20 12Z",
+      "M12 2L4 12L3 18L7 23H17L21 18L20 12ZM3 23H9M15 23H21"
+    ],
+    "globe": [
+      "M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M12 3Q3 12 12 21Q21 12 12 3M3 12H21",
+      "M7 3H17L22 8V17L17 22H7L2 17V8ZM12 3V22M3 12H22M5 7H19M5 17H19",
+      "M7 3H17L22 8V17L17 22H7L2 17V8ZM12 3V22M3 12H22M5 7H19M5 17H19M3 23H9M15 23H21"
+    ],
+    "mail": [
+      "M3 4H21V20H3ZM3 6L12 13L21 6",
+      "M2 4H22V20H2ZM2 5L12 13L22 5M2 20L9 12M22 20L15 12",
+      "M2 4H22V20H2ZM2 5L12 13L22 5M2 20L9 12M22 20L15 12M3 23H9M15 23H21"
+    ],
+    "fan": [
+      "M12 12Q3 12 4 6Q7 0 12 6ZM12 12Q12 3 18 4Q24 7 18 12ZM12 12Q21 12 20 18Q17 24 12 18ZM12 12Q12 21 6 20Q0 17 6 12Z",
+      "M12 12L5 9V3H11ZM12 12L15 5H21V11ZM12 12L19 15V21H13ZM12 12L9 19H3V13Z",
+      "M12 12L5 9V3H11ZM12 12L15 5H21V11ZM12 12L19 15V21H13ZM12 12L9 19H3V13ZM3 23H9M15 23H21"
+    ],
+    "flag": [
+      "M5 23V2M5 3Q9 0 14 3Q18 6 22 3V14Q18 17 14 14Q9 11 5 14",
+      "M4 23V2H13L17 5H22V16H15L11 13H4Z",
+      "M4 23V2H13L17 5H22V16H15L11 13H4ZM3 23H9M15 23H21"
+    ],
+    "flower": [
+      "M15 12Q23 6 17 3Q11 0 12 9Q6 1 3 7Q0 13 9 12Q1 18 7 21Q13 24 12 15Q18 23 21 17Q24 11 15 12ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12",
+      "M9 9V2H15V9H22V15H15V22H9V15H2V9ZM9 9H15V15H9",
+      "M9 9V2H15V9H22V15H15V22H9V15H2V9ZM9 9H15V15H9M3 23H9M15 23H21"
+    ],
+    "tree": [
+      "M12 2L4 12H8L2 20H22L16 12H20ZM12 20V24",
+      "M9 2H15L21 10H17L23 20H1L7 10H3ZM10 20H14V24H10",
+      "M9 2H15L21 10H17L23 20H1L7 10H3ZM10 20H14V24H10M3 23H9M15 23H21"
+    ],
+    "fridge": [
+      "M5 2H19V22H5ZM5 10H19M8 5V7M8 14V17",
+      "M4 2H20V22H4ZM4 9H20M7 4V7M7 12V17",
+      "M4 2H20V22H4ZM4 9H20M7 4V7M7 12V17M3 23H9M15 23H21"
+    ],
+    "lemon": [
+      "M5 19Q-1 10 8 5Q18 -1 21 8Q26 16 16 21Q8 25 5 19ZM16 21L9 7",
+      "M3 17V9L9 3H17L23 9V17L17 23H9ZM8 6L20 18",
+      "M3 17V9L9 3H17L23 9V17L17 23H9ZM8 6L20 18M3 23H9M15 23H21"
+    ],
+    "grapes": [
+      "M9 6A3 3 0 1 1 3 6A3 3 0 1 1 9 6M16 6A3 3 0 1 1 10 6A3 3 0 1 1 16 6M13 13A3 3 0 1 1 7 13A3 3 0 1 1 13 13M19 13A3 3 0 1 1 13 13A3 3 0 1 1 19 13M16 20A3 3 0 1 1 10 20A3 3 0 1 1 16 20M13 3L16 1",
+      "M3 4H9V10H3ZM11 4H17V10H11ZM7 12H13V18H7ZM15 12H21V18H15ZM11 20H17V24H11M13 4L17 1",
+      "M3 4H9V10H3ZM11 4H17V10H11ZM7 12H13V18H7ZM15 12H21V18H15ZM11 20H17V24H11M13 4L17 1M3 23H9M15 23H21"
+    ],
+    "watermelon": [
+      "M3 3L21 21Q3 28 1 9ZM6 6L18 18Q7 22 4 11M8 10H9M11 14H12",
+      "M3 3L22 22H12L3 17L1 10ZM7 7L18 18H12L6 14M8 11H9M11 14H12",
+      "M3 3L22 22H12L3 17L1 10ZM7 7L18 18H12L6 14M8 11H9M11 14H12M3 23H9M15 23H21"
+    ],
+    "burger": [
+      "M3 9Q12 -3 21 9ZM2 13H22M3 17H21V22H3M7 5H8M14 5H15",
+      "M3 9V6L8 2H16L21 6V9ZM2 13H22M3 17H21V22H3ZM7 5H9M14 5H16",
+      "M3 9V6L8 2H16L21 6V9ZM2 13H22M3 17H21V22H3ZM7 5H9M14 5H16M3 23H9M15 23H21"
+    ],
+    "tools": [
+      "M3 3L8 5L9 10L22 21M21 3L18 6V10L4 23M3 3L3 8L7 11M21 3H16L13 7",
+      "M2 2L8 4L10 10L22 22M22 2L18 6V10L4 24M2 2V8L6 10M22 2H16L12 6",
+      "M2 2L8 4L10 10L22 22M22 2L18 6V10L4 24M2 2V8L6 10M22 2H16L12 6M3 23H9M15 23H21"
+    ],
+    "key": [
+      "M14 8A6 6 0 1 1 2 8A6 6 0 1 1 14 8M12 12L22 22M17 17L20 14M20 20L23 17",
+      "M5 2H11L15 6V12L11 16H5L1 12V6ZM12 13L22 23M17 18L20 15M20 21L23 18",
+      "M5 2H11L15 6V12L11 16H5L1 12V6ZM12 13L22 23M17 18L20 15M20 21L23 18M3 23H9M15 23H21"
+    ],
+    "shoe": [
+      "M3 14L9 12L11 5H15L17 12L22 15V21H3ZM3 17H22M13 9H17",
+      "M2 14L8 11L10 4H15L18 12L23 16V21H2ZM2 18H23M12 8H16M11 11H18",
+      "M2 14L8 11L10 4H15L18 12L23 16V21H2ZM2 18H23M12 8H16M11 11H18M3 23H9M15 23H21"
+    ],
+    "cutlery": [
+      "M5 2V9Q8 13 11 9V2M8 2V23M18 2V23M18 2Q12 7 18 12",
+      "M3 2V10H11V2M7 2V23M18 2V23M18 2L14 10V13H18",
+      "M3 2V10H11V2M7 2V23M18 2V23M18 2L14 10V13H18M3 23H9M15 23H21"
+    ],
+    "sprout": [
+      "M12 23V12Q1 12 3 3Q12 3 12 12Q12 1 22 2Q22 12 12 12M3 23H21",
+      "M12 23V12L3 11V3H7L12 8L17 2H22V9L17 13H12M3 23H21",
+      "M12 23V12L3 11V3H7L12 8L17 2H22V9L17 13H12M3 23H21M3 23H9M15 23H21"
+    ],
+    "umbrella": [
+      "M2 11Q12 -5 22 11ZM12 11V20Q12 24 7 22V20",
+      "M2 11L6 4H18L22 11ZM12 11V22H7V19",
+      "M2 11L6 4H18L22 11ZM12 11V22H7V19M3 23H9M15 23H21"
+    ],
+    "watch": [
+      "M8 2H16L17 7V17L16 22H8L7 17V7ZM12 8V12L15 14",
+      "M8 1H16V5H19V19H16V23H8V19H5V5H8ZM12 8V12H16",
+      "M8 1H16V5H19V19H16V23H8V19H5V5H8ZM12 8V12H16M3 23H9M15 23H21"
+    ],
+    "sun": [
+      "M17 12A5 5 0 1 1 7 12A5 5 0 1 1 17 12M12 1V4M12 20V23M1 12H4M20 12H23M4 4L6 6M18 18L20 20M4 20L6 18M18 6L20 4",
+      "M8 7H16L18 10V15L15 18H9L6 15V10ZM12 1V4M12 20V23M1 12H4M20 12H23M3 3L6 6M18 18L21 21M3 21L6 18M18 6L21 3",
+      "M8 7H16L18 10V15L15 18H9L6 15V10ZM12 1V4M12 20V23M1 12H4M20 12H23M3 3L6 6M18 18L21 21M3 21L6 18M18 6L21 3M3 23H9M15 23H21"
+    ],
+    "tie": [
+      "M8 2H16L14 7L17 19L12 23L7 19L10 7ZM10 7H14",
+      "M7 1H17L14 7L17 19L12 24L7 19L10 7ZM10 7H14",
+      "M7 1H17L14 7L17 19L12 24L7 19L10 7ZM10 7H14M3 23H9M15 23H21"
+    ],
+    "stool": [
+      "M5 4H19L21 9H3ZM6 9L3 23M18 9L21 23M5 16H19",
+      "M4 3H20V9H4ZM7 9L3 23M17 9L21 23M5 17H19",
+      "M4 3H20V9H4ZM7 9L3 23M17 9L21 23M5 17H19M3 23H9M15 23H21"
+    ],
+    "hanger": [
+      "M9 6Q9 1 13 2Q18 4 12 9V12L2 20H22L12 12",
+      "M8 6V2H16V7L12 10V13L2 21H22L12 13",
+      "M8 6V2H16V7L12 10V13L2 21H22L12 13M3 23H9M15 23H21"
+    ],
+    "telescope": [
+      "M3 11L17 4L21 12L7 18ZM11 17L8 24M14 16L18 24M17 4L19 3L23 11L21 12",
+      "M2 11L17 3L22 12L7 20ZM10 18L7 24M14 16L19 24M17 3L20 2L24 10L22 12",
+      "M2 11L17 3L22 12L7 20ZM10 18L7 24M14 16L19 24M17 3L20 2L24 10L22 12M3 23H9M15 23H21"
+    ],
+    "bear": [
+      "M6 7A3 3 0 1 1 10 3M14 3A3 3 0 1 1 18 7M5 9H19V19L16 22H8L5 19ZM8 12H9M15 12H16M10 17H14",
+      "M3 2H9V8H3ZM15 2H21V8H15ZM5 7H19V19L16 22H8L5 19ZM8 12H10M14 12H16M10 17H14",
+      "M3 2H9V8H3ZM15 2H21V8H15ZM5 7H19V19L16 22H8L5 19ZM8 12H10M14 12H16M10 17H14M3 23H9M15 23H21"
+    ],
+    "racket": [
+      "M20 9Q20 17 13 17Q6 17 6 9Q6 1 13 1Q20 1 20 9ZM9 15L1 23M8 7H18M8 11H18M12 3V15",
+      "M9 1H17L21 5V13L17 17H9L5 13V5ZM9 16L1 24M10 4V14M15 4V14M8 7H18M8 11H18",
+      "M9 1H17L21 5V13L17 17H9L5 13V5ZM9 16L1 24M10 4V14M15 4V14M8 7H18M8 11H18M3 23H9M15 23H21"
+    ],
+    "diaper": [
+      "M3 4H21V12Q21 23 12 23Q3 23 3 12ZM3 9H21M3 13Q10 13 10 22M21 13Q14 13 14 22",
+      "M2 3H22V14L17 23H7L2 14ZM2 8H22M2 13L10 18V23M22 13L14 18V23",
+      "M2 3H22V14L17 23H7L2 14ZM2 8H22M2 13L10 18V23M22 13L14 18V23M3 23H9M15 23H21"
+    ],
+    "hat": [
+      "M2 17Q12 23 22 17L18 12H6ZM6 12L8 3H16L18 12M7 9H17",
+      "M2 17L6 12L8 3H16L18 12L22 17L18 21H6ZM6 12H18",
+      "M2 17L6 12L8 3H16L18 12L22 17L18 21H6ZM6 12H18M3 23H9M15 23H21"
+    ],
+    "pin": [
+      "M19 9Q19 16 12 22Q5 16 5 9A7 7 0 1 1 19 9ZM15 9A3 3 0 1 1 9 9A3 3 0 1 1 15 9",
+      "M7 2H17L21 6V12L12 23L3 12V6ZM9 7H15V13H9",
+      "M7 2H17L21 6V12L12 23L3 12V6ZM9 7H15V13H9M3 23H9M15 23H21"
+    ],
+    "film": [
+      "M3 5H21V20H3ZM3 9H21M7 5V9M12 5V9M17 5V9M9 12L15 15L9 18Z",
+      "M2 4H22V21H2ZM2 9H22M6 4V9M12 4V9M18 4V9M9 12L16 15L9 18Z",
+      "M2 4H22V21H2ZM2 9H22M6 4V9M12 4V9M18 4V9M9 12L16 15L9 18ZM3 23H9M15 23H21"
+    ],
+    "scroll": [
+      "M5 3H19Q23 3 21 7H17V20Q17 24 12 22H3V18H13V3M5 3Q1 3 3 7H9",
+      "M4 2H20V7H16V22H3V17H12V2M4 2V7H9M3 17V22H12",
+      "M4 2H20V7H16V22H3V17H12V2M4 2V7H9M3 17V22H12M3 23H9M15 23H21"
+    ],
+    "swim": [
+      "M8 5A2 2 0 1 1 4 5A2 2 0 1 1 8 5M5 12L12 8L18 12L21 7M2 17Q5 14 8 17Q11 20 14 17Q17 14 22 17M2 22Q5 19 8 22Q11 25 14 22Q17 19 22 22",
+      "M4 2H9V7H4ZM3 13L11 8L18 12L22 7M2 17L6 15L10 18L14 15L18 18L22 16M2 22L6 20L10 23L14 20L18 23L22 21",
+      "M4 2H9V7H4ZM3 13L11 8L18 12L22 7M2 17L6 15L10 18L14 15L18 18L22 16M2 22L6 20L10 23L14 20L18 23L22 21M3 23H9M15 23H21"
+    ],
+    "wardrobe": [
+      "M3 2H21V22H3ZM12 2V22M8 10V15M16 10V15",
+      "M2 2H22V22H2ZM12 2V22M7 9H9V15H7ZM15 9H17V15H15",
+      "M2 2H22V22H2ZM12 2V22M7 9H9V15H7ZM15 9H17V15H15M3 23H9M15 23H21"
+    ],
+    "usb": [
+      "M5 11L14 2L22 10L13 19Q7 25 2 20Q-2 16 5 11ZM14 2L22 10M14 7L16 9M17 10L19 12",
+      "M4 11L14 1L23 10L13 20L7 23L1 17ZM10 5L19 14M14 6L17 9M18 10L20 12",
+      "M4 11L14 1L23 10L13 20L7 23L1 17ZM10 5L19 14M14 6L17 9M18 10L20 12M3 23H9M15 23H21"
+    ],
+    "sock": [
+      "M9 2H19V14L11 23H5Q0 21 3 18L9 12ZM9 7H19",
+      "M8 1H20V15L11 24H3L1 19L8 12ZM8 7H20",
+      "M8 1H20V15L11 24H3L1 19L8 12ZM8 7H20M3 23H9M15 23H21"
+    ],
+    "trophy": [
+      "M6 2H18V11Q18 17 12 17Q6 17 6 11ZM6 4H2V9L6 12M18 4H22V9L18 12M12 17V22M7 22H17",
+      "M5 2H19V11L15 17H9L5 11ZM5 4H1V10L6 13M19 4H23V10L18 13M10 17V22H14V17M6 23H18",
+      "M5 2H19V11L15 17H9L5 11ZM5 4H1V10L6 13M19 4H23V10L18 13M10 17V22H14V17M6 23H18M3 23H9M15 23H21"
+    ],
+    "share": [
+      "M8 7L17 3M8 17L17 21M7 9A3 3 0 1 1 7 15A3 3 0 1 1 7 9M22 3A3 3 0 1 1 16 3A3 3 0 1 1 22 3M22 21A3 3 0 1 1 16 21A3 3 0 1 1 22 21",
+      "M2 9H8V15H2ZM16 1H22V7H16ZM16 17H22V23H16ZM8 10L16 5M8 14L16 19",
+      "M3 9H8V15H3ZM16 1H21V7H16ZM16 17H21V23H16ZM8 10L16 5M8 14L16 19"
+    ],
+    "folder": [
+      "M3 5H9L12 8H21V21H3Z",
+      "M2 4H9L12 7H22V21H2ZM2 11H22",
+      "M3 4H9L12 7H21V21H3ZM3 11H21M7 15H17"
+    ],
+    "scan": [
+      "M3 8V3H8M16 3H21V8M3 16V21H8M16 21H21V16M6 12H18M8 8H16M8 16H16",
+      "M2 8V2H8M16 2H22V8M2 16V22H8M16 22H22V16M7 7H17V17H7ZM2 12H22",
+      "M2 8V2H8M16 2H22V8M2 16V22H8M16 22H22V16M7 7H17V17H7ZM2 12H22M12 2V5M12 19V22"
+    ],
+    "fontplus": [
+      "M2 20L8 3L14 20M5 13H11M19 7V17M15 12H23",
+      "M2 21L7 3H10L15 21M5 14H12M19 6V18M15 12H23",
+      "M2 21L8 3L14 21M5 14H11M19 7V17M15 12H23M1 23H15"
+    ],
+    "fontminus": [
+      "M2 20L8 3L14 20M5 13H11M16 12H23",
+      "M2 21L7 3H10L15 21M5 14H12M16 11H23V13H16",
+      "M2 21L8 3L14 21M5 14H11M16 12H23M1 23H15"
+    ],
+    "help": [
+      "M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12M8 8Q8 3 14 6Q18 9 12 12V14M12 17V18",
+      "M3 3H21V21H3ZM8 8V6H16V10L12 13V15M12 18V19",
+      "M3 3H21V21H3ZM8 8V6H16V10L12 13V15M12 18V19M3 23H21"
+    ]
+  },
+  "customSymbols": 0
+}

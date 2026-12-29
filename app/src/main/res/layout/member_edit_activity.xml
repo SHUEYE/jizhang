@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/icon_layout" android:layout_width="68.0dip" android:layout_height="68.0dip" android:layout_marginTop="16.0dip" android:layout_marginBottom="16.0dip">
+        <ImageView android:id="@id/img_icon" android:background="@drawable/bg_circle" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <ImageView android:layout_gravity="bottom|center|right" android:background="@drawable/ic_theme_circle" android:padding="4.0dip" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/ic_setting" android:backgroundTint="?colorPrimaryContainer" app:tint="?colorOnPrimaryContainer" />
+    </FrameLayout>
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/edt_name_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="8.0dip" android:hint="@string/detail_member_name">
+        <com.google.android.material.textfield.TextInputEditText android:id="@id/edt_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="30" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.button.MaterialButton android:id="@id/btn_save" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="16.0dip" android:text="@string/action_save" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="4.0dip" android:paddingBottom="4.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/img_icon" android:layout_width="7.0dip" android:layout_height="7.0dip" android:layout_marginRight="8.0dip" android:src="@drawable/ic_theme_circle" />
+    <TextView android:textSize="13.5sp" android:id="@id/tv_name" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_weight="1.0" style="@style/Text.Medium.SingleLine" />
+    <com.cxincx.jz.widget.AmountTextView android:textSize="13.5sp" android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Medium.SingleLine" />
+</LinearLayout>

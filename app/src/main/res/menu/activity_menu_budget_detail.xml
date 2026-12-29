@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_action_edit" android:id="@id/action_edit" android:orderInCategory="100" android:title="@string/action_edit" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_action_chart" android:id="@id/action_chart" android:orderInCategory="100" android:title="@string/menu_chart" app:showAsAction="always" />
+</menu>

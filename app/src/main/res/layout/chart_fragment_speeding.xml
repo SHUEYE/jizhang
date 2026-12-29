@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/card_speeding" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/chart_height">
+                <com.google.android.material.tabs.TabLayout android:id="@id/tab_speeding" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="40.0dip" app:tabMinWidth="0.0dip" app:tabMode="fixed" style="@style/Widget.Material3.TabLayout.OnSurface">
+                    <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_select_item_type" />
+                    <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_select_type" />
+                    <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_tag" />
+                    <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_member_title" />
+                    <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_shop_title" />
+                    <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/menu_account" />
+                </com.google.android.material.tabs.TabLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/chart_speeding_pie_layout" android:background="?selectableItemBackground" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/chart_layout_height">
+                    <com.github.mikephil.charting.charts.PieChart android:id="@id/chart_speeding_pie" android:layout_width="@dimen/chart_height" android:layout_height="@dimen/chart_height" />
+                    <com.cxincx.base.widget.EmptyNonClickableRecyclerView android:id="@id/chart_speeding_list" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_weight="1.0" android:nestedScrollingEnabled="false" />
+                    <com.cxincx.jz.chart.widget.HorizontalRatioChartView android:id="@+id/chart_speeding_ratio" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <com.cxincx.jz.chart.widget.BubbleRatioChartView android:id="@+id/chart_speeding_bubble" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <TextView android:gravity="center_horizontal" android:id="@id/tv_empty_speeding" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/chart_empty_speeding_month" style="@style/Text.EmptyTip" />
+                </LinearLayout>
+            </LinearLayout>
+            <include android:id="@id/layout_tip" android:visibility="visible" layout="@layout/tool_tip_view" />
+            <androidx.core.widget.ContentLoadingProgressBar android:layout_gravity="center" android:id="@id/speeding_loading" android:layout_width="32.0dip" android:layout_height="32.0dip" style="@style/Widget.AppCompat.ProgressBar" />
+        </FrameLayout>
+        <include layout="@layout/include_line_padding" />
+        <LinearLayout android:orientation="vertical" android:id="@id/card_speeding_every_month" android:background="?selectableItemBackground" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:text="@string/chart_type_speeding_month" style="@style/Text.Category.OnCard" />
+                <TextView android:textSize="11.5sp" android:textColor="?colorOnSurfaceVariant" android:gravity="center_vertical" android:id="@+id/btn_chart_style_speeding" android:background="@drawable/bg_chart_style_chip" android:paddingLeft="10.0dip" android:paddingTop="4.0dip" android:paddingRight="10.0dip" android:paddingBottom="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginRight="16.0dip" android:text="图表样式" android:drawablePadding="4.0dip" app:drawableLeftCompat="@drawable/ic_chart_style" app:drawableTint="?colorOnSurfaceVariant" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/chart_height_line" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip">
+                <com.github.mikephil.charting.charts.LineChart android:id="@id/chart_speeding_line" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.cxincx.jz.chart.widget.CapsuleBarChartView android:id="@+id/chart_speeding_capsule" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.cxincx.jz.chart.widget.ComboBarLineChartView android:id="@+id/chart_speeding_combo" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.cxincx.jz.chart.widget.SharpLineChartView android:id="@+id/chart_speeding_sharp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            </FrameLayout>
+        </LinearLayout>
+        <include layout="@layout/include_line_padding" />
+        <TextView android:gravity="center_vertical" android:id="@id/speeding_text" android:background="?selectableItemBackground" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/item_height" android:maxLines="2" android:drawablePadding="8.0dip" app:drawableLeftCompat="@drawable/ic_circle_small" style="@style/Text.Medium" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yanzhenjie.recyclerview.SwipeRecyclerView android:id="@id/rv_item" android:paddingBottom="16.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/rv_group" />
+    <com.cxincx.base.widget.BottomSheetRecyclerView android:id="@id/rv_group" android:background="?colorSurfaceContainer" android:paddingBottom="16.0dip" android:clipToPadding="false" android:layout_width="108.0dip" android:layout_height="fill_parent" />
+</RelativeLayout>

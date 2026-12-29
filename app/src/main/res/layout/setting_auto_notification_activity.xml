@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.cxincx.jz.widget.CommonOptionTextView android:id="@+id/layout_notify_bill_status" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginRight="@dimen/content_margin" app:optionPosition="top" app:optionTitle="通知使用权状态" />
+    <TextView android:id="@+id/tv_notify_bill_tip" android:background="@drawable/common_item_bg_bottom" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginRight="@dimen/content_margin" android:text="温馨提示：监听微信、支付宝及银行的支付与收款通知，不受应用页面改版影响，且自动与无障碍记账去重，不会重复弹窗。" style="@style/Text.Small" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@+id/switch_notify_bill_enable" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" app:cs_title="开启通知栏记账" app:cs_sub_title="收到支付或收款系统通知时，立即弹出记账卡片" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="监听范围" style="@style/Text.Category" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@+id/switch_notify_wechat" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="微信支付通知" app:cs_sub_title="识别微信支付、收款到账与服务通知，自动过滤普通聊天消息" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@+id/switch_notify_alipay" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="支付宝通知" app:cs_sub_title="识别支付宝消费、收款、花呗与退款通知" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@+id/switch_notify_bank" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="云闪付及银行通知" app:cs_sub_title="识别云闪付、主流银行与数字人民币的动账通知" />
+</LinearLayout>

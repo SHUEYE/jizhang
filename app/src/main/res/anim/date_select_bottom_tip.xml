@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<translate android:duration="500" android:repeatCount="infinite" android:repeatMode="reverse" android:fromXDelta="-4.999995%" android:toXDelta="4.999995%"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="alipay_standard_sdk_loading">正在加載中</string>
+    <string name="alipay_standard_sdk_loading_go_auth">前往支付寶授權</string>
+    <string name="alipay_standard_sdk_loading_go_pay">前往支付寶付款</string>
+    <string name="fri">五</string>
+    <string name="mon">一</string>
+    <string name="sat">六</string>
+    <string name="searchview_clear_text_content_description">清除文字</string>
+    <string name="searchview_navigation_content_description">返回</string>
+    <string name="sun">日</string>
+    <string name="thu">四</string>
+    <string name="tue">二</string>
+    <string name="wed">三</string>
+</resources>

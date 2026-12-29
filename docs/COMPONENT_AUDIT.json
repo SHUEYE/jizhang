@@ -1,0 +1,60 @@
+{
+  "Status": "PASS",
+  "Removed": [
+    {
+      "Type": "receiver",
+      "Name": "com.cxincx.jz.wxapi.WxAppRegister"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.cxincx.jz.wxapi.WXEntryActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.cxincx.jz.wxapi.WXPayEntryActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.cxincx.jz.z.ui.VipActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.cxincx.jz.z.pay.PayActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.cxincx.jz.z.ui.VipForgetActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.cxincx.jz.z.ui.VipDeviceNoMatchActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.alipay.sdk.app.H5PayActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.alipay.sdk.app.H5AuthActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.alipay.sdk.app.PayResultActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.alipay.sdk.app.AlipayResultActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.alipay.sdk.app.H5OpenAuthActivity"
+    },
+    {
+      "Type": "activity",
+      "Name": "com.alipay.sdk.app.APayEntranceActivity"
+    }
+  ],
+  "PreservedNoncommercialActivities": 121,
+  "MissingNoncommercialActivities": [],
+  "CurrentActivityCount": 122
+}

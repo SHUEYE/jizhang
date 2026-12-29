@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_create_normal" style="@style/Text.Category" />
+    <com.google.android.material.textfield.TextInputLayout android:id="@id/edt_name_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:hint="@string/budget_create_name">
+        <com.google.android.material.textfield.TextInputEditText android:id="@id/edt_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="30" />
+    </com.google.android.material.textfield.TextInputLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_icon" android:background="?selectableItemBackground" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:minHeight="@dimen/setting_item_height">
+        <TextView android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/budget_create_icon" android:layout_weight="1.0" style="@style/Text.SettingItemTitle" />
+        <FrameLayout android:layout_width="@dimen/icon_bg_size" android:layout_height="@dimen/icon_bg_size">
+            <ImageView android:id="@id/img_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <ImageView android:layout_gravity="center" android:id="@id/img_icon" android:layout_width="@dimen/icon_bg_size" android:layout_height="@dimen/icon_bg_size" />
+        </FrameLayout>
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:src="@drawable/ic_arrow_right" />
+    </LinearLayout>
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_repeat" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/budget_create_repeat" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_start_date" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/budget_create_start" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_end_date" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/budget_create_end" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_amount" android:layout_width="fill_parent" android:layout_height="wrap_content" app:sub_title_text="结余=收入-支出，可设置为负数" app:title_text="@string/budget_create_amount" app:value_is_amount="true" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/ckb_carry_over" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_sub_title="@string/budget_create_carry_over" app:cs_title="@string/budget_create_carry_over_title" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_amount_over" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/budget_create_amount_over" app:value_is_amount="true" />
+    <TextView android:id="@id/tv_amount_info" android:background="@drawable/common_item_bg_single" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="8.0dip" style="@style/Text.Medium" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/budget_create_title1" style="@style/Text.Category" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_type" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/budget_create_type" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_account" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/budget_create_account" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_member" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/budget_create_member" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_shop" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/budget_create_shop" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_tag" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/detail_tag" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/other" style="@style/Text.Category" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/ckb_home" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/budget_show_home" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/ckb_hide" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_sub_title="@string/budget_hide_tip" app:cs_title="@string/budget_hide" />
+</LinearLayout>

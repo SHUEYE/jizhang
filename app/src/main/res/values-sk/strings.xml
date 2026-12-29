@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="searchview_clear_text_content_description">Vymazať text</string>
+    <string name="searchview_navigation_content_description">Späť</string>
+    <string name="ucrop_label_edit_photo">Upraviť fotografiu</string>
+    <string name="ucrop_label_original">Pôvodná</string>
+    <string name="ucrop_menu_crop">Orezať</string>
+</resources>

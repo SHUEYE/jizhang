@@ -1,0 +1,26 @@
+name: 问题反馈
+description: 报告可复现的问题（请先脱敏）
+body:
+  - type: markdown
+    attributes:
+      value: 请勿提交真实账单、短信全文、账户、签名或 API Key。安全问题请先阅读 SECURITY.md。
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境
+      description: Android 版本、设备架构、应用版本和构建变体。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤
+      description: 使用虚构数据描述操作步骤。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望与实际结果
+    validations:
+      required: true

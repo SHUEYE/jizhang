@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_normal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.tabs.TabLayout android:id="@id/tab" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" app:tabIndicatorFullWidth="false" app:tabMode="fixed" style="@style/Widget.Material3.TabLayout.OnSurface">
+            <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_create_handling_fee_title" />
+            <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_create_handling_fee_title1" />
+        </com.google.android.material.tabs.TabLayout>
+        <RadioGroup android:id="@id/layout_handling_fee" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip">
+            <com.google.android.material.radiobutton.MaterialRadioButton android:textSize="13.0sp" android:id="@id/rb_handling_fee1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.google.android.material.radiobutton.MaterialRadioButton android:textSize="13.0sp" android:id="@id/rb_handling_fee2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </RadioGroup>
+        <com.google.android.material.textfield.TextInputLayout android:id="@id/input" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip" android:hint="@string/detail_create_handling_fee_dialog_msg">
+            <com.google.android.material.textfield.TextInputEditText android:id="@id/edt" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLength="13" android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButtonToggleGroup android:layout_gravity="center_horizontal" android:id="@id/rg_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" app:selectionRequired="true" app:singleSelection="true">
+            <com.google.android.material.button.MaterialButton android:id="@id/rb_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_create_handling_fee_type1" style="@style/SmallToggleButton.Outline" />
+            <com.google.android.material.button.MaterialButton android:id="@id/rb_percent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_create_handling_fee_type2" style="@style/SmallToggleButton.Outline" />
+        </com.google.android.material.button.MaterialButtonToggleGroup>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_other" android:padding="16.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginBottom="16.0dip" android:text="@string/detail_create_handling_fee_dialog_title2" style="@style/TextAppearance.Material3.TitleLarge" />
+        <com.google.android.material.textfield.TextInputLayout android:id="@id/input_other" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/detail_create_handling_fee_dialog_msg2">
+            <com.google.android.material.textfield.TextInputEditText android:id="@id/edt_other" android:layout_width="fill_parent" android:layout_height="fill_parent" android:maxLength="13" android:inputType="numberDecimal" />
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/layout_today" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="16.0dip" android:paddingTop="8.0dip" android:paddingRight="16.0dip" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/item_height">
+        <ImageView android:layout_gravity="center" android:id="@id/img_icon" android:background="@drawable/bg_circle" android:padding="@dimen/icon_padding" android:layout_width="@dimen/icon_bg_size" android:layout_height="@dimen/icon_bg_size" android:src="@drawable/ic_today_empty" android:backgroundTint="?colorSurfaceVariant" app:tint="?colorOnSurfaceVariant" />
+        <TextView android:textColor="?colorOnSurfaceVariant" android:gravity="center_vertical" android:id="@id/tv_today" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginTop="0.0dip" android:layout_marginRight="0.0dip" android:layout_marginBottom="0.0dip" android:layout_weight="1.0" style="@style/Text.Category.OnCard" />
+        <TextView android:id="@id/tv_today_income_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="4.0dip" android:text="@string/income_sample" style="@style/Text.Small" />
+        <com.cxincx.jz.widget.AmountTextView android:ellipsize="end" android:id="@id/tv_today_income" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="@style/Text.Amount" />
+        <TextView android:id="@id/tv_today_speeding_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="4.0dip" android:text="@string/speeding_sample" style="@style/Text.Small" />
+        <com.cxincx.jz.widget.AmountTextView android:ellipsize="end" android:id="@id/tv_today_speeding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" style="@style/Text.Amount" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

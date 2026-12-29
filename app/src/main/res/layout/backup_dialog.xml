@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:menu="@menu/dialog_menu_backup" app:navigationIcon="@drawable/ic_action_back" app:navigationIconTint="?colorControlNormal" app:subtitleCentered="false" app:title="@string/backup_dialog_title" app:titleCentered="false" style="@style/CommonToolbarStyle" />
+    <com.google.android.material.tabs.TabLayout android:id="@id/tabs" android:layout_width="fill_parent" android:layout_height="wrap_content" app:tabIndicatorFullWidth="false" app:tabMode="fixed" style="@style/Widget.Material3.TabLayout.OnSurface">
+        <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_backup_import_local" />
+        <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_backup_import_web" />
+    </com.google.android.material.tabs.TabLayout>
+    <FrameLayout android:id="@id/content_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

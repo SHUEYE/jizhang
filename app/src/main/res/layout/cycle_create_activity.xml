@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/layout_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginRight="@dimen/content_margin">
+        <include android:id="@id/layout_detail" android:visibility="gone" layout="@layout/detail_list_item" />
+        <TextView android:textSize="@dimen/text_normal" android:textColor="?colorPrimary" android:gravity="center" android:id="@id/tv_empty" android:layout_width="fill_parent" android:layout_height="@dimen/item_height" android:text="@string/cycle_detail_empty" />
+    </com.google.android.material.card.MaterialCardView>
+    <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/cycle_setting" style="@style/Text.Category" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_start_time" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/cycle_start_time" />
+        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_type" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/cycle_cycle" />
+        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_custom" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/custom" />
+        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_end_mode" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="结束条件" />
+        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_end_time" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/cycle_end_time" />
+        <com.google.android.material.checkbox.MaterialCheckBox android:id="@id/ckb_delete_all" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:text="@string/cycle_delete_bill" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip">
+            <com.google.android.material.button.MaterialButton android:textColor="?colorError" android:id="@id/btn_delete" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="@string/cycle_delete_normal" android:layout_weight="1.0" style="@style/Widget.Material3Expressive.Button.OutlinedButton" />
+            <com.google.android.material.button.MaterialButton android:id="@id/btn_save" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/action_save" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:gravity="center" android:id="@id/tv_edit_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="32.0dip" android:text="@string/cycle_edit_tip" style="@style/Text.EmptyTip" />
+</LinearLayout>

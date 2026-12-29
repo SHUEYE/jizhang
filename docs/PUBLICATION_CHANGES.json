@@ -1,0 +1,817 @@
+{
+  "format": 3,
+  "edition": "4.0.8-free",
+  "removed": [
+    "app/src/main/assets/support/gitbook/fonts/fontawesome/fontawesome-webfont.eot",
+    "app/src/main/assets/support/gitbook/fonts/fontawesome/fontawesome-webfont.svg",
+    "app/src/main/assets/support/gitbook/fonts/fontawesome/fontawesome-webfont.ttf",
+    "app/src/main/assets/support/gitbook/fonts/fontawesome/fontawesome-webfont.woff",
+    "app/src/main/assets/support/gitbook/fonts/fontawesome/fontawesome-webfont.woff2",
+    "app/src/main/assets/support/gitbook/fonts/fontawesome/FontAwesome.otf",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-back-to-top-button/plugin.css",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-back-to-top-button/plugin.js",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-chapter-fold/chapter-fold.css",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-chapter-fold/chapter-fold.js",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-fontsettings/fontsettings.js",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-fontsettings/website.css",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-hide-element/plugin.js",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-highlight/ebook.css",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-highlight/website.css",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-search-pro/jquery.mark.min.js",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-search-pro/search.css",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-search-pro/search.js",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-splitter/splitter.css",
+    "app/src/main/assets/support/gitbook/gitbook-plugin-splitter/splitter.js",
+    "app/src/main/assets/support/gitbook/gitbook.js",
+    "app/src/main/assets/support/gitbook/images/apple-touch-icon-precomposed-152.png",
+    "app/src/main/assets/support/gitbook/images/favicon.ico",
+    "app/src/main/assets/support/gitbook/style.css",
+    "app/src/main/assets/support/gitbook/theme.js",
+    "app/src/main/assets/support/package-lock.json",
+    "app/src/main/assets/support/pay/1.html",
+    "app/src/main/assets/support/pay/10.html",
+    "app/src/main/assets/support/pay/11.html",
+    "app/src/main/assets/support/pay/2.html",
+    "app/src/main/assets/support/pay/3.html",
+    "app/src/main/assets/support/pay/4.html",
+    "app/src/main/assets/support/pay/5.html",
+    "app/src/main/assets/support/pay/6.html",
+    "app/src/main/assets/support/pay/7.html",
+    "app/src/main/assets/support/pay/8.html",
+    "app/src/main/assets/support/pay/9.html",
+    "app/src/main/assets/support/pay/assets/img202604081700.webp",
+    "app/src/main/assets/support/pay/index.html",
+    "app/src/main/assets/support/search_plus_index.json",
+    "app/src/main/java/c1/b.java",
+    "app/src/main/java/c1/c.java",
+    "app/src/main/java/com/alipay/sdk/app/AuthTask.java",
+    "app/src/main/java/com/alipay/sdk/app/PayTask.java",
+    "app/src/main/java/com/cxincx/jz/wxapi/WxAppRegister.java",
+    "app/src/main/java/com/cxincx/jz/wxapi/WXEntryActivity.java",
+    "app/src/main/java/com/cxincx/jz/wxapi/WXPayEntryActivity.java",
+    "app/src/main/java/com/cxincx/jz/z/config/VipConfig.java",
+    "app/src/main/java/com/cxincx/jz/z/config/VipOperationConfig.java",
+    "app/src/main/java/com/cxincx/jz/z/pay/OrderModel.java",
+    "app/src/main/java/com/cxincx/jz/z/pay/PayActivity.java",
+    "app/src/main/java/com/cxincx/jz/z/pay/PayViewModel.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/a.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/b.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/c.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/d.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/e.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/f.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/g.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/h.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/i.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/j.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/k.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/VipActivity.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/VipDeviceNoMatchActivity.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/VipDialog.java",
+    "app/src/main/java/com/cxincx/jz/z/ui/VipForgetActivity.java",
+    "app/src/main/java/com/cxincx/jz/z/vm/VipForgetViewModel.java",
+    "app/src/main/java/com/cxincx/jz/z/vm/VipViewModel.java",
+    "app/src/main/java/com/tencent/mm/opensdk/constants/ConstantsAPI.java",
+    "app/src/main/java/com/tencent/mm/opensdk/modelbase/BaseReq.java",
+    "app/src/main/java/com/tencent/mm/opensdk/modelbase/BaseResp.java",
+    "app/src/main/java/com/tencent/mm/opensdk/modelmsg/SendAuth.java",
+    "app/src/main/java/com/tencent/mm/opensdk/modelpay/PayReq.java",
+    "app/src/main/java/com/tencent/mm/opensdk/openapi/IWXAPI.java",
+    "app/src/main/java/com/tencent/mm/opensdk/openapi/IWXAPIEventHandler.java",
+    "app/src/main/java/com/tencent/mm/opensdk/openapi/WXAPIFactory.java",
+    "app/src/main/java/d0/e.java",
+    "app/src/main/java/d0/f.java",
+    "app/src/main/java/d0/h.java",
+    "app/src/main/java/d0/k.java",
+    "app/src/main/java/d0/l.java",
+    "app/src/main/java/d0/m.java",
+    "app/src/main/java/d0/n.java",
+    "app/src/main/java/d0/o.java",
+    "app/src/main/java/d0/p.java",
+    "app/src/main/java/g4/b.java",
+    "app/src/main/java/l1/a.java",
+    "app/src/main/java/l1/b.java",
+    "app/src/main/java/m5/a.java",
+    "app/src/main/java/m5/b.java",
+    "app/src/main/java/m5/c.java",
+    "app/src/main/java/q5/a.java",
+    "app/src/main/java/q5/b.java",
+    "app/src/main/java/q5/c.java",
+    "app/src/main/java/q5/d.java",
+    "app/src/main/java/t0/e.java",
+    "app/src/main/java/t5/b.java",
+    "app/src/main/java/u5/b.java",
+    "app/src/main/java/w0/a.java",
+    "app/src/main/res/drawable/bg_vip_ad.xml",
+    "app/src/main/res/drawable/bg_vip_table_content1_center.xml",
+    "app/src/main/res/drawable/bg_vip_table_content1_center_last.xml",
+    "app/src/main/res/drawable/bg_vip_table_content1_left.xml",
+    "app/src/main/res/drawable/bg_vip_table_content1_left_last.xml",
+    "app/src/main/res/drawable/bg_vip_table_content1_right.xml",
+    "app/src/main/res/drawable/bg_vip_table_content1_right_last.xml",
+    "app/src/main/res/drawable/bg_vip_table_content2_center.xml",
+    "app/src/main/res/drawable/bg_vip_table_content2_center_last.xml",
+    "app/src/main/res/drawable/bg_vip_table_content2_left.xml",
+    "app/src/main/res/drawable/bg_vip_table_content2_left_last.xml",
+    "app/src/main/res/drawable/bg_vip_table_content2_right.xml",
+    "app/src/main/res/drawable/bg_vip_table_content2_right_last.xml",
+    "app/src/main/res/drawable/bg_vip_table_title_center.xml",
+    "app/src/main/res/drawable/bg_vip_table_title_left.xml",
+    "app/src/main/res/drawable/bg_vip_table_title_right.xml",
+    "app/src/main/res/drawable-anydpi/ic_action_active.xml",
+    "app/src/main/res/drawable-anydpi/ic_action_active_large.xml",
+    "app/src/main/res/drawable-anydpi/ic_action_active_small.xml",
+    "app/src/main/res/drawable-anydpi/ic_action_no_active_large.xml",
+    "app/src/main/res/drawable-anydpi/ic_active_notify.xml",
+    "app/src/main/res/drawable-anydpi/ic_active_order.xml",
+    "app/src/main/res/drawable-anydpi/ic_menu_no_vip.xml",
+    "app/src/main/res/drawable-anydpi/ic_menu_vip.xml",
+    "app/src/main/res/drawable-xhdpi/img_vip_forget1.webp",
+    "app/src/main/res/drawable-xhdpi/img_vip_forget2.webp",
+    "app/src/main/res/drawable-xxhdpi/ic_login_alipay.webp",
+    "app/src/main/res/drawable-xxhdpi/ic_login_wechat.webp",
+    "app/src/main/res/drawable-xxhdpi/ic_pay_alipay.webp",
+    "app/src/main/res/drawable-xxhdpi/ic_pay_wx.webp",
+    "app/src/main/res/layout/pay_activity.xml",
+    "app/src/main/res/layout/setting_vip_activity.xml",
+    "app/src/main/res/layout/setting_vip_list_item.xml",
+    "app/src/main/res/layout/vip_device_no_match_activity.xml",
+    "app/src/main/res/layout/vip_forget_layout.xml",
+    "app/src/main/res/layout/vip_login_layout.xml",
+    "app/src/main/res/layout/widget_vip_dialog.xml",
+    "app/src/main/res/menu/activity_menu_vip.xml",
+    "local.properties",
+    "keystore/jizhang-release.jks"
+  ],
+  "modified": [
+    {
+      "path": "app/build.gradle",
+      "sha256": "9758e1747707b68854cae29f9c1312f3702522998ae55c8a1ae5074699f04242"
+    },
+    {
+      "path": "app/src/main/AndroidManifest.xml",
+      "sha256": "81b775199c6eb87f44e32bf8afcaff8b718b90de3c8e1fe39c5d3b202f7b96da"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/1.html",
+      "sha256": "e6bcfe730f5b67b741149eec53b3471f26102f722a75f01a6122c203021d9353"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/10.html",
+      "sha256": "e0c1e3c650c982a03ac183b7fd7591619f64fca877578dbd8853efcc67f0350a"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/11.html",
+      "sha256": "aff1f6d6049602259ea0b27a5b3e49170c027d5d64cc29681154da30c46485eb"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/12.html",
+      "sha256": "4e06964ed293e87cd409c70e7fedf10c60839da1b4e4970e95a6d9dba59a8aa8"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/13.html",
+      "sha256": "fdb87a4b5aa2f0219495ec5e76db68bdfd74d147851fcbca4cb4e492044e05cb"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/14.html",
+      "sha256": "8653656d9af8ad8f3a744a1feee1ecbb8082fb708bf15447a859ef9d0e1a9a8a"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/15.html",
+      "sha256": "dd3759bf54808b6b40d5599f7b3ec9741edf0f742e289bcfb44a7e3894842302"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/16.html",
+      "sha256": "becd802e819e2291e5fdcbe8c1bc883f8c7287abc5fe1950501bf008b6961c99"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/17.html",
+      "sha256": "7769f5a57d6f3df1abbca2add544c4ab7a2684ccd2b448dc1f4675dcee92f5d9"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/18.html",
+      "sha256": "dca204275ae3aa4772c918e9c3178b5f937d3e5537ab9102f1f28ddd6ebb0a86"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/19.html",
+      "sha256": "9aeff2df4abfb9f141726038a23a6b192415caa5cd65ed2e3904e5d4db69460c"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/2.html",
+      "sha256": "04d61f5e7d0c0b2598a391d3230f1cf4b92a075dec7c3d6f6d4b9f7c20290454"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/20.html",
+      "sha256": "9662e6433a5297726253dcb98ec205b4c36d07011ca55e22b59a5386ead0178f"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/21.html",
+      "sha256": "37c481cd0b7b7ed33187e1483cc2dde23ca873761ec13fd8551fc770f2a7aade"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/22.html",
+      "sha256": "7e11890316708c9686f09178db0b603841795de477db3613af4fa513b4d080a2"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/23.html",
+      "sha256": "62dc5a57fed61e07f53a81ca73609a4b48065daaddd4f478096406073aa51357"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/24.html",
+      "sha256": "7a1fefeb6c9bad01e5348daf229b8f5f9ec20ff40fd7b8066702d0f060462192"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/25.html",
+      "sha256": "edc513d11cca4c00646dcf901210b01ae91c54d936a58e67525ca82261d01129"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/26.html",
+      "sha256": "a2c884e20dbe2f01ed009783ae56fe8f474f4e7a3eb6b414fb536ce511012e1b"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/27.html",
+      "sha256": "65629c4fa76db96a66705f35ec949d2da0320d50643726b361bc318a86c01fbc"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/28.html",
+      "sha256": "ed7cabb211dc0b16402f4864250ccbffe0ec623b090ee2cd8e17e81725c14c20"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/3.html",
+      "sha256": "45b2e98df3c08f96371f473f8f23e528f8f387add304909164141e96ff935bc3"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/4.html",
+      "sha256": "4f8cf683610aff9b6f3b196723f41e97fac1cfe4835240f1666fc547b5e8b8a1"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/5.html",
+      "sha256": "5c093f3c3fb7c0b3c3d381e30e4cfb67e5dd0f5402fa3e8b919eaaf971354fbb"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/6.html",
+      "sha256": "454073eec873b08fd8f5337d817abc16b39b6e4e1d2ed3149e64235060a13e45"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/7.html",
+      "sha256": "c93e9d72b099a0c6f0e7945126647062b8fa6c15be8991a2d3498b13aeab2d4b"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/8.html",
+      "sha256": "4661e999a5aa5f7897b8af0916bd550de6c4d68ed4af7c61ed8629ff46e0f47b"
+    },
+    {
+      "path": "app/src/main/assets/support/auto/index.html",
+      "sha256": "0d5e6b520c731d95f335241df6f68e51f64d5d48a23ba52e9f116c82186dd0f0"
+    },
+    {
+      "path": "app/src/main/assets/support/backup/1.html",
+      "sha256": "6ef64a766d6297c6645727431f229bedf3dd18a9a1a412803323ee76de521d1b"
+    },
+    {
+      "path": "app/src/main/assets/support/backup/2.html",
+      "sha256": "768158c1de3db00b1c316a4a0df597ec20d719a53b305cee18ca822ebfb7bf54"
+    },
+    {
+      "path": "app/src/main/assets/support/backup/3.html",
+      "sha256": "df904ce4293537eba12e030aef0f89aeeb57f300a22d28043e3bfec57004aea0"
+    },
+    {
+      "path": "app/src/main/assets/support/backup/4.html",
+      "sha256": "fcb83bddbd614a4864f68284b59b735964bd25f114004f6586d8db4bb806741f"
+    },
+    {
+      "path": "app/src/main/assets/support/backup/5.html",
+      "sha256": "2b892624335bd80459f7316987b2184ea65d7f1bb351f0ee83bcb5c95b556274"
+    },
+    {
+      "path": "app/src/main/assets/support/backup/6.html",
+      "sha256": "cdd8bff7070318762d2cd50465414954ee35daaf2c0a9c0e959e38aebc099667"
+    },
+    {
+      "path": "app/src/main/assets/support/backup/7.html",
+      "sha256": "68dbf4e5840457043c992cc4bd260525072cfafdb7dce704e8310e7e7eac50e2"
+    },
+    {
+      "path": "app/src/main/assets/support/backup/8.html",
+      "sha256": "f0515e5348309125d09bc7c3808037fcea580cdbeaae3687f7b1ee7912b9d56c"
+    },
+    {
+      "path": "app/src/main/assets/support/backup/index.html",
+      "sha256": "5f73fdc50f624959e134c0e13f6f8b263b80d4b3afe8fe7adffd86c8c9736816"
+    },
+    {
+      "path": "app/src/main/assets/support/common/10.html",
+      "sha256": "a3b88caedf9e30795cbddcf9d1a8fd76e3a6776b06cfa3c00ae81abdf9652085"
+    },
+    {
+      "path": "app/src/main/assets/support/common/11.html",
+      "sha256": "91334740edc703aecb0b7f7f009db2d8fc2bb39aaeee183ab2b9c9218b2d86ae"
+    },
+    {
+      "path": "app/src/main/assets/support/common/12.html",
+      "sha256": "cd9218d61c9c9e06c703a1c88c1895802d753c8580e9ef13bddd615ed71eea70"
+    },
+    {
+      "path": "app/src/main/assets/support/common/13.html",
+      "sha256": "a82fdb6ac871fbff2a1d331701fa768ceff0fc77d69bdb8c3003cebd54460319"
+    },
+    {
+      "path": "app/src/main/assets/support/common/14.html",
+      "sha256": "e8fb3e84dd15b7b68bdd470f1f8bc146d1d1b01cb8994c127992d2fa16f9ffe8"
+    },
+    {
+      "path": "app/src/main/assets/support/common/15.html",
+      "sha256": "d6141f938aac4a84127ce694c3375b441093a03e67fe54983364dd7425e0d62b"
+    },
+    {
+      "path": "app/src/main/assets/support/common/16.html",
+      "sha256": "2fe01906eb68cd1f51fefe58f00e97eec62566138e0c4598e644721844353c95"
+    },
+    {
+      "path": "app/src/main/assets/support/common/17.html",
+      "sha256": "f93b824640fce95661799f137e2c9c7f6da6ec333f2b5c0e84e3c5a70d237530"
+    },
+    {
+      "path": "app/src/main/assets/support/common/18.html",
+      "sha256": "e60b323849f118eab89feb3e76c6265b13905a17a29887e8105d349decf4117d"
+    },
+    {
+      "path": "app/src/main/assets/support/common/19.html",
+      "sha256": "3e3f52678ea7fe661bb82f5e512f9fd79da040d8c79ff3f4a43102d0432b20c8"
+    },
+    {
+      "path": "app/src/main/assets/support/common/2.html",
+      "sha256": "ae05550ba48e772aaa1fd0219e2024a2de5ae6f73393e15fd04fc646e5bb0817"
+    },
+    {
+      "path": "app/src/main/assets/support/common/3.html",
+      "sha256": "b58a91bf1b13941b1cc8be2f917adf3e99b4c093bfa4e3ff3d10a5b3daed2d6a"
+    },
+    {
+      "path": "app/src/main/assets/support/common/4.html",
+      "sha256": "0708a4c07f1f7e73a3ffb2b27dbbf1f84349100297027a05a434db65b082e87e"
+    },
+    {
+      "path": "app/src/main/assets/support/common/5.html",
+      "sha256": "7b07fa0e040eae2da0333703f1f15eb10383f80eecfece9c0fb0a3fa7a4548a2"
+    },
+    {
+      "path": "app/src/main/assets/support/common/6.html",
+      "sha256": "6dc6b8ad36f4f9622a8aa02f914dad23245d0b3613f9fbaebe4af6d0952ff976"
+    },
+    {
+      "path": "app/src/main/assets/support/common/7.html",
+      "sha256": "5dae8a4f0acb9a3b50008863a93b96e7d1aa4eaf6165cce8f375223de636bda4"
+    },
+    {
+      "path": "app/src/main/assets/support/common/8.html",
+      "sha256": "586fdbc203586b599b2abf6b83a00b1ce433c4eef3766e2eb4d87f13feaeb567"
+    },
+    {
+      "path": "app/src/main/assets/support/common/9.html",
+      "sha256": "09bc2b9b38f247a02887ee298ac5e396d60f1917877f70d09d2e1ccdae09633d"
+    },
+    {
+      "path": "app/src/main/assets/support/common/book.html",
+      "sha256": "6eff8decbb9741e47ef486359063cfff7a18ff93ed60ae2552079a5d14d919b7"
+    },
+    {
+      "path": "app/src/main/assets/support/common/import.html",
+      "sha256": "dc29a35193ee8c8cafc93aae5dfc3793c9e0bd89b7f5a97887318cb3e944d088"
+    },
+    {
+      "path": "app/src/main/assets/support/common/index.html",
+      "sha256": "55e0e77a3c833e39f666ac61787c700b94aadbc443a264c4ddeca585e54e7389"
+    },
+    {
+      "path": "app/src/main/assets/support/common/widget.html",
+      "sha256": "d27de92962c7406ff7c6d27e5b847362e01945ba5100722245d24aeec35cebb0"
+    },
+    {
+      "path": "app/src/main/assets/support/index.html",
+      "sha256": "561dfd4352c27e70c68d0b86704eab7976afdc2fe20cc53c4bff7a3884ca1ab1"
+    },
+    {
+      "path": "app/src/main/assets/support/notice/2.html",
+      "sha256": "234570abb039d60a1388acc86540ad5f00150e349122d2b6d41576b6297a27a5"
+    },
+    {
+      "path": "app/src/main/assets/support/notice/4.html",
+      "sha256": "e8639d3d06280d14b0a0975d798c513d0ebbf58eab7639c07619f27f30c36913"
+    },
+    {
+      "path": "app/src/main/assets/support/notice/5.html",
+      "sha256": "b1e5f198877cecdc29f731fd643d8f6da0046b82fe8d8c77826080601052b5e1"
+    },
+    {
+      "path": "app/src/main/assets/support/notice/6.html",
+      "sha256": "e91fd672a7a97b066defbd734eeaf70cf04da69301f149bbd3af041d0588f837"
+    },
+    {
+      "path": "app/src/main/assets/support/notice/index.html",
+      "sha256": "726d56f62cecdf93c75f8a9028c0a8372744806fd7e8f8aa0f809259158ed437"
+    },
+    {
+      "path": "app/src/main/assets/support/scheme.html",
+      "sha256": "92324b4e3e965019b7a968b0a7728f7fb3d271c10c09543df1924ef681c381b5"
+    },
+    {
+      "path": "app/src/main/java/a4/d.java",
+      "sha256": "d9a807ac9ecfd8c0a054ea6b5b7632b40d0d522d73642baa377be0f84e86549b"
+    },
+    {
+      "path": "app/src/main/java/a8/e.java",
+      "sha256": "461fd7d6a0c3a4417ba4ee5bb737cc06ce016e16cf80a027955e0ff4e5794946"
+    },
+    {
+      "path": "app/src/main/java/b0/c.java",
+      "sha256": "280eb7fb850d3f42df5e548a686ef4101775c64c2e085ec3f6ee3512a916fa56"
+    },
+    {
+      "path": "app/src/main/java/b4/f.java",
+      "sha256": "44989e7749aca4e4ab6a04d22b6fadbcf706796c1d6f1c6696164e992131338b"
+    },
+    {
+      "path": "app/src/main/java/c1/a.java",
+      "sha256": "01fb185261b22bc67df0693b3b61b6b94a7e6e6b53c2288b346b9fe8111cbc7e"
+    },
+    {
+      "path": "app/src/main/java/com/alicloud/databox/opensdk/e.java",
+      "sha256": "617bd01a57f42ea5816bcd2b6652de1408ec5b91d490edda3d13d1982f67f8d1"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/chart/g.java",
+      "sha256": "f517ada9694d62bdffdd4d726db43f040ed6736a0e4e7be127adbaff3561ce70"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/detail/DetailCreateActivity.java",
+      "sha256": "0b13d163c71764d2b590d7c295e15e8cce54f693f4c837981570c91071fc2d57"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/detail/l0.java",
+      "sha256": "1095cba777328112498a0b9ff6ddb1d26a21fd75f6ef7bb827ca5ecd64e7b0bd"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/detail/search/SearchActivity.java",
+      "sha256": "b6f809ef857c0699527aa2378d25c11e1adbc123b0bf935c08df1adb686716c7"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/detail/vm/a.java",
+      "sha256": "def656574a83bf573b54444a399c6c80527b36ed90b09c01607c53e1f370f050"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/detail/vm/DetailCreateFragmentViewModel.java",
+      "sha256": "e5647ba173cd151dce2a6dcea3448d6435c25bdefb6c0b463b34451821aa6603"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/detail/w1.java",
+      "sha256": "8a83763076a284c99478057093dda41b6531b12d3b8dcac862c4b679f7cbbd52"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/detail/widget/i.java",
+      "sha256": "2e91f945691b82725a656de64b35b87fd9fcb57e3d54093bf9c5c9083a46edbc"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/main/b.java",
+      "sha256": "abd3e0e7a1fe64e7b49e6edb6327b8eb8175551836adf9d0de9bf099fe28cb82"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/main/home/a.java",
+      "sha256": "1ae635525fa8de3d03aecb407684700d2292bdbb2da92049668ccf3181c09e25"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/main/home/h.java",
+      "sha256": "a09811cde97c4261fe7cde6b76c71ab0483e390295765e0a06da7001794d66fa"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/main/MainActivity.java",
+      "sha256": "599fb360c0e3b968cb6013fb4ba0ced4fa4ca44b096e4a6dc3b32e246dfd36ee"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/a.java",
+      "sha256": "bf444d1efd6d2d4296bfa68f778c255d50a1579c1b642c703d5c5104ed7ab3ee"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/auto/parser/a.java",
+      "sha256": "27adec24cdb99726e9e306639b0bb5e5639845dfb3f7f2e5f5e5ce1dd7869cab"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/auto/s.java",
+      "sha256": "6c0c348ea1c38f9d4eb0dad0571432f59ee25e0d8b606a385e37f7252e5e7cf7"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/auto/service/AutoConfig.java",
+      "sha256": "68f7b8976a3880d0ae3acd6fd31409f34d888386da2e6d817e83dd60d8c92470"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/auto/service/AutoService.java",
+      "sha256": "1f6b7e8b51485c863f761e12d7c815a5830cb8b42dafcfb9e6b6b1e89ecf7157"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/backup/BackupLoginActivity.java",
+      "sha256": "1c5d6a272ab32d77c5d2340a1d8d842b8c82ec8c5090ad9afeb7f8363fdbc492"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/export/ImportManageActivity.java",
+      "sha256": "983f86a7ddf6787870ab0493c28fceed8b6383d7cd0a78de2d6eb662bac1e243"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/export/p.java",
+      "sha256": "8e47e84817f826ec396bd77e7416cfed6f250fe8def558257c7702a685924584"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/h0.java",
+      "sha256": "f59945611f4039f024042c78274ed32a3546b024bf0a95b75de9017ce27e8180"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/HelpActivity.java",
+      "sha256": "1a8161802be0ff8bb969af594980d346a6c8c9feb5984059aba0fa4ac0997a7a"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/recycle/j.java",
+      "sha256": "e91030989b8a101f193349c860800304e8e4d38cb99cd198aa24d38f23092579"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/setting/type/g.java",
+      "sha256": "ab3a338a0c75e1929b9900b6c9792655ae39c4ca70f56435061de4662fe0de00"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/utils/b.java",
+      "sha256": "fd1407cb5be333a2eae03d558675a04f4132e186fc32cf8db23dfba3f7134ddd"
+    },
+    {
+      "path": "app/src/main/java/com/cxincx/jz/widget/h.java",
+      "sha256": "6d493bb6fe9fc055f65c09255092180c578cbf8c88ffe5ad31250bf16ba4ae91"
+    },
+    {
+      "path": "app/src/main/java/g4/a.java",
+      "sha256": "6ff080680a5aea80eeea8d3bb46d25abf4f29b4b815562ee1ca0d165c54fa103"
+    },
+    {
+      "path": "app/src/main/java/g4/c.java",
+      "sha256": "e172ce4ea869589b14922a3146260d422232d1c95306f1f6bcc72f4b30067852"
+    },
+    {
+      "path": "app/src/main/java/g4/f.java",
+      "sha256": "7cfa62d58f0c4987e7368e6948b121e7db926a7f4211dfe3356a017a0c14661d"
+    },
+    {
+      "path": "app/src/main/java/g4/j.java",
+      "sha256": "bcd7a9b63f3a21512cf23f749a74a5b8b1d810a02afa1dbb81b587ecb495a02b"
+    },
+    {
+      "path": "app/src/main/java/h1/a.java",
+      "sha256": "ca01f84f4f4d532baede845cdd3204df03de2a079ddc6bfb66ae32e096572f4a"
+    },
+    {
+      "path": "app/src/main/java/i4/a.java",
+      "sha256": "6b058fc1ea9550741f5dd9f02524a0dafd06d931c9599d8129eaa36761b64c3f"
+    },
+    {
+      "path": "app/src/main/java/j5/a.java",
+      "sha256": "41fa27ac8e006fdf8e34965c1d1b1d388df1a22e89a57cd4cc865b7ee7a95116"
+    },
+    {
+      "path": "app/src/main/java/j7/d.java",
+      "sha256": "bd90d874222b37c9cf94c7b360c9ab077c7c2df6b52ca8f302ff48e3b540cc8c"
+    },
+    {
+      "path": "app/src/main/java/k0/a.java",
+      "sha256": "ae2e5a248b1a371d9e8bef6be76b2f288586c96db18dbe0f7511de2f501594a8"
+    },
+    {
+      "path": "app/src/main/java/kotlin/collections/z.java",
+      "sha256": "f4d8d2bf840f2f48d44b938c6c5deb5297ca6c7c9a35babc490197685e8b87c5"
+    },
+    {
+      "path": "app/src/main/java/kotlin/reflect/w.java",
+      "sha256": "adbafaece5af883938ea560d68a72465649c3f86820b5445867b96f7263806b3"
+    },
+    {
+      "path": "app/src/main/java/l3/b.java",
+      "sha256": "167427b8297c2cc83c9c4e20b8c011f04e66591a12faec739ff087af88a00f83"
+    },
+    {
+      "path": "app/src/main/java/l5/a.java",
+      "sha256": "38f324dc9eae56d011997ea9d57a53f4363371305a0a961562a9bd2f4c6ec6b5"
+    },
+    {
+      "path": "app/src/main/java/o1/a.java",
+      "sha256": "45b8c14fb80727af7c4f02a0a0eb18f0d2e24e4cf0bdddb432b5093afdf01eb4"
+    },
+    {
+      "path": "app/src/main/java/o1/c.java",
+      "sha256": "bf72993cca3f0a22168e214c6da9c27c8dda9bc0c904945d563452ebf94171aa"
+    },
+    {
+      "path": "app/src/main/java/o1/i.java",
+      "sha256": "3a184ce011a808542160a7919615d0b2fdfeaa182136f0e09a18bfac70111a09"
+    },
+    {
+      "path": "app/src/main/java/s5/a.java",
+      "sha256": "a89382a89ee3ab3d7a34aa30a79075f4141716abb461ed6b09994ebccd5ec944"
+    },
+    {
+      "path": "app/src/main/java/t0/a.java",
+      "sha256": "a0db19a66cb1402e8178ffa7cb71c9e8bb9dc3c28dede46c2964235ba54c613f"
+    },
+    {
+      "path": "app/src/main/java/t0/c.java",
+      "sha256": "58746ac9657d3b02f63fb08cd094ca85d55ece73027c0644c57003887ef66159"
+    },
+    {
+      "path": "app/src/main/java/t0/d.java",
+      "sha256": "9292fb5b354d2ef376c1ef380af464b7f5bade3f04c535baee897fcd4bbb0ccd"
+    },
+    {
+      "path": "app/src/main/java/t2/a.java",
+      "sha256": "895c3c6cfba416b52d9d52e3c37e34f4a778ba4a0059f393c0d15f9499370113"
+    },
+    {
+      "path": "app/src/main/java/t5/a.java",
+      "sha256": "9e1341a2b6503706751da960d9b6a19b7e525cb54a202fe50f5d68aac4ab5510"
+    },
+    {
+      "path": "app/src/main/java/w0/c.java",
+      "sha256": "0d7a6f7cb4c9f16af844a28406a58a424681b545d1bb2bddb2b1e4cf8e9c4948"
+    },
+    {
+      "path": "app/src/main/java/x9/l.java",
+      "sha256": "eec94dba1df7bd14f512a58b4086b7cf815dee6ccecea4450de9a2932f8bbc18"
+    },
+    {
+      "path": "app/src/main/java/y2/a.java",
+      "sha256": "4c4f2e9313da507bfaf55e66f460db8f70c70f74ef8be8d5e5ada4b034d54ee9"
+    },
+    {
+      "path": "app/src/main/res/layout/auto_draft_item.xml",
+      "sha256": "da959b51e3f501a874c8a1c89e3a6d19dce76165a416025645a8eafc104daee3"
+    },
+    {
+      "path": "app/src/main/res/layout/setting_feedback_dialog.xml",
+      "sha256": "0af1e7887f158dd932dac307c63646473dabd61fcb618f9aaaf463ff3a5f4df7"
+    },
+    {
+      "path": "app/src/main/res/layout/setting_import_fragment.xml",
+      "sha256": "5d6a55df7e2c7dd1774339663aacf05ac3eb5f3d5f090179479d6893755c71ee"
+    },
+    {
+      "path": "app/src/main/res/menu/main_left_drawer_menu.xml",
+      "sha256": "19495794eb25c4b6a63a054723b5bfafa87db23179d9d941ef852378ec085a85"
+    },
+    {
+      "path": "app/src/main/res/values/strings.xml",
+      "sha256": "9bfea062f3b290470b5ce153f90c96633812b01a2f298771eecbb81c1776990e"
+    },
+    {
+      "path": "app/src/test/java/com/cxincx/jz/AppSmokeTest.java",
+      "sha256": "9803d2f8f61c76102f9a55a1d4da7e7cecdf806588e5f45f130ae69c78a1c866"
+    },
+    {
+      "path": "build.gradle",
+      "sha256": "bf3eedb840cbe347742a4649ee02126cae4f6fb80ca627a01a8ce9bbf1d9f0dc"
+    },
+    {
+      "path": "gradle.properties",
+      "sha256": "1e833d56a64e581f0d51c9f35c2c8f739e5ee431478454bed318f73d78d2fb46"
+    },
+    {
+      "path": "scripts/verify_apk_health.py",
+      "sha256": "5d2601adc4fd58d61304dd2d5926ac15bff2a6ba8b59a8dc9330e3845f3b5766"
+    }
+  ],
+  "added": [
+    ".editorconfig",
+    ".github/ISSUE_TEMPLATE/bug_report.yml",
+    ".github/pull_request_template.md",
+    ".gitignore",
+    "app/src/main/java/com/cxincx/jz/about/FreeEditionActivity.java",
+    "app/src/main/java/com/cxincx/jz/about/FreeEditionInfo.java",
+    "app/src/main/java/com/cxincx/jz/setting/backup/worker/BackupDatabaseCopy.java",
+    "app/src/main/java/com/cxincx/jz/setting/backup/worker/BackupUploadTask.java",
+    "app/src/main/res/drawable-xxhdpi/ic_channel_alipay.webp",
+    "app/src/main/res/drawable-xxhdpi/ic_channel_wechat.webp",
+    "app/src/main/res/values/retired_purchase_ids.xml",
+    "app/src/test/java/com/cxincx/jz/FreeEditionTest.java",
+    "CONTRIBUTING.md",
+    "docs/ARCHITECTURE.md",
+    "docs/asset-inventory.csv",
+    "docs/COMPONENT_AUDIT.json",
+    "docs/dependencies.csv",
+    "docs/FREE_APK_AUDIT.json",
+    "docs/FREE_EDITION.md",
+    "docs/gradle-LICENSE",
+    "docs/gradle-NOTICE",
+    "docs/native-libraries.csv",
+    "docs/PROVENANCE.md",
+    "docs/PUBLICATION_SCAN.json",
+    "docs/RELEASE_READINESS.md",
+    "docs/third-party-source-inventory.csv",
+    "docs/VALIDATION.md",
+    "gradle/wrapper/gradle-wrapper.jar",
+    "gradle/wrapper/gradle-wrapper.properties",
+    "gradlew",
+    "gradlew.bat",
+    "LICENSE",
+    "local.properties.example",
+    "private.properties.example",
+    "README.md",
+    "SECURITY.md",
+    "THIRD_PARTY_NOTICES.md",
+    "tools/check-free-apk.mjs",
+    "tools/scan-publication.mjs",
+    "tools/scan-publication.test.mjs"
+  ],
+  "configurationFields": [
+    {
+      "field": "LEGACY_SLOT_0",
+      "property": "legacy.slot.0"
+    },
+    {
+      "field": "LEGACY_SLOT_1",
+      "property": "legacy.slot.1"
+    },
+    {
+      "field": "LEGACY_SLOT_2",
+      "property": "legacy.slot.2"
+    },
+    {
+      "field": "LEGACY_SLOT_3",
+      "property": "legacy.slot.3"
+    },
+    {
+      "field": "LEGACY_SLOT_4",
+      "property": "legacy.slot.4"
+    },
+    {
+      "field": "LEGACY_SLOT_5",
+      "property": "legacy.slot.5"
+    },
+    {
+      "field": "LEGACY_SLOT_6",
+      "property": "legacy.slot.6"
+    },
+    {
+      "field": "LEGACY_SLOT_7",
+      "property": "legacy.slot.7"
+    },
+    {
+      "field": "LEGACY_SLOT_8",
+      "property": "legacy.slot.8"
+    },
+    {
+      "field": "LEGACY_SLOT_9",
+      "property": "legacy.slot.9"
+    },
+    {
+      "field": "LEGACY_SLOT_10",
+      "property": "legacy.slot.10"
+    },
+    {
+      "field": "LEGACY_SLOT_11",
+      "property": "legacy.slot.11"
+    },
+    {
+      "field": "LEGACY_SLOT_12",
+      "property": "legacy.slot.12"
+    },
+    {
+      "field": "LEGACY_SLOT_13",
+      "property": "legacy.slot.13"
+    },
+    {
+      "field": "LEGACY_SLOT_14",
+      "property": "legacy.slot.14"
+    },
+    {
+      "field": "LEGACY_SLOT_20",
+      "property": "legacy.slot.20"
+    },
+    {
+      "field": "LEGACY_SLOT_21",
+      "property": "legacy.slot.21"
+    },
+    {
+      "field": "LEGACY_SLOT_22",
+      "property": "legacy.slot.22"
+    },
+    {
+      "field": "LEGACY_SLOT_23",
+      "property": "legacy.slot.23"
+    },
+    {
+      "field": "LEGACY_SLOT_DEFAULT",
+      "property": "legacy.slot.default"
+    },
+    {
+      "field": "ALIYUN_CLIENT_ID_1",
+      "property": "aliyun.client.id.1"
+    },
+    {
+      "field": "UMENG_APP_KEY",
+      "property": "umeng.appKey"
+    }
+  ],
+  "note": "Original configuration values are excluded. Java publication notices are comments only; behavior matches the validated candidate."
+}

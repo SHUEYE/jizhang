@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" style="@style/Widget.Material3.CardView.Outlined"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/layout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.card.MaterialCardView android:id="@id/layout_cover" android:layout_width="fill_parent" android:layout_height="150.0dip" app:cardCornerRadius="12.0dip" app:cardElevation="0.0dip">
+            <ImageView android:id="@id/img_bg" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+            <View android:background="@color/main_app_bar_mask" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <TextView android:textSize="@dimen/text_subtitle" android:textColor="@color/main_app_bar_text_content" android:id="@id/tv_use" android:background="@drawable/bg_book_use" android:paddingLeft="6.0dip" android:paddingTop="2.0dip" android:paddingRight="6.0dip" android:paddingBottom="2.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:layout_marginTop="4.0dip" android:text="@string/book_use" android:drawablePadding="4.0dip" app:drawableLeftCompat="@drawable/ic_circle_small_alpha" app:drawableTint="@color/main_app_bar_text_title" />
+        </com.google.android.material.card.MaterialCardView>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" android:layout_weight="1.0">
+                <TextView android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Normal.SingleLine" />
+                <TextView android:id="@id/tv_sub_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" style="@style/Text.Small.SingleLine" />
+            </LinearLayout>
+            <com.google.android.material.button.MaterialButton android:textSize="13.0sp" android:id="@id/btn_edit" android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="@string/action_edit" style="@style/Widget.Material3Expressive.Button.TextButton" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

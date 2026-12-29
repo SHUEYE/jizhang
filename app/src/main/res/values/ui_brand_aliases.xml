@@ -1,0 +1,8 @@
+<resources>
+    <!-- All application identity surfaces share the approved launcher / recognition-card mark. -->
+    <item type="drawable" name="startup_logo">@drawable/ui_brand_bitmap</item>
+    <item type="drawable" name="drawer_logo">@drawable/ui_brand_bitmap</item>
+    <item type="drawable" name="ic_notify_logo">@drawable/ui_brand_bitmap</item>
+    <item type="drawable" name="ic_widget_logo">@drawable/ui_brand_bitmap</item>
+    <item type="drawable" name="ic_share_logo">@drawable/ui_brand_bitmap</item>
+</resources>

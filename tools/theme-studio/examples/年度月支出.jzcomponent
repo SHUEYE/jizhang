@@ -1,0 +1,43 @@
+{
+  "format": "ledger-component",
+  "schemaVersion": "0.1.0",
+  "meta": {
+    "author": "记账主题工坊",
+    "license": "MIT"
+  },
+  "component": {
+    "id": "annual-expense",
+    "title": "年度月支出",
+    "type": "bar",
+    "binding": {
+      "metric": "expense",
+      "dimension": "month",
+      "range": "year",
+      "book": "all",
+      "account": "all",
+      "category": "all",
+      "tag": "all"
+    },
+    "display": {
+      "columns": [
+        "name",
+        "amount",
+        "share",
+        "count",
+        "average",
+        "change"
+      ],
+      "sort": "nameAsc",
+      "limit": 12,
+      "density": "compact",
+      "divider": "line",
+      "striped": false,
+      "showHeader": true,
+      "showTotal": true,
+      "decimals": 2
+    },
+    "interaction": {
+      "drilldown": true
+    }
+  }
+}

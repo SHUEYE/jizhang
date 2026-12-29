@@ -1,0 +1,8 @@
+package c0;
+
+import android.content.Context;
+
+/* JADX INFO: loaded from: classes3.dex */
+public interface a {
+    String a(Context context);
+}

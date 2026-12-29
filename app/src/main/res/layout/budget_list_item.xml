@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/root" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/img_icon" android:background="@drawable/bg_circle" android:padding="@dimen/icon_padding" android:layout_width="@dimen/icon_bg_size" android:layout_height="@dimen/icon_bg_size" android:layout_marginLeft="16.0dip" android:layout_marginRight="12.0dip" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/img_home" android:background="@drawable/bg_circle" android:padding="1.5dip" android:visibility="gone" android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginRight="4.0dip" android:src="@drawable/ic_home" android:backgroundTint="?colorPrimary" app:tint="?colorOnPrimary" />
+                <TextView android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Normal.SingleLine" />
+                <TextView android:ellipsize="middle" android:id="@id/tv_date" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_weight="1.0" style="@style/Text.Small.SingleLine" />
+                <TextView android:gravity="right" android:id="@id/tv_budget_balance_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="@string/home_budget_balance" style="@style/Text.Small" />
+                <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_budget" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:maxLines="1" style="@style/Text.Amount" />
+            </LinearLayout>
+            <com.cxincx.jz.widget.BudgetProgressBar android:id="@id/progress_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
+                <TextView android:id="@id/tv_value" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_weight="1.0" style="@style/Text.Small" />
+                <TextView android:gravity="right" android:id="@id/tv_last_avg" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Small.SingleLine" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/img_sort" android:paddingLeft="8.0dip" android:paddingRight="24.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/ic_sort" android:scaleType="center" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

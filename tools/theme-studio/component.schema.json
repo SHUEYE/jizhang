@@ -1,0 +1,317 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "独立统计组件 0.1",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "ledger-component"
+    },
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        }
+      },
+      "required": [
+        "author",
+        "license"
+      ]
+    },
+    "component": {
+      "$ref": "#/$defs/component"
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "meta",
+    "component"
+  ],
+  "$defs": {
+    "component": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "pattern": "^[a-z][a-z0-9-]{0,59}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "type": {
+          "enum": [
+            "table",
+            "rank",
+            "line",
+            "bar",
+            "donut",
+            "heatmap",
+            "kpi"
+          ]
+        },
+        "binding": {
+          "type": "object",
+          "properties": {
+            "metric": {
+              "enum": [
+                "expense",
+                "income",
+                "net",
+                "count",
+                "average"
+              ]
+            },
+            "dimension": {
+              "enum": [
+                "day",
+                "week",
+                "month",
+                "category",
+                "account",
+                "tag",
+                "merchant",
+                "book"
+              ]
+            },
+            "range": {
+              "enum": [
+                "month",
+                "quarter",
+                "year"
+              ]
+            },
+            "book": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            },
+            "account": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            },
+            "category": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            },
+            "tag": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            }
+          },
+          "required": [
+            "metric",
+            "dimension",
+            "range",
+            "book",
+            "account",
+            "category",
+            "tag"
+          ]
+        },
+        "display": {
+          "type": "object",
+          "properties": {
+            "columns": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "name",
+                  "amount",
+                  "share",
+                  "count",
+                  "average",
+                  "change"
+                ]
+              },
+              "minItems": 2,
+              "maxItems": 6,
+              "uniqueItems": true,
+              "allOf": [
+                {
+                  "contains": {
+                    "const": "name"
+                  }
+                },
+                {
+                  "contains": {
+                    "const": "amount"
+                  }
+                }
+              ]
+            },
+            "sort": {
+              "enum": [
+                "amountDesc",
+                "amountAsc",
+                "countDesc",
+                "nameAsc"
+              ]
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 3,
+              "maximum": 31
+            },
+            "density": {
+              "enum": [
+                "compact",
+                "normal"
+              ]
+            },
+            "divider": {
+              "enum": [
+                "line",
+                "none",
+                "dashed"
+              ]
+            },
+            "striped": {
+              "type": "boolean"
+            },
+            "showHeader": {
+              "type": "boolean"
+            },
+            "showTotal": {
+              "type": "boolean"
+            },
+            "decimals": {
+              "enum": [
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          "required": [
+            "columns",
+            "sort",
+            "limit",
+            "density",
+            "divider",
+            "striped",
+            "showHeader",
+            "showTotal",
+            "decimals"
+          ]
+        },
+        "interaction": {
+          "type": "object",
+          "properties": {
+            "drilldown": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "drilldown"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "type",
+        "binding",
+        "display",
+        "interaction"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "heatmap"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "binding": {
+                "properties": {
+                  "dimension": {
+                    "const": "day"
+                  },
+                  "range": {
+                    "const": "month"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "donut"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "binding": {
+                "properties": {
+                  "metric": {
+                    "enum": [
+                      "expense",
+                      "income",
+                      "count"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "binding": {
+                "properties": {
+                  "metric": {
+                    "enum": [
+                      "net",
+                      "average"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "display": {
+                "properties": {
+                  "columns": {
+                    "not": {
+                      "contains": {
+                        "const": "share"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

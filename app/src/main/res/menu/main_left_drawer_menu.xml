@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/navigation_theme_store" android:icon="@drawable/ic_ui_store" android:title="主题商店" />
+    <item android:icon="@drawable/ic_menu_auto" android:id="@id/navigation_auto" android:title="@string/notify_channel_auto_create" />
+    <item android:icon="@drawable/ic_menu_cycle" android:id="@id/navigation_cycle" android:title="@string/cycle_title" />
+    <item android:icon="@drawable/ic_menu_bx" android:id="@id/navigation_bx" android:title="@string/bx_action_name" />
+    <item android:icon="@drawable/ic_menu_ysyf" android:id="@id/navigation_pre" android:title="@string/pre_title" />
+    <item android:icon="@drawable/ic_menu_setting" android:id="@id/navigation_setting" android:title="@string/menu_setting" />
+    <item android:id="@id/group_data" android:title="数据">
+        <menu>
+            <item android:icon="@drawable/ic_menu_backup" android:id="@id/navigation_backup" android:title="@string/menu_backup" />
+            <item android:icon="@drawable/ic_menu_import" android:id="@id/navigation_export" android:title="@string/menu_export" />
+            <item android:icon="@drawable/ic_menu_delete" android:id="@id/navigation_recycle" android:title="@string/menu_recycle" />
+        </menu>
+    </item>
+</menu>

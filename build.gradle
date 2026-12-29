@@ -1,0 +1,11 @@
+plugins {
+    id "com.android.application" version "8.8.2" apply false
+}
+
+// Optional local build destination, useful for Windows Java test classpaths.
+def externalBuildRoot = providers.gradleProperty('jizhangBuildRoot')
+if (externalBuildRoot.isPresent()) {
+    allprojects {
+        layout.buildDirectory.set(new File(externalBuildRoot.get(), project == rootProject ? 'root' : project.name))
+    }
+}

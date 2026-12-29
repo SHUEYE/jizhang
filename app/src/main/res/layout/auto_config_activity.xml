@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.cxincx.jz.widget.CommonTextTipView android:id="@id/layout_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/content_margin" app:help_enter="true" app:text_tip_text="@string/auto_config_tip" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_wx" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_wx" />
+    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_wx_pkg" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/auto_config_wx_pkg" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_ali" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_ali" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_ysf" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_ysf" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_szrmb" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_szrmb" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_jd" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_jd" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_jdjr" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_jdjr" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_jdwm" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_jdwm" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_pdd" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_pdd" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_mt" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_mt" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_mtwm" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_mtwm" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_mtyx" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_mtyx" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_dzdp" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_dzdp" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_dy" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_dy" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_dyjs" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_dyjs" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_dyhs" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_dyhs" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_dysc" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_dysc" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_dss" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_dss" />
+    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_wsbank" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/auto_config_wsbank" />
+</LinearLayout>

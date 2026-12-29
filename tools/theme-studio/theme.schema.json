@@ -1,0 +1,2061 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "记账主题草案 0.1",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "ledger-theme"
+    },
+    "schemaVersion": {
+      "const": "0.1.0"
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80,
+          "pattern": "^(community|user)\\.[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "description": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 300
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "homepage": {
+          "anyOf": [
+            {
+              "const": ""
+            },
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200,
+              "pattern": "^https://"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "author",
+        "version",
+        "description",
+        "license",
+        "homepage"
+      ]
+    },
+    "compatibility": {
+      "type": "object",
+      "properties": {
+        "engine": {
+          "const": "declarative-draft-0.1"
+        },
+        "applicationImport": {
+          "enum": [
+            "pending",
+            "supported"
+          ]
+        },
+        "nativeProfile": {
+          "enum": [
+            "android-native-0.1",
+            "android-native-0.2"
+          ]
+        }
+      },
+      "required": [
+        "engine",
+        "applicationImport"
+      ]
+    },
+    "tokens": {
+      "type": "object",
+      "properties": {
+        "colors": {
+          "type": "object",
+          "properties": {
+            "light": {
+              "type": "object",
+              "properties": {
+                "background": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "surface": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "soft": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "muted": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "accent": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "line": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "income": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "expense": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                }
+              },
+              "required": [
+                "background",
+                "surface",
+                "soft",
+                "text",
+                "muted",
+                "accent",
+                "line",
+                "income",
+                "expense"
+              ]
+            },
+            "dark": {
+              "type": "object",
+              "properties": {
+                "background": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "surface": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "soft": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "muted": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "accent": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "line": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "income": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                "expense": {
+                  "type": "string",
+                  "minLength": 7,
+                  "maxLength": 7,
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                }
+              },
+              "required": [
+                "background",
+                "surface",
+                "soft",
+                "text",
+                "muted",
+                "accent",
+                "line",
+                "income",
+                "expense"
+              ]
+            }
+          },
+          "required": [
+            "light",
+            "dark"
+          ]
+        },
+        "typography": {
+          "type": "object",
+          "properties": {
+            "font": {
+              "enum": [
+                "system",
+                "serif",
+                "rounded"
+              ]
+            },
+            "titleSize": {
+              "type": "number",
+              "minimum": 14,
+              "maximum": 22
+            },
+            "bodySize": {
+              "type": "number",
+              "minimum": 11,
+              "maximum": 16
+            },
+            "amountSize": {
+              "type": "number",
+              "minimum": 12,
+              "maximum": 18
+            },
+            "captionSize": {
+              "type": "number",
+              "minimum": 9,
+              "maximum": 13
+            }
+          },
+          "required": [
+            "font",
+            "titleSize",
+            "bodySize",
+            "amountSize",
+            "captionSize"
+          ]
+        },
+        "shape": {
+          "type": "object",
+          "properties": {
+            "radius": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 24
+            },
+            "spacing": {
+              "type": "number",
+              "minimum": 6,
+              "maximum": 20
+            },
+            "borderWidth": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2
+            }
+          },
+          "required": [
+            "radius",
+            "spacing",
+            "borderWidth"
+          ]
+        },
+        "density": {
+          "enum": [
+            "normal",
+            "compact"
+          ]
+        }
+      },
+      "required": [
+        "colors",
+        "typography",
+        "shape",
+        "density"
+      ]
+    },
+    "navigation": {
+      "type": "object",
+      "properties": {
+        "position": {
+          "enum": [
+            "top",
+            "bottom"
+          ]
+        },
+        "showIcons": {
+          "type": "boolean"
+        },
+        "style": {
+          "enum": [
+            "floating",
+            "standard"
+          ]
+        }
+      },
+      "required": [
+        "position",
+        "showIcons"
+      ]
+    },
+    "pages": {
+      "type": "object",
+      "properties": {
+        "home": {
+          "type": "object",
+          "properties": {
+            "layout": {
+              "enum": [
+                "flow",
+                "tiles",
+                "ledger",
+                "split"
+              ]
+            },
+            "sections": {
+              "type": "array",
+              "items": {
+                "anyOf": [
+                  {
+                    "enum": [
+                      "balance",
+                      "quickEntry",
+                      "recentBills",
+                      "budget"
+                    ]
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 8,
+                    "maxLength": 67,
+                    "pattern": "^widget:[a-z][a-z0-9-]{0,59}$"
+                  }
+                ]
+              },
+              "minItems": 1,
+              "maxItems": 20,
+              "uniqueItems": true
+            },
+            "modules": {
+              "type": "object",
+              "properties": {
+                "balance": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 40
+                    },
+                    "layout": {
+                      "enum": [
+                        "row",
+                        "cards",
+                        "list"
+                      ]
+                    },
+                    "fields": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "income",
+                          "expense",
+                          "net"
+                        ]
+                      },
+                      "minItems": 1,
+                      "maxItems": 3,
+                      "uniqueItems": true
+                    },
+                    "labels": {
+                      "type": "object",
+                      "properties": {
+                        "income": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "expense": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "net": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    },
+                    "limit": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 50
+                    },
+                    "columns": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 4
+                    },
+                    "titleVisible": {
+                      "type": "boolean"
+                    },
+                    "showHeader": {
+                      "type": "boolean"
+                    },
+                    "showIcons": {
+                      "type": "boolean"
+                    },
+                    "style": {
+                      "type": "object",
+                      "properties": {
+                        "background": {
+                          "enum": [
+                            "background",
+                            "surface",
+                            "soft",
+                            "none"
+                          ]
+                        },
+                        "radius": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "padding": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "gap": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 20
+                        },
+                        "borderWidth": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 2
+                        },
+                        "titleSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 22
+                        },
+                        "bodySize": {
+                          "type": "number",
+                          "minimum": 11,
+                          "maximum": 16
+                        },
+                        "amountSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 18
+                        },
+                        "align": {
+                          "enum": [
+                            "start",
+                            "center",
+                            "end"
+                          ]
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                },
+                "quickEntry": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 40
+                    },
+                    "layout": {
+                      "enum": [
+                        "grid",
+                        "row",
+                        "list"
+                      ]
+                    },
+                    "fields": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "entry",
+                          "bills",
+                          "accounts",
+                          "statistics"
+                        ]
+                      },
+                      "minItems": 1,
+                      "maxItems": 4,
+                      "uniqueItems": true
+                    },
+                    "labels": {
+                      "type": "object",
+                      "properties": {
+                        "entry": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "bills": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "accounts": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "statistics": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    },
+                    "limit": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 50
+                    },
+                    "columns": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 4
+                    },
+                    "titleVisible": {
+                      "type": "boolean"
+                    },
+                    "showHeader": {
+                      "type": "boolean"
+                    },
+                    "showIcons": {
+                      "type": "boolean"
+                    },
+                    "style": {
+                      "type": "object",
+                      "properties": {
+                        "background": {
+                          "enum": [
+                            "background",
+                            "surface",
+                            "soft",
+                            "none"
+                          ]
+                        },
+                        "radius": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "padding": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "gap": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 20
+                        },
+                        "borderWidth": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 2
+                        },
+                        "titleSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 22
+                        },
+                        "bodySize": {
+                          "type": "number",
+                          "minimum": 11,
+                          "maximum": 16
+                        },
+                        "amountSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 18
+                        },
+                        "align": {
+                          "enum": [
+                            "start",
+                            "center",
+                            "end"
+                          ]
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                },
+                "recentBills": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 40
+                    },
+                    "layout": {
+                      "enum": [
+                        "list",
+                        "cards",
+                        "table"
+                      ]
+                    },
+                    "fields": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "category",
+                          "merchant",
+                          "amount",
+                          "date",
+                          "account",
+                          "remark",
+                          "tags"
+                        ]
+                      },
+                      "minItems": 1,
+                      "maxItems": 7,
+                      "uniqueItems": true
+                    },
+                    "labels": {
+                      "type": "object",
+                      "properties": {
+                        "category": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "merchant": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "amount": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "date": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "account": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "remark": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "tags": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    },
+                    "limit": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 50
+                    },
+                    "columns": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 4
+                    },
+                    "titleVisible": {
+                      "type": "boolean"
+                    },
+                    "showHeader": {
+                      "type": "boolean"
+                    },
+                    "showIcons": {
+                      "type": "boolean"
+                    },
+                    "style": {
+                      "type": "object",
+                      "properties": {
+                        "background": {
+                          "enum": [
+                            "background",
+                            "surface",
+                            "soft",
+                            "none"
+                          ]
+                        },
+                        "radius": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "padding": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "gap": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 20
+                        },
+                        "borderWidth": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 2
+                        },
+                        "titleSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 22
+                        },
+                        "bodySize": {
+                          "type": "number",
+                          "minimum": 11,
+                          "maximum": 16
+                        },
+                        "amountSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 18
+                        },
+                        "align": {
+                          "enum": [
+                            "start",
+                            "center",
+                            "end"
+                          ]
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                },
+                "budget": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 40
+                    },
+                    "layout": {
+                      "enum": [
+                        "progress",
+                        "ring",
+                        "table"
+                      ]
+                    },
+                    "fields": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "name",
+                          "used",
+                          "total",
+                          "remaining",
+                          "percent"
+                        ]
+                      },
+                      "minItems": 1,
+                      "maxItems": 5,
+                      "uniqueItems": true
+                    },
+                    "labels": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "used": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "total": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "remaining": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "percent": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    },
+                    "limit": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 50
+                    },
+                    "columns": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 4
+                    },
+                    "titleVisible": {
+                      "type": "boolean"
+                    },
+                    "showHeader": {
+                      "type": "boolean"
+                    },
+                    "showIcons": {
+                      "type": "boolean"
+                    },
+                    "style": {
+                      "type": "object",
+                      "properties": {
+                        "background": {
+                          "enum": [
+                            "background",
+                            "surface",
+                            "soft",
+                            "none"
+                          ]
+                        },
+                        "radius": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "padding": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "gap": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 20
+                        },
+                        "borderWidth": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 2
+                        },
+                        "titleSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 22
+                        },
+                        "bodySize": {
+                          "type": "number",
+                          "minimum": 11,
+                          "maximum": 16
+                        },
+                        "amountSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 18
+                        },
+                        "align": {
+                          "enum": [
+                            "start",
+                            "center",
+                            "end"
+                          ]
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "layout",
+            "sections"
+          ]
+        },
+        "bills": {
+          "type": "object",
+          "properties": {
+            "layout": {
+              "enum": [
+                "rows",
+                "cards",
+                "timeline"
+              ]
+            },
+            "header": {
+              "enum": [
+                "inline",
+                "compact",
+                "months"
+              ]
+            },
+            "showTags": {
+              "type": "boolean"
+            },
+            "showDailyAverage": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "layout",
+            "header",
+            "showTags",
+            "showDailyAverage"
+          ]
+        },
+        "accounts": {
+          "type": "object",
+          "properties": {
+            "layout": {
+              "enum": [
+                "grouped",
+                "tiles",
+                "rows"
+              ]
+            },
+            "sections": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "netWorth",
+                  "accounts",
+                  "liabilities"
+                ]
+              },
+              "minItems": 1,
+              "maxItems": 3,
+              "uniqueItems": true
+            },
+            "modules": {
+              "type": "object",
+              "properties": {
+                "netWorth": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 40
+                    },
+                    "layout": {
+                      "enum": [
+                        "row",
+                        "cards",
+                        "list"
+                      ]
+                    },
+                    "fields": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "netWorth",
+                          "assets",
+                          "liabilities"
+                        ]
+                      },
+                      "minItems": 1,
+                      "maxItems": 3,
+                      "uniqueItems": true
+                    },
+                    "labels": {
+                      "type": "object",
+                      "properties": {
+                        "netWorth": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "assets": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "liabilities": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    },
+                    "limit": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 50
+                    },
+                    "columns": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 4
+                    },
+                    "titleVisible": {
+                      "type": "boolean"
+                    },
+                    "showHeader": {
+                      "type": "boolean"
+                    },
+                    "showIcons": {
+                      "type": "boolean"
+                    },
+                    "style": {
+                      "type": "object",
+                      "properties": {
+                        "background": {
+                          "enum": [
+                            "background",
+                            "surface",
+                            "soft",
+                            "none"
+                          ]
+                        },
+                        "radius": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "padding": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "gap": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 20
+                        },
+                        "borderWidth": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 2
+                        },
+                        "titleSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 22
+                        },
+                        "bodySize": {
+                          "type": "number",
+                          "minimum": 11,
+                          "maximum": 16
+                        },
+                        "amountSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 18
+                        },
+                        "align": {
+                          "enum": [
+                            "start",
+                            "center",
+                            "end"
+                          ]
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                },
+                "accounts": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 40
+                    },
+                    "layout": {
+                      "enum": [
+                        "list",
+                        "cards",
+                        "table"
+                      ]
+                    },
+                    "fields": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "name",
+                          "balance",
+                          "currency",
+                          "detail",
+                          "remark"
+                        ]
+                      },
+                      "minItems": 1,
+                      "maxItems": 5,
+                      "uniqueItems": true
+                    },
+                    "labels": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "balance": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "currency": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "detail": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "remark": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    },
+                    "limit": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 50
+                    },
+                    "columns": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 4
+                    },
+                    "titleVisible": {
+                      "type": "boolean"
+                    },
+                    "showHeader": {
+                      "type": "boolean"
+                    },
+                    "showIcons": {
+                      "type": "boolean"
+                    },
+                    "style": {
+                      "type": "object",
+                      "properties": {
+                        "background": {
+                          "enum": [
+                            "background",
+                            "surface",
+                            "soft",
+                            "none"
+                          ]
+                        },
+                        "radius": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "padding": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "gap": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 20
+                        },
+                        "borderWidth": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 2
+                        },
+                        "titleSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 22
+                        },
+                        "bodySize": {
+                          "type": "number",
+                          "minimum": 11,
+                          "maximum": 16
+                        },
+                        "amountSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 18
+                        },
+                        "align": {
+                          "enum": [
+                            "start",
+                            "center",
+                            "end"
+                          ]
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                },
+                "liabilities": {
+                  "type": "object",
+                  "properties": {
+                    "title": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 40
+                    },
+                    "layout": {
+                      "enum": [
+                        "list",
+                        "cards",
+                        "table"
+                      ]
+                    },
+                    "fields": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "name",
+                          "balance",
+                          "currency",
+                          "detail",
+                          "remark"
+                        ]
+                      },
+                      "minItems": 1,
+                      "maxItems": 5,
+                      "uniqueItems": true
+                    },
+                    "labels": {
+                      "type": "object",
+                      "properties": {
+                        "name": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "balance": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "currency": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "detail": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        },
+                        "remark": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 24
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    },
+                    "limit": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 50
+                    },
+                    "columns": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 4
+                    },
+                    "titleVisible": {
+                      "type": "boolean"
+                    },
+                    "showHeader": {
+                      "type": "boolean"
+                    },
+                    "showIcons": {
+                      "type": "boolean"
+                    },
+                    "style": {
+                      "type": "object",
+                      "properties": {
+                        "background": {
+                          "enum": [
+                            "background",
+                            "surface",
+                            "soft",
+                            "none"
+                          ]
+                        },
+                        "radius": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "padding": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 24
+                        },
+                        "gap": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 20
+                        },
+                        "borderWidth": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 2
+                        },
+                        "titleSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 22
+                        },
+                        "bodySize": {
+                          "type": "number",
+                          "minimum": 11,
+                          "maximum": 16
+                        },
+                        "amountSize": {
+                          "type": "number",
+                          "minimum": 12,
+                          "maximum": 18
+                        },
+                        "align": {
+                          "enum": [
+                            "start",
+                            "center",
+                            "end"
+                          ]
+                        }
+                      },
+                      "required": [],
+                      "additionalProperties": false
+                    }
+                  },
+                  "required": [],
+                  "additionalProperties": false
+                }
+              },
+              "required": [],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "layout",
+            "sections"
+          ]
+        },
+        "statistics": {
+          "type": "object",
+          "properties": {
+            "layout": {
+              "enum": [
+                "continuous",
+                "panels",
+                "ledger"
+              ]
+            },
+            "components": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/component"
+              },
+              "minItems": 1,
+              "maxItems": 16,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "layout",
+            "components"
+          ]
+        },
+        "entry": {
+          "type": "object",
+          "properties": {
+            "layout": {
+              "enum": [
+                "categoryFirst",
+                "amountFirst",
+                "split"
+              ]
+            },
+            "categoryColumns": {
+              "enum": [
+                4,
+                5
+              ]
+            },
+            "keypad": {
+              "enum": [
+                "flat",
+                "keys",
+                "ledger"
+              ]
+            }
+          },
+          "required": [
+            "layout",
+            "categoryColumns",
+            "keypad"
+          ]
+        }
+      },
+      "required": [
+        "home",
+        "bills",
+        "accounts",
+        "statistics",
+        "entry"
+      ]
+    },
+    "recognition": {
+      "type": "object",
+      "properties": {
+        "defaultPosition": {
+          "enum": [
+            "top",
+            "bottom"
+          ]
+        },
+        "dim": {
+          "type": "boolean"
+        },
+        "top": {
+          "type": "object",
+          "properties": {
+            "selected": {
+              "enum": [
+                0,
+                1
+              ]
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 60
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 24
+                  },
+                  "layout": {
+                    "enum": [
+                      "overview",
+                      "receipt",
+                      "columns",
+                      "tabbed",
+                      "ruled",
+                      "strip"
+                    ]
+                  }
+                },
+                "required": [
+                  "id",
+                  "name",
+                  "layout"
+                ]
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "selected",
+            "variants"
+          ]
+        },
+        "bottom": {
+          "type": "object",
+          "properties": {
+            "selected": {
+              "enum": [
+                0,
+                1
+              ]
+            },
+            "variants": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 60
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 24
+                  },
+                  "layout": {
+                    "enum": [
+                      "overview",
+                      "receipt",
+                      "columns",
+                      "tabbed",
+                      "ruled",
+                      "strip"
+                    ]
+                  }
+                },
+                "required": [
+                  "id",
+                  "name",
+                  "layout"
+                ]
+              },
+              "minItems": 2,
+              "maxItems": 2,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "selected",
+            "variants"
+          ]
+        }
+      },
+      "required": [
+        "defaultPosition",
+        "dim",
+        "top",
+        "bottom"
+      ]
+    },
+    "icons": {
+      "type": "object",
+      "properties": {
+        "viewBox": {
+          "const": "0 0 24 24"
+        },
+        "strokeWidth": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 2.5
+        },
+        "linecap": {
+          "enum": [
+            "round",
+            "square",
+            "butt"
+          ]
+        },
+        "paths": {
+          "type": "object",
+          "properties": {
+            "home": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "bills": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "accounts": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "statistics": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "add": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "menu": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "search": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "more": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "left": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "right": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "down": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "food": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "transit": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "shopping": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "book": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            },
+            "close": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 1500,
+              "pattern": "^\\s*[Mm][MmLlHhVvCcSsQqTtAaZzEe0-9\\s.,+\\-]*$"
+            }
+          },
+          "required": [
+            "home",
+            "bills",
+            "accounts",
+            "statistics",
+            "add",
+            "menu",
+            "search",
+            "more",
+            "left",
+            "right",
+            "down",
+            "food",
+            "transit",
+            "shopping",
+            "book",
+            "close"
+          ]
+        }
+      },
+      "required": [
+        "viewBox",
+        "strokeWidth",
+        "linecap",
+        "paths"
+      ]
+    }
+  },
+  "required": [
+    "format",
+    "schemaVersion",
+    "meta",
+    "compatibility",
+    "tokens",
+    "navigation",
+    "pages",
+    "recognition",
+    "icons"
+  ],
+  "$defs": {
+    "component": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "pattern": "^[a-z][a-z0-9-]{0,59}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "type": {
+          "enum": [
+            "table",
+            "rank",
+            "line",
+            "bar",
+            "donut",
+            "heatmap",
+            "kpi"
+          ]
+        },
+        "binding": {
+          "type": "object",
+          "properties": {
+            "metric": {
+              "enum": [
+                "expense",
+                "income",
+                "net",
+                "count",
+                "average"
+              ]
+            },
+            "dimension": {
+              "enum": [
+                "day",
+                "week",
+                "month",
+                "category",
+                "account",
+                "tag",
+                "merchant",
+                "book"
+              ]
+            },
+            "range": {
+              "enum": [
+                "month",
+                "quarter",
+                "year"
+              ]
+            },
+            "book": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            },
+            "account": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            },
+            "category": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            },
+            "tag": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 60
+            }
+          },
+          "required": [
+            "metric",
+            "dimension",
+            "range",
+            "book",
+            "account",
+            "category",
+            "tag"
+          ]
+        },
+        "display": {
+          "type": "object",
+          "properties": {
+            "columns": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "name",
+                  "amount",
+                  "share",
+                  "count",
+                  "average",
+                  "change"
+                ]
+              },
+              "minItems": 2,
+              "maxItems": 6,
+              "uniqueItems": true,
+              "allOf": [
+                {
+                  "contains": {
+                    "const": "name"
+                  }
+                },
+                {
+                  "contains": {
+                    "const": "amount"
+                  }
+                }
+              ]
+            },
+            "sort": {
+              "enum": [
+                "amountDesc",
+                "amountAsc",
+                "countDesc",
+                "nameAsc"
+              ]
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 3,
+              "maximum": 31
+            },
+            "density": {
+              "enum": [
+                "compact",
+                "normal"
+              ]
+            },
+            "divider": {
+              "enum": [
+                "line",
+                "none",
+                "dashed"
+              ]
+            },
+            "striped": {
+              "type": "boolean"
+            },
+            "showHeader": {
+              "type": "boolean"
+            },
+            "showTotal": {
+              "type": "boolean"
+            },
+            "decimals": {
+              "enum": [
+                0,
+                1,
+                2
+              ]
+            }
+          },
+          "required": [
+            "columns",
+            "sort",
+            "limit",
+            "density",
+            "divider",
+            "striped",
+            "showHeader",
+            "showTotal",
+            "decimals"
+          ]
+        },
+        "interaction": {
+          "type": "object",
+          "properties": {
+            "drilldown": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "drilldown"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "type",
+        "binding",
+        "display",
+        "interaction"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "heatmap"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "binding": {
+                "properties": {
+                  "dimension": {
+                    "const": "day"
+                  },
+                  "range": {
+                    "const": "month"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "donut"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "binding": {
+                "properties": {
+                  "metric": {
+                    "enum": [
+                      "expense",
+                      "income",
+                      "count"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "binding": {
+                "properties": {
+                  "metric": {
+                    "enum": [
+                      "net",
+                      "average"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "display": {
+                "properties": {
+                  "columns": {
+                    "not": {
+                      "contains": {
+                        "const": "share"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="searchview_clear_text_content_description">Hreinsa texta</string>
+    <string name="searchview_navigation_content_description">Til baka</string>
+    </resources>

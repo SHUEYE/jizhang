@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "knownOriginalValueResidualFiles": 0,
+  "findings": [],
+  "limitations": [
+    "Pattern checks do not prove the absence of all secrets or personal data.",
+    "Asset and third-party redistribution review is still pending."
+  ]
+}

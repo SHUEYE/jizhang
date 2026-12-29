@@ -1,0 +1,83 @@
+package com.cxincx.jz.detail;
+
+import android.content.Context;
+import android.os.Bundle;
+import android.view.LayoutInflater;
+import android.view.View;
+import androidx.annotation.NonNull;
+import com.cxincx.base.activity.BaseActivity;
+import com.cxincx.base.activity.BaseBottomSheetDialog;
+import com.cxincx.base.activity.BaseViewModel;
+import com.cxincx.jz.databinding.DetailBatchEditDialogBinding;
+import com.cxincx.jz.entity.DetailEntity;
+import java.util.HashMap;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes3.dex */
+public class DetailBatchEditDialog extends BaseBottomSheetDialog<BaseViewModel> {
+    public DetailBatchEditDialogBinding mBinding;
+    public HashMap<Integer, List<Long>> mHashMap;
+
+    public DetailBatchEditDialog(@NonNull Context context, Bundle bundle) {
+        super(context, bundle);
+        this.mHashMap = new HashMap<>();
+    }
+
+    public static DetailBatchEditDialog showDialog(BaseActivity baseActivity, HashMap<Integer, List<Long>> map) {
+        DetailBatchEditDialog detailBatchEditDialog = new DetailBatchEditDialog(baseActivity, null);
+        detailBatchEditDialog.setHashMap(map);
+        detailBatchEditDialog.show();
+        return detailBatchEditDialog;
+    }
+    public View inflateLayoutView(@NonNull LayoutInflater layoutInflater) {
+        DetailBatchEditDialogBinding detailBatchEditDialogBindingInflate = DetailBatchEditDialogBinding.inflate(layoutInflater);
+        this.mBinding = detailBatchEditDialogBindingInflate;
+        return detailBatchEditDialogBindingInflate.getRoot();
+    }
+    public void initView(View view, BaseViewModel baseViewModel) {
+        int i10 = 3;
+        int i11 = 1;
+        int i12 = 2;
+        int i13 = 0;
+        HashMap<Integer, List<Long>> map = this.mHashMap;
+        if (map == null) {
+            dismiss();
+            return;
+        }
+        if (map.containsKey(0)) {
+            this.mBinding.tvSpeeding.setVisibility(0);
+            this.mBinding.tvSpeeding.setText(getString(com.cxincx.jz.R.string.batch_edit_item, Integer.valueOf(this.mHashMap.get(0).size()), DetailEntity.i(0)));
+            this.mBinding.tvSpeeding.setOnClickListener(new f(this, i13));
+        } else {
+            this.mBinding.tvSpeeding.setVisibility(8);
+        }
+        if (this.mHashMap.containsKey(1)) {
+            this.mBinding.tvIncome.setVisibility(0);
+            this.mBinding.tvIncome.setText(getString(com.cxincx.jz.R.string.batch_edit_item, Integer.valueOf(this.mHashMap.get(1).size()), DetailEntity.i(1)));
+            this.mBinding.tvIncome.setOnClickListener(new f(this, i11));
+        } else {
+            this.mBinding.tvIncome.setVisibility(8);
+        }
+        if (this.mHashMap.containsKey(2)) {
+            this.mBinding.tvTransfer.setVisibility(0);
+            this.mBinding.tvTransfer.setText(getString(com.cxincx.jz.R.string.batch_edit_item, Integer.valueOf(this.mHashMap.get(2).size()), DetailEntity.i(2)));
+            this.mBinding.tvTransfer.setOnClickListener(new f(this, i12));
+        } else {
+            this.mBinding.tvTransfer.setVisibility(8);
+        }
+        if (!this.mHashMap.containsKey(3)) {
+            this.mBinding.tvBorrow.setVisibility(8);
+            return;
+        }
+        this.mBinding.tvBorrow.setVisibility(0);
+        this.mBinding.tvBorrow.setText(getString(com.cxincx.jz.R.string.batch_edit_item, Integer.valueOf(this.mHashMap.get(3).size()), DetailEntity.i(3)));
+        this.mBinding.tvBorrow.setOnClickListener(new f(this, i10));
+    }
+    public BaseViewModel initViewModel() {
+        return null;
+    }
+
+    public void setHashMap(HashMap<Integer, List<Long>> map) {
+        this.mHashMap = map;
+    }
+}

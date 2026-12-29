@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:background="?selectableItemBackground" android:paddingLeft="16.0dip" android:layout_width="fill_parent" android:layout_height="56.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.checkbox.MaterialCheckBox android:id="@id/ckb" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:minWidth="0.0dip" android:minHeight="0.0dip" app:centerIfNoTextEnabled="false" style="@style/CheckBoxOnlyShow" />
+    <ImageView android:id="@id/img" android:layout_width="@dimen/icon_bg_size" android:layout_height="@dimen/icon_bg_size" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/DetailSelectItem" />
+        <TextView android:id="@id/tv_default" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:text="@string/detail_member_default_use" style="@style/Label" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_amount" android:background="?selectableItemBackground" android:paddingLeft="16.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Amount" />
+        <ImageView android:id="@id/img_edit" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/ic_edit" app:tint="?colorOnSurface" />
+    </LinearLayout>
+</LinearLayout>

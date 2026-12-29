@@ -1,0 +1,5 @@
+# 多人协作时，将下方 @your-github-username 替换为真实 GitHub 用户名即可自动指派 PR 审阅人
+# * @your-github-username
+# /app/src/main/java/com/cxincx/jz/setting/auto/ @auto-maintainer
+# /tools/theme-studio/ @theme-maintainer
+# /.github/ @your-github-username

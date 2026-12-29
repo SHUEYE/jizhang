@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.drawerlayout.widget.DrawerLayout android:id="@id/drawer_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+            <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@id/bottom_nav_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="56.0dip" app:labelVisibilityMode="unlabeled" />
+        </LinearLayout>
+        <com.google.android.material.navigation.NavigationView android:layout_gravity="start" android:id="@id/left_nav_view" android:fitsSystemWindows="false" android:layout_width="wrap_content" android:layout_height="fill_parent" app:headerLayout="@layout/main_left_menu_header" app:menu="@menu/main_left_drawer_menu" />
+    </androidx.drawerlayout.widget.DrawerLayout>
+    <FrameLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_lock" android:background="?colorSurface" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center" android:id="@id/btn_unlock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点击解锁" app:icon="@drawable/ic_lock_outline" />
+    </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginRight="@dimen/content_margin">
+        <LinearLayout android:orientation="vertical" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Medium" />
+            <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <TextView android:id="@id/tv_budget_balance_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/home_budget_balance2" style="@style/Text.Medium.SingleLine" />
+                <com.cxincx.jz.widget.AmountTextView android:textSize="@dimen/text_super_large_fix" android:id="@id/tv_budget" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" style="@style/Text.Amount" />
+            </LinearLayout>
+            <TextView android:layout_gravity="center_horizontal" android:id="@id/tv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="16.0dip" style="@style/Text.Small.SingleLine" />
+            <TextView android:layout_gravity="right" android:id="@id/tv_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Small.SingleLine" />
+            <com.cxincx.jz.widget.BudgetProgressBar android:id="@id/progress_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:layout_marginBottom="16.0dip" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <com.google.android.material.button.MaterialButton android:id="@id/btn_edit" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/action_edit" android:layout_weight="1.0" app:icon="@drawable/ic_action_edit" style="@style/Button.HeaderOption" />
+                <com.google.android.material.button.MaterialButton android:id="@id/btn_transfer" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginRight="12.0dip" android:text="@string/budget_transfer_label1" android:layout_weight="1.0" app:icon="@drawable/ic_swap_arrow" style="@style/Button.HeaderOption" />
+                <com.google.android.material.button.MaterialButton android:id="@id/btn_chart" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/menu_chart" android:layout_weight="1.0" app:icon="@drawable/ic_chart_outline" style="@style/Button.HeaderOption" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="96.0dip" android:layout_marginLeft="@dimen/content_margin" android:layout_marginTop="@dimen/content_margin" android:layout_marginRight="@dimen/content_margin" android:baselineAligned="false">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/common_item_bg_single" android:paddingLeft="4.0dip" android:paddingTop="8.0dip" android:paddingRight="4.0dip" android:paddingBottom="8.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <TextView android:id="@id/tv_limit_title" android:layout_width="wrap_content" android:layout_height="0.0dip" android:text="@string/income" android:layout_weight="1.1" style="@style/Text.Category.OnCardVariant" />
+            <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_limit_value" android:layout_height="0.0dip" android:text="0.00" android:layout_weight="1.0" style="@style/Text.Normal.AutoSize" />
+            <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_limit_avg" android:layout_height="0.0dip" android:layout_weight="1.0" style="@style/Text.Small.AutoSize" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/common_item_bg_single" android:paddingLeft="4.0dip" android:paddingTop="8.0dip" android:paddingRight="4.0dip" android:paddingBottom="8.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_marginLeft="8.0dip" android:layout_weight="1.0">
+            <TextView android:id="@id/tv_speeding_title" android:layout_width="wrap_content" android:layout_height="0.0dip" android:text="@string/balance" android:layout_weight="1.1" style="@style/Text.Category.OnCardVariant" />
+            <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_speeding_value" android:layout_height="0.0dip" android:text="0.00" android:layout_weight="1.0" style="@style/Text.Normal.AutoSize" />
+            <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_speeding_avg" android:layout_height="0.0dip" android:layout_weight="1.0" style="@style/Text.Small.AutoSize" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

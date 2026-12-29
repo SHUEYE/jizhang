@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/action_search" android:orderInCategory="100" android:title="@string/action_search" app:actionViewClass="androidx.appcompat.widget.SearchView" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_add_outline" android:id="@id/action_add" android:orderInCategory="100" android:title="@string/action_add" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_menu_setting" android:id="@id/action_manage" android:orderInCategory="100" android:title="@string/action_manage" app:showAsAction="always" />
+    <item android:icon="@drawable/ic_eye_outline" android:id="@id/action_account_amount" android:visible="false" android:orderInCategory="100" android:title="@string/action_hide_amount" app:showAsAction="ifRoom" />
+    <item android:icon="@drawable/ic_swap_horizontal_circle_outline" android:id="@id/action_style" android:visible="false" android:orderInCategory="100" android:title="@string/action_list_style" app:showAsAction="ifRoom" />
+</menu>

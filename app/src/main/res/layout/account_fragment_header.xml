@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView android:id="@id/card_top" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/content_margin" app:cardCornerRadius="24.0dip">
+        <ImageView android:id="@id/img_top" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" />
+        <View android:background="@color/main_app_bar_mask" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/layout_top" android:paddingLeft="16.0dip" android:paddingTop="12.0dip" android:paddingRight="16.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dip">
+            <LinearLayout android:orientation="vertical" android:paddingRight="24.0dip" android:layout_width="wrap_content" android:layout_height="0.0dip" android:layout_weight="1.0">
+                <TextView android:textColor="@color/main_app_bar_text_content" android:id="@id/tv_title1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_balance" style="@style/Text.Small" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip">
+                    <com.cxincx.jz.widget.AmountTextView android:textSize="@dimen/text_super_large" android:textColor="@color/main_app_bar_text_content" android:id="@id/tv_balance1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" style="@style/Text.Normal.SingleLine" />
+                    <com.cxincx.jz.widget.AmountTextView android:textColor="@color/main_app_bar_text_content" android:id="@id/tv_balance2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=".00" style="@style/Text.Normal.SingleLine" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip">
+                <TextView android:textColor="@color/main_app_bar_text_content" android:id="@id/tv_title2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_sum" style="@style/Text.Small" />
+                <com.cxincx.jz.widget.AmountTextView android:textColor="@color/main_app_bar_text_content" android:gravity="center_vertical" android:id="@id/tv_sum" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="0.00" android:maxLines="1" android:layout_weight="1.0" style="@style/Text.Amount" />
+                <TextView android:textColor="@color/main_app_bar_text_content" android:id="@id/tv_title3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:text="@string/account_borrow" style="@style/Text.Small" />
+                <com.cxincx.jz.widget.AmountTextView android:textColor="@color/main_app_bar_text_content" android:gravity="center_vertical" android:id="@id/tv_borrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="0.00" android:maxLines="1" style="@style/Text.Amount" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:layout_gravity="center|right" android:id="@id/img_show_amount" android:padding="16.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_eye_show" />
+    </com.google.android.material.card.MaterialCardView>
+    <include android:id="@id/card_bx" android:visibility="gone" layout="@layout/account_list_group" />
+</LinearLayout>
