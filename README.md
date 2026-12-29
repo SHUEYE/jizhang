@@ -37,7 +37,7 @@
 
 仓库内已自带完整的 **记账主题工坊 0.3**（[`tools/theme-studio/`](tools/theme-studio/)），不需要写代码也能快速做出自己的专属 UI：
 
-1. **打开工具**：下载仓库（或从右侧 Releases 下载 `记账主题工坊.zip`），直接用浏览器双击打开 [`tools/theme-studio/主题制作工具.html`](tools/theme-studio/%E4%B8%BB%E9%A2%98%E5%88%B6%E4%BD%9C%E5%B7%A5%E5%85%B7.html)。
+1. **打开工具**：下载仓库（或从右侧 Releases 下载 `theme tool.zip`），直接用浏览器双击打开 [`tools/theme-studio/主题制作工具.html`](tools/theme-studio/%E4%B8%BB%E9%A2%98%E5%88%B6%E4%BD%9C%E5%B7%A5%E5%85%B7.html)。
 2. **可视化编辑**：选择「留白 / 方格 / 序列」任意底板，调整配色、底栏样式，直接点击预览图编排首页与账户模块（支持增删字段、切换列表/卡片/表格、调整圆角与字号）。
 3. **导出并导入 App**：导出 `.jztheme` 文件传到手机，在 App「主题管理」顶部点击导入，即可预览并一键切换使用。
 

@@ -9,7 +9,7 @@
 工具为纯本地单页应用，**无需安装任何软件**：
 
 1. **源码用户**：直接双击打开仓库中的 [`tools/theme-studio/主题制作工具.html`](../tools/theme-studio/%E4%B8%BB%E9%A2%98%E5%88%B6%E4%BD%9C%E5%B7%A5%E5%85%B7.html)。
-2. **普通用户**：在 GitHub 右侧 **Releases** 下载 `记账主题工坊.zip`，解压后双击 `主题制作工具.html` 即可在 Chrome / Edge 等浏览器中打开。
+2. **普通用户**：在 GitHub 右侧 **Releases** 下载 `theme tool.zip`，解压后双击 `主题制作工具.html` 即可在 Chrome / Edge 等浏览器中打开。
 
 > 工具内置了三套官方范例主题（[`examples/留白.jztheme`](../tools/theme-studio/examples/%E7%95%99%E7%99%BD.jztheme)、[`方格.jztheme`](../tools/theme-studio/examples/%E6%96%B9%E6%A0%BC.jztheme)、[`序列.jztheme`](../tools/theme-studio/examples/%E5%BA%8F%E5%88%97.jztheme)）以及自定义统计组件范例（[`年度月支出.jzcomponent`](../tools/theme-studio/examples/%E5%B9%B4%E5%BA%A6%E6%9C%88%E6%94%AF%E5%87%BA.jzcomponent)），你可以直接基于它们微调。
 
