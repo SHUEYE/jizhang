@@ -1,6 +1,6 @@
 package k3;
 
-import com.cxincx.jz.entity.TemplateEntity;
+import com.ledger.jz.entity.TemplateEntity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class j {

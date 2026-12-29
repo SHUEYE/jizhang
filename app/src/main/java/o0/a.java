@@ -6,21 +6,21 @@ import android.graphics.Bitmap;
 import android.graphics.Rect;
 import android.text.TextUtils;
 import android.view.View;
-import com.cxincx.jz.account.AccountDetailActivity;
-import com.cxincx.jz.account.vm.AccountDetailViewModel;
-import com.cxincx.jz.chart.ChartListActivity;
-import com.cxincx.jz.chart.b;
-import com.cxincx.jz.chart.vm.ChartListViewModel;
-import com.cxincx.jz.detail.DetailCreateStarter;
-import com.cxincx.jz.detail.search.SearchActivity;
-import com.cxincx.jz.detail.search.vm.DetailFilterModel;
-import com.cxincx.jz.detail.widget.s;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.h0;
-import com.cxincx.jz.setting.bx.BxFinishFragment;
-import com.cxincx.jz.setting.bx.vm.BxFinishViewModel;
-import com.cxincx.jz.setting.cycle.m;
-import com.cxincx.jz.widget.c;
+import com.ledger.jz.account.AccountDetailActivity;
+import com.ledger.jz.account.vm.AccountDetailViewModel;
+import com.ledger.jz.chart.ChartListActivity;
+import com.ledger.jz.chart.b;
+import com.ledger.jz.chart.vm.ChartListViewModel;
+import com.ledger.jz.detail.DetailCreateStarter;
+import com.ledger.jz.detail.search.SearchActivity;
+import com.ledger.jz.detail.search.vm.DetailFilterModel;
+import com.ledger.jz.detail.widget.s;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.h0;
+import com.ledger.jz.setting.bx.BxFinishFragment;
+import com.ledger.jz.setting.bx.vm.BxFinishViewModel;
+import com.ledger.jz.setting.cycle.m;
+import com.ledger.jz.widget.c;
 import com.thegrizzlylabs.sardineandroid.impl.SardineException;
 import com.thegrizzlylabs.sardineandroid.model.Allprop;
 import com.thegrizzlylabs.sardineandroid.model.Propfind;
@@ -100,7 +100,7 @@ public final class a implements v2.a, v2.b {
     }
 
     /* JADX DEBUG: Marked for inline */
-    /* JADX DEBUG: Method not inlined, still used in: [a8.e.<init>(da.e):void, com.alipay.apmobilesecuritysdk.c.a.a(android.content.Context, s0.a):void, com.cxincx.jz.setting.auto.service.AutoService.onServiceConnected():void, com.yanzhenjie.recyclerview.SwipeRecyclerView.setOnItemClickListener(com.yanzhenjie.recyclerview.e):void, da.a.<init>(da.e):void, da.g.<init>(da.e, android.os.Looper):void, i4.e.c():o0.a] */
+    /* JADX DEBUG: Method not inlined, still used in: [a8.e.<init>(da.e):void, com.alipay.apmobilesecuritysdk.c.a.a(android.content.Context, s0.a):void, com.ledger.jz.setting.auto.service.AutoService.onServiceConnected():void, com.yanzhenjie.recyclerview.SwipeRecyclerView.setOnItemClickListener(com.yanzhenjie.recyclerview.e):void, da.a.<init>(da.e):void, da.g.<init>(da.e, android.os.Looper):void, i4.e.c():o0.a] */
     public /* synthetic */ a(int i10, boolean z4) {
         this.f7868a = i10;
     }
@@ -181,7 +181,7 @@ public final class a implements v2.a, v2.b {
     /* JADX WARN: Multi-variable type inference failed */
     public void d(int i10) {
         ChartListActivity chartListActivity = (ChartListActivity) this.c;
-        ChartListActivity.start(chartListActivity.getActivity(), ((ChartListViewModel) chartListActivity.getViewModel()).getType() == com.cxincx.jz.R.string.chart_type_income_big ? com.cxincx.jz.R.string.chart_type_income : com.cxincx.jz.R.string.chart_type_speeding_item, ((ChartListViewModel) chartListActivity.getViewModel()).isYearDate(), chartListActivity.mBinding.layoutTime.tvTitle.getText().toString(), ((ChartListViewModel) chartListActivity.getViewModel()).getStartDate(), ((ChartListViewModel) chartListActivity.getViewModel()).getEndDate(), ((ChartListViewModel) chartListActivity.getViewModel()).isCustomDate(), ((ChartListViewModel) chartListActivity.getViewModel()).isShowTimeWidget(), ((ChartListViewModel) chartListActivity.getViewModel()).getFilterModel(), 0, ((i3.a) this.f7869b).f6479f, null);
+        ChartListActivity.start(chartListActivity.getActivity(), ((ChartListViewModel) chartListActivity.getViewModel()).getType() == com.ledger.jz.R.string.chart_type_income_big ? com.ledger.jz.R.string.chart_type_income : com.ledger.jz.R.string.chart_type_speeding_item, ((ChartListViewModel) chartListActivity.getViewModel()).isYearDate(), chartListActivity.mBinding.layoutTime.tvTitle.getText().toString(), ((ChartListViewModel) chartListActivity.getViewModel()).getStartDate(), ((ChartListViewModel) chartListActivity.getViewModel()).getEndDate(), ((ChartListViewModel) chartListActivity.getViewModel()).isCustomDate(), ((ChartListViewModel) chartListActivity.getViewModel()).isShowTimeWidget(), ((ChartListViewModel) chartListActivity.getViewModel()).getFilterModel(), 0, ((i3.a) this.f7869b).f6479f, null);
     }
     public void e(int i10, View view) {
         switch (this.f7868a) {
@@ -189,7 +189,7 @@ public final class a implements v2.a, v2.b {
                 AccountDetailActivity accountDetailActivity = (AccountDetailActivity) this.c;
                 if (!accountDetailActivity.mYearAdapter.isParentItem(i10)) {
                     int parentItemPosition = accountDetailActivity.mYearAdapter.getParentItemPosition(i10);
-                    DetailEntity detailEntity = (DetailEntity) ((com.cxincx.jz.detail.vm.f) accountDetailActivity.mYearAdapter.getGroupList().get(parentItemPosition)).f1093a.get(accountDetailActivity.mYearAdapter.getChildItemPosition(i10));
+                    DetailEntity detailEntity = (DetailEntity) ((com.ledger.jz.detail.vm.f) accountDetailActivity.mYearAdapter.getGroupList().get(parentItemPosition)).f1093a.get(accountDetailActivity.mYearAdapter.getChildItemPosition(i10));
                     AccountDetailViewModel accountDetailViewModel = (AccountDetailViewModel) this.f7869b;
                     if (!accountDetailViewModel.isBatchMode()) {
                         DetailCreateStarter.startToEdit(accountDetailActivity.getActivity(), detailEntity);
@@ -218,7 +218,7 @@ public final class a implements v2.a, v2.b {
     }
     public void h(long j3) {
         ((DetailEntity) this.f7869b).borrowDate = new Date(j3);
-        ((com.cxincx.jz.main.home.f) this.c).i(null);
+        ((com.ledger.jz.main.home.f) this.c).i(null);
     }
     public void i(Object obj) {
         ((String[]) this.f7869b)[0] = (String) obj;
@@ -265,7 +265,7 @@ public final class a implements v2.a, v2.b {
         }
     }
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.setting.export.ImportDetailActivity.j(com.cxincx.jz.setting.export.ImportDetailActivity, com.cxincx.jz.entity.DetailEntity):void */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.setting.export.ImportDetailActivity.j(com.ledger.jz.setting.export.ImportDetailActivity, com.ledger.jz.entity.DetailEntity):void */
     public void l(int i10, Object obj) {
         switch (this.f7868a) {
             case 7:
@@ -284,7 +284,7 @@ public final class a implements v2.a, v2.b {
                 }
                 break;
             default:
-                ((com.cxincx.jz.setting.export.n) this.c).f2261b.updateAccount((DetailEntity) this.f7869b);
+                ((com.ledger.jz.setting.export.n) this.c).f2261b.updateAccount((DetailEntity) this.f7869b);
                 break;
         }
     }
@@ -307,7 +307,7 @@ public final class a implements v2.a, v2.b {
                 ((AccountDetailViewModel) ((AccountDetailActivity) this.c).getViewModel()).deleteEntity((DetailEntity) this.f7869b);
                 break;
             default:
-                com.cxincx.jz.core.db.m.g((DetailEntity) this.f7869b, true);
+                com.ledger.jz.core.db.m.g((DetailEntity) this.f7869b, true);
                 break;
         }
     }

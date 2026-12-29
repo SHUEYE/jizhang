@@ -3,7 +3,7 @@ package x3;
 import android.view.MotionEvent;
 import android.view.View;
 import androidx.appcompat.app.AlertDialog;
-import com.cxincx.jz.databinding.MainHomeVoiceLayoutBinding;
+import com.ledger.jz.databinding.MainHomeVoiceLayoutBinding;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class b implements View.OnTouchListener {
@@ -23,7 +23,7 @@ public final class b implements View.OnTouchListener {
             if (dVar.f9429f == null || (mainHomeVoiceLayoutBinding = dVar.f9428e) == null) {
                 return false;
             }
-            mainHomeVoiceLayoutBinding.tvCancel.setText(com.cxincx.jz.R.string.home_voice_cancel_tip);
+            mainHomeVoiceLayoutBinding.tvCancel.setText(com.ledger.jz.R.string.home_voice_cancel_tip);
             return false;
         }
         if ((motionEvent.getAction() != 1 && motionEvent.getAction() != 3) || (alertDialog = dVar.f9429f) == null || !alertDialog.isShowing()) {

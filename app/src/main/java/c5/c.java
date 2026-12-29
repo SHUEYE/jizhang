@@ -1,16 +1,16 @@
 package c5;
 
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.setting.recycle.vm.RecycleForDetailViewModel;
-import com.cxincx.jz.widget.appwidget.AppWidget;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.setting.recycle.vm.RecycleForDetailViewModel;
+import com.ledger.jz.widget.appwidget.AppWidget;
 import com.hjq.toast.Toaster;
 import da.e;
 import java.util.HashSet;
 import k3.g;
 
 /* JADX INFO: loaded from: classes3.dex */
-public final class c extends com.cxincx.jz.core.db.a {
+public final class c extends com.ledger.jz.core.db.a {
     public final /* synthetic */ int d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
@@ -53,13 +53,13 @@ public final class c extends com.cxincx.jz.core.db.a {
         switch (this.d) {
             case 0:
                 this.f338e.dismissLoadingDialog();
-                Toaster.show(com.cxincx.jz.R.string.recycle_delete_success);
+                Toaster.show(com.ledger.jz.R.string.recycle_delete_success);
                 e.b().e(new g());
                 this.f339f.loadData();
                 break;
             default:
                 this.f338e.dismissLoadingDialog();
-                Toaster.show(com.cxincx.jz.R.string.recycle_rollback_success);
+                Toaster.show(com.ledger.jz.R.string.recycle_rollback_success);
                 this.f339f.loadData();
                 e.b().e(new g());
                 AppWidget.b();

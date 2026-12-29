@@ -8,5 +8,5 @@
         <com.google.android.material.button.MaterialButton android:id="@id/rb_sun" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_calendar_sun" style="@style/CalendarToggleButton" />
         <com.google.android.material.button.MaterialButton android:id="@id/rb_mon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/detail_calendar_mon" style="@style/CalendarToggleButton" />
     </com.google.android.material.button.MaterialButtonToggleGroup>
-    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/ckb_lunar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" app:cs_title="@string/detail_calendar_lunar" />
+    <com.ledger.jz.widget.CommonSettingSwitch android:id="@id/ckb_lunar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" app:cs_title="@string/detail_calendar_lunar" />
 </LinearLayout>

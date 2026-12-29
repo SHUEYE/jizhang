@@ -22,9 +22,9 @@ public final class i implements Runnable {
                 break;
             default:
                 View view = this.f6105b;
-                com.cxincx.jz.core.state.d.f9452i0 = view.getHeight();
-                com.cxincx.jz.core.state.d.f9454j0 = view.getWidth();
-                j7.c.a("updateCoverSize w" + com.cxincx.jz.core.state.d.f9454j0 + " h" + com.cxincx.jz.core.state.d.f9452i0);
+                com.ledger.jz.core.state.d.f9452i0 = view.getHeight();
+                com.ledger.jz.core.state.d.f9454j0 = view.getWidth();
+                j7.c.a("updateCoverSize w" + com.ledger.jz.core.state.d.f9454j0 + " h" + com.ledger.jz.core.state.d.f9452i0);
                 break;
         }
     }

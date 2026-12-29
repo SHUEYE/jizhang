@@ -2,11 +2,11 @@ package r4;
 
 import android.text.TextUtils;
 import androidx.appcompat.app.f;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.jz.detail.vm.DetailPhotoModel;
-import com.cxincx.jz.detail.vm.DetailRefundModel;
-import com.cxincx.jz.entity.CurrencyEntity;
-import com.cxincx.jz.entity.DetailEntity;
+import com.ledger.jz.core.db.q;
+import com.ledger.jz.detail.vm.DetailPhotoModel;
+import com.ledger.jz.detail.vm.DetailRefundModel;
+import com.ledger.jz.entity.CurrencyEntity;
+import com.ledger.jz.entity.DetailEntity;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Date;
@@ -30,7 +30,7 @@ public final class a extends s4.a {
         if (TextUtils.isEmpty(str)) {
             return;
         }
-        for (Map.Entry entry : ((Map<?, ?>) com.cxincx.jz.setting.currency.c.f()).entrySet()) {
+        for (Map.Entry entry : ((Map<?, ?>) com.ledger.jz.setting.currency.c.f()).entrySet()) {
             if (((CurrencyEntity) entry.getValue()).name.equals(str)) {
                 detailEntity.C(detailEntity.h(), ((Integer) entry.getKey()).intValue());
                 if (detailEntity.m() > 0.0d) {
@@ -407,7 +407,7 @@ public final class a extends s4.a {
                     s4.a.c(strArr[11].split(" "), detailEntity);
                 }
                 if (strArr.length > 12 && !TextUtils.isEmpty(strArr[12])) {
-                    for (Map.Entry entry : ((Map<?, ?>) com.cxincx.jz.setting.currency.c.f()).entrySet()) {
+                    for (Map.Entry entry : ((Map<?, ?>) com.ledger.jz.setting.currency.c.f()).entrySet()) {
                         if (((CurrencyEntity) entry.getValue()).name.equals(strArr[12])) {
                             detailEntity.C(detailEntity.h(), ((Integer) entry.getKey()).intValue());
                         }
@@ -465,7 +465,7 @@ public final class a extends s4.a {
                         c = 0;
                         c10 = '\n';
                     } else if (str4.contains("(")) {
-                        detailEntity.D(Math.abs(com.cxincx.jz.core.util.d.B(com.cxincx.jz.core.util.d.i(u(str4)))), 0);
+                        detailEntity.D(Math.abs(com.ledger.jz.core.util.d.B(com.ledger.jz.core.util.d.i(u(str4)))), 0);
                         detailEntity.refundList = new ArrayList();
                         DetailRefundModel detailRefundModel = new DetailRefundModel();
                         detailRefundModel.g = str5.split(":")[0];
@@ -501,7 +501,7 @@ public final class a extends s4.a {
                                     if (strArrSplit3.length == i12) {
                                         DetailRefundModel detailRefundModel2 = new DetailRefundModel();
                                         detailRefundModel2.g = strArrSplit3[i14];
-                                        detailRefundModel2.f1567b = Math.abs(com.cxincx.jz.core.util.d.B(strArrSplit3[i11]));
+                                        detailRefundModel2.f1567b = Math.abs(com.ledger.jz.core.util.d.B(strArrSplit3[i11]));
                                         detailRefundModel2.c = j3;
                                         detailEntity.refundList.add(detailRefundModel2);
                                     } else {
@@ -520,7 +520,7 @@ public final class a extends s4.a {
                                 i11 = i13;
                                 c10 = '\n';
                                 c = 0;
-                                detailEntity.D(Math.abs(com.cxincx.jz.core.util.d.B(com.cxincx.jz.core.util.d.i(str4))), 0);
+                                detailEntity.D(Math.abs(com.ledger.jz.core.util.d.B(com.ledger.jz.core.util.d.i(str4))), 0);
                             }
                         }
                     }
@@ -546,7 +546,7 @@ public final class a extends s4.a {
                             s4.a.b(detailEntity, strArr[11]);
                         }
                         if (!TextUtils.isEmpty(strArr[7])) {
-                            detailEntity.preferentialAmount = com.cxincx.jz.core.util.d.B(strArr[7]);
+                            detailEntity.preferentialAmount = com.ledger.jz.core.util.d.B(strArr[7]);
                         }
                         String str7 = strArr[14];
                         String str8 = strArr[15];

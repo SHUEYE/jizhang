@@ -1,13 +1,13 @@
 package v3;
 
 import android.view.View;
-import com.cxincx.jz.core.db.e;
-import com.cxincx.jz.main.praise.PraiseDialog;
-import com.cxincx.jz.main.praise.PraiseModel;
+import com.ledger.jz.core.db.e;
+import com.ledger.jz.main.praise.PraiseDialog;
+import com.ledger.jz.main.praise.PraiseModel;
 import d3.b;
 import kotlin.text.m;
-import com.cxincx.jz.core.util.g;
-import com.cxincx.jz.core.state.d;
+import com.ledger.jz.core.util.g;
+import com.ledger.jz.core.state.d;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a implements View.OnClickListener {
@@ -29,7 +29,7 @@ public final class a implements View.OnClickListener {
                 PraiseModel praiseModelO = m.o();
                 praiseModelO.count++;
                 praiseModelO.time = System.currentTimeMillis();
-                d.A(com.cxincx.jz.utils.a.f(praiseModelO), "praise_data");
+                d.A(com.ledger.jz.utils.a.f(praiseModelO), "praise_data");
                 this.f9159b.close();
                 break;
             case 1:
@@ -37,10 +37,10 @@ public final class a implements View.OnClickListener {
                 PraiseModel praiseModelO2 = m.o();
                 praiseModelO2.finish = true;
                 praiseModelO2.time = System.currentTimeMillis();
-                d.A(com.cxincx.jz.utils.a.f(praiseModelO2), "praise_data");
+                d.A(com.ledger.jz.utils.a.f(praiseModelO2), "praise_data");
                 g.a(new e(20));
                 PraiseDialog praiseDialog = this.f9159b;
-                com.cxincx.jz.utils.a.d(praiseDialog.getContext(), false);
+                com.ledger.jz.utils.a.d(praiseDialog.getContext(), false);
                 praiseDialog.close();
                 break;
             default:

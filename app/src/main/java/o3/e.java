@@ -1,9 +1,9 @@
 package o3;
 
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.detail.search.vm.SearchViewModel;
-import com.cxincx.jz.entity.SearchHistoryEntity;
-import com.cxincx.jz.entity.SearchHistoryEntity_;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.detail.search.vm.SearchViewModel;
+import com.ledger.jz.entity.SearchHistoryEntity;
+import com.ledger.jz.entity.SearchHistoryEntity_;
 import io.objectbox.Property;
 import io.objectbox.query.Query;
 import io.objectbox.query.QueryBuilder;
@@ -23,7 +23,7 @@ public final class e implements Runnable {
     }
     public final void run() {
         QueryBuilder queryBuilderL = h.n(SearchHistoryEntity.class).l();
-        queryBuilderL.equal(SearchHistoryEntity_.bookId, com.cxincx.jz.core.state.d.s().a().id);
+        queryBuilderL.equal(SearchHistoryEntity_.bookId, com.ledger.jz.core.state.d.s().a().id);
         Property<SearchHistoryEntity> property = SearchHistoryEntity_.text;
         QueryBuilder.StringOrder stringOrder = QueryBuilder.StringOrder.CASE_SENSITIVE;
         String str = this.f7896a;

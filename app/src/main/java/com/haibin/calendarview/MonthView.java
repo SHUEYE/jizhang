@@ -21,7 +21,7 @@ public abstract class MonthView extends a {
         if (this.f4015u && (index = getIndex()) != null) {
             if (this.f3998a.c != 1 || index.isCurrentMonth()) {
                 k kVar = this.f3998a.f4109n0;
-                if (kVar != null && ((com.cxincx.jz.detail.h) kVar).b(index)) {
+                if (kVar != null && ((com.ledger.jz.detail.h) kVar).b(index)) {
                     this.f3998a.f4109n0.getClass();
                     return;
                 }
@@ -47,7 +47,7 @@ public abstract class MonthView extends a {
                 }
                 o oVar2 = this.f3998a.f4111o0;
                 if (oVar2 != null) {
-                    ((com.cxincx.jz.detail.h) oVar2).c(index);
+                    ((com.ledger.jz.detail.h) oVar2).c(index);
                 }
             }
         }

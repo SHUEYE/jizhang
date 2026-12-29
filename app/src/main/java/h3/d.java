@@ -3,8 +3,8 @@ package h3;
 import android.text.TextUtils;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import com.cxincx.jz.chart.ChartListActivity;
-import com.cxincx.jz.entity.DetailEntity;
+import com.ledger.jz.chart.ChartListActivity;
+import com.ledger.jz.entity.DetailEntity;
 import com.github.mikephil.charting.components.MarkerView;
 import com.github.mikephil.charting.data.Entry;
 import com.github.mikephil.charting.highlight.Highlight;
@@ -30,13 +30,13 @@ public final class d extends MarkerView {
 
     public d(ChartListActivity chartListActivity, int i10) {
         super(chartListActivity, i10);
-        this.f6325b = (TextView) findViewById(com.cxincx.jz.R.id.tv_speeding);
-        this.c = (TextView) findViewById(com.cxincx.jz.R.id.tv_income);
-        this.d = (TextView) findViewById(com.cxincx.jz.R.id.tv_balance);
-        this.f6324a = (TextView) findViewById(com.cxincx.jz.R.id.tv_title);
-        this.f6326e = (LinearLayout) findViewById(com.cxincx.jz.R.id.layout_income);
-        this.f6327f = (LinearLayout) findViewById(com.cxincx.jz.R.id.layout_speeding);
-        this.g = (LinearLayout) findViewById(com.cxincx.jz.R.id.layout_balance);
+        this.f6325b = (TextView) findViewById(com.ledger.jz.R.id.tv_speeding);
+        this.c = (TextView) findViewById(com.ledger.jz.R.id.tv_income);
+        this.d = (TextView) findViewById(com.ledger.jz.R.id.tv_balance);
+        this.f6324a = (TextView) findViewById(com.ledger.jz.R.id.tv_title);
+        this.f6326e = (LinearLayout) findViewById(com.ledger.jz.R.id.layout_income);
+        this.f6327f = (LinearLayout) findViewById(com.ledger.jz.R.id.layout_speeding);
+        this.g = (LinearLayout) findViewById(com.ledger.jz.R.id.layout_balance);
     }
     public MPPointF getOffset() {
         return new MPPointF(-(getWidth() / 2), -2.14748365E9f);

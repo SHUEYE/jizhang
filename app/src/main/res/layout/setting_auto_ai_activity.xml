@@ -2,7 +2,7 @@
 <LinearLayout android:orientation="vertical" android:paddingBottom="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <TextView android:background="@drawable/common_item_bg_single" android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginRight="@dimen/content_margin" android:text="温馨提示：接入 DeepSeek 或 OpenAI 兼容接口后，可在支付页面改版或本地规则未命中时自动完成解析。密钥仅保存于本机。" android:drawablePadding="10.0dip" app:drawableLeftCompat="@drawable/ic_tip" app:drawableTint="?colorOnSurfaceVariant" style="@style/Text.Small" />
-    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@+id/switch_ai_enable" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" app:cs_title="启用 AI 识别" app:cs_sub_title="开启后，自动记账与截屏识别可调用大模型辅助解析" />
+    <com.ledger.jz.widget.CommonSettingSwitch android:id="@+id/switch_ai_enable" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" app:cs_title="启用 AI 识别" app:cs_sub_title="开启后，自动记账与截屏识别可调用大模型辅助解析" />
     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="识别策略" style="@style/Text.Category" />
     <com.google.android.material.button.MaterialButtonToggleGroup android:gravity="center_horizontal" android:id="@+id/rg_ai_strategy" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" android:layout_marginBottom="8.0dip" app:selectionRequired="true" app:singleSelection="true">
         <com.google.android.material.button.MaterialButton android:id="@+id/rb_ai_fallback" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="智能兜底" style="@style/SelectableButton.OnButtonGroup" />
@@ -10,7 +10,7 @@
     </com.google.android.material.button.MaterialButtonToggleGroup>
     <TextView android:background="@drawable/common_item_bg_single" android:padding="14.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginRight="@dimen/content_margin" android:text="智能兜底：优先本地极速识别，未命中时自动由 AI 补充解析；优先使用 AI：分类更细致，但需等待网络响应。" android:drawablePadding="10.0dip" app:drawableLeftCompat="@drawable/ic_tip" app:drawableTint="?colorOnSurfaceVariant" style="@style/Text.Small" />
     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="接口配置" style="@style/Text.Category" />
-    <com.cxincx.jz.widget.CommonSettingTextView android:id="@+id/row_ai_preset" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="DeepSeek 官方预设" app:sub_title_text="一键填入官方接口地址与默认模型" />
+    <com.ledger.jz.widget.CommonSettingTextView android:id="@+id/row_ai_preset" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="DeepSeek 官方预设" app:sub_title_text="一键填入官方接口地址与默认模型" />
     <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/content_margin" android:paddingRight="@dimen/content_margin" android:paddingTop="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
         <com.google.android.material.textfield.TextInputLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="接口地址 (Base URL)" style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
             <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_ai_url" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
@@ -22,7 +22,7 @@
             <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_ai_model" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" />
         </com.google.android.material.textfield.TextInputLayout>
     </LinearLayout>
-    <com.cxincx.jz.widget.CommonSettingTextView android:id="@+id/row_ai_models" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" app:title_text="获取可用模型" app:sub_title_text="从当前接口自动拉取支持的模型列表" />
+    <com.ledger.jz.widget.CommonSettingTextView android:id="@+id/row_ai_models" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" app:title_text="获取可用模型" app:sub_title_text="从当前接口自动拉取支持的模型列表" />
     <LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/content_margin" android:paddingRight="@dimen/content_margin" android:paddingTop="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
         <com.google.android.material.button.MaterialButton android:id="@+id/btn_ai_test" android:layout_width="0.0dip" android:layout_height="48.0dip" android:layout_weight="1.0" android:layout_marginEnd="10.0dip" android:text="测试连接" style="?materialButtonOutlinedStyle" />
         <com.google.android.material.button.MaterialButton android:id="@+id/btn_ai_save" android:layout_width="0.0dip" android:layout_height="48.0dip" android:layout_weight="1.0" android:text="保存配置" />

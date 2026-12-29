@@ -13,7 +13,7 @@ public final class c implements i {
         switch (this.f6210a) {
             case 0:
                 w.t("AliyunpanHelper", "login success");
-                com.cxincx.jz.core.state.d.A(Boolean.TRUE, "backup_tip_need_show_web");
+                com.ledger.jz.core.state.d.A(Boolean.TRUE, "backup_tip_need_show_web");
                 break;
             default:
                 Toaster.show((CharSequence) ("发起授权失败：" + ((Exception) obj)));

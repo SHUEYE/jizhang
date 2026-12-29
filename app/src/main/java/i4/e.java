@@ -24,7 +24,7 @@ import java.util.List;
 import javax.crypto.NoSuchPaddingException;
 import kotlin.collections.z;
 import kotlin.reflect.w;
-import com.cxincx.jz.core.state.l;
+import com.ledger.jz.core.state.l;
 
 /* loaded from: classes3.dex */
 public final class e {
@@ -43,7 +43,7 @@ public final class e {
     /* JADX WARN: Type inference failed for: r5v3, types: [java.io.Closeable] */
     /* JADX WARN: Type inference failed for: r5v5, types: [java.io.Closeable, java.io.InputStream] */
     public final String a(String str, String str2, String str3) {
-        com.cxincx.jz.account.vm.e.g("webdav downloadFile ", str);
+        com.ledger.jz.account.vm.e.g("webdav downloadFile ", str);
         InputStream in = null;
         FileOutputStream fileOutputStream = null;
         try {
@@ -61,8 +61,8 @@ public final class e {
             l.e(str3);
             return null;
         } finally {
-            com.cxincx.jz.core.db.a.b(in);
-            com.cxincx.jz.core.db.a.b(fileOutputStream);
+            com.ledger.jz.core.db.a.b(in);
+            com.ledger.jz.core.db.a.b(fileOutputStream);
         }
     }
     public final String b(String str) {
@@ -83,8 +83,8 @@ public final class e {
             w.H(e2);
             return null;
         } finally {
-            com.cxincx.jz.core.db.a.b(bufferedReader);
-            com.cxincx.jz.core.db.a.b(inputStreamO);
+            com.ledger.jz.core.db.a.b(bufferedReader);
+            com.ledger.jz.core.db.a.b(inputStreamO);
         }
     }
 
@@ -161,7 +161,7 @@ public final class e {
     }
 
     public final boolean e(String str, String str2, File file, boolean z4, boolean z7, boolean z10) throws UnsupportedEncodingException {
-        com.cxincx.jz.account.vm.e.g("webdav uploadFile ", str);
+        com.ledger.jz.account.vm.e.g("webdav uploadFile ", str);
         try {
             o0.a aVarC = c();
             String str3 = this.f6496a.d() + str2 + "/";

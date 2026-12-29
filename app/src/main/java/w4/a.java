@@ -1,6 +1,6 @@
 package w4;
 
-import com.cxincx.jz.setting.lock.LockActivity;
+import com.ledger.jz.setting.lock.LockActivity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a implements r1.a {

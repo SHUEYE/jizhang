@@ -4,7 +4,7 @@
     <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
         <com.google.android.material.card.MaterialCardView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginTop="@dimen/card_margin" android:layout_marginRight="@dimen/content_margin">
             <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
-                <com.cxincx.jz.widget.CommonOptionTextView android:id="@id/tv_book" android:layout_width="fill_parent" android:layout_height="wrap_content" app:optionPosition="none" app:optionTitle="@string/setting_export_book" />
+                <com.ledger.jz.widget.CommonOptionTextView android:id="@id/tv_book" android:layout_width="fill_parent" android:layout_height="wrap_content" app:optionPosition="none" app:optionTitle="@string/setting_export_book" />
                 <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_export_date_title" style="@style/Text.Category.OnCard" />
                 <com.google.android.material.button.MaterialButtonToggleGroup android:layout_gravity="center_horizontal" android:id="@id/rg_date" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" app:selectionRequired="true" app:singleSelection="true">
                     <com.google.android.material.button.MaterialButton android:id="@id/current_month" android:layout_width="0.0dip" android:layout_height="wrap_content" android:minWidth="0.0dip" android:text="@string/setting_export_current_month" android:layout_weight="1.0" style="@style/ExportToggleButton" />
@@ -20,7 +20,7 @@
                 <com.google.android.material.button.MaterialButton android:layout_gravity="center_horizontal" android:id="@id/btn_export" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="24.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip" android:text="@string/setting_export_btn" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
-        <com.cxincx.jz.widget.CommonOptionTextView android:id="@id/tv_setting" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginTop="@dimen/card_margin" android:layout_marginRight="@dimen/content_margin" app:optionPosition="single" app:optionTitle="@string/setting_export_setting" />
+        <com.ledger.jz.widget.CommonOptionTextView android:id="@id/tv_setting" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginTop="@dimen/card_margin" android:layout_marginRight="@dimen/content_margin" app:optionPosition="single" app:optionTitle="@string/setting_export_setting" />
         <TextView android:padding="16.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/setting_export_tip" style="@style/Text.Small" />
     </LinearLayout>
 </androidx.core.widget.NestedScrollView>

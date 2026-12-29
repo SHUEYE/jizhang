@@ -6,5 +6,5 @@
         <include layout="@layout/include_line" />
     </LinearLayout>
     <com.yanzhenjie.recyclerview.SwipeRecyclerView android:id="@id/rv_item" android:paddingBottom="16.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toRightOf="@id/rv_group" android:layout_below="@id/layout_tag" />
-    <com.cxincx.base.widget.BottomSheetRecyclerView android:id="@id/rv_group" android:background="?colorSurfaceContainer" android:paddingBottom="16.0dip" android:clipToPadding="false" android:layout_width="108.0dip" android:layout_height="fill_parent" android:layout_below="@id/layout_tag" />
+    <com.ledger.base.widget.BottomSheetRecyclerView android:id="@id/rv_group" android:background="?colorSurfaceContainer" android:paddingBottom="16.0dip" android:clipToPadding="false" android:layout_width="108.0dip" android:layout_height="fill_parent" android:layout_below="@id/layout_tag" />
 </RelativeLayout>

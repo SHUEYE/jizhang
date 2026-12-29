@@ -14,13 +14,13 @@ import androidx.core.provider.FontsContractCompat;
 import com.alicloud.databox.opensdk.AliyunpanException;
 import com.alicloud.databox.opensdk.h;
 import com.bumptech.glide.load.resource.gif.GifDrawable;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.databinding.AutoWidgetLayoutBinding;
-import com.cxincx.jz.setting.auto.AutoWidget;
-import com.cxincx.jz.setting.auto.parser.ParserModel;
-import com.cxincx.jz.setting.backup.BackupLoginActivity;
-import com.cxincx.jz.setting.backup.aliyun.AliyunpanUploadInfo;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.databinding.AutoWidgetLayoutBinding;
+import com.ledger.jz.setting.auto.AutoWidget;
+import com.ledger.jz.setting.auto.parser.ParserModel;
+import com.ledger.jz.setting.backup.BackupLoginActivity;
+import com.ledger.jz.setting.backup.aliyun.AliyunpanUploadInfo;
 import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
 import com.thegrizzlylabs.sardineandroid.model.Propstat;
 import com.thegrizzlylabs.sardineandroid.model.Resourcetype;
@@ -63,8 +63,8 @@ import o9.d;
 import o9.i;
 import org.json.JSONObject;
 import org.w3c.dom.Element;
-import com.cxincx.jz.core.util.j;
-import com.cxincx.jz.core.state.l;
+import com.ledger.jz.core.util.j;
+import com.ledger.jz.core.state.l;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class b implements v2.b, h {
@@ -493,7 +493,7 @@ public final class b implements v2.b, h {
                 stack2.push(str3.replace("~", "-"));
             }
         }
-        return new BigDecimal(com.cxincx.jz.core.util.d.C((String) stack2.pop())).setScale(2, RoundingMode.HALF_UP).doubleValue();
+        return new BigDecimal(com.ledger.jz.core.util.d.C((String) stack2.pop())).setScale(2, RoundingMode.HALF_UP).doubleValue();
     }
 
     public static long g(ArrayList arrayList, int i10) throws ZipException {
@@ -528,7 +528,7 @@ public final class b implements v2.b, h {
             if (!file.exists()) {
                 return null;
             }
-            String strP = com.cxincx.jz.core.db.a.p(new FileInputStream(file));
+            String strP = com.ledger.jz.core.db.a.p(new FileInputStream(file));
             file.delete();
             return strP;
         } catch (Exception e5) {
@@ -664,7 +664,7 @@ public final class b implements v2.b, h {
         return jVar.b().optString("file_id");
     }
 
-    public void N(com.cxincx.jz.setting.backup.aliyun.AliyunpanUploadInfo aliyunpanUploadInfo, File file, boolean z4) throws IOException {
+    public void N(com.ledger.jz.setting.backup.aliyun.AliyunpanUploadInfo aliyunpanUploadInfo, File file, boolean z4) throws IOException {
         if (aliyunpanUploadInfo == null || k0.a.B(aliyunpanUploadInfo.part_info_list)) {
             kotlin.reflect.w.x("get upload info failure");
             return;
@@ -693,7 +693,7 @@ public final class b implements v2.b, h {
         kotlin.reflect.w.I("AliyunpanHelper", ((com.alicloud.databox.opensdk.e) this.f333b).d(new w0.d(strQ, aliyunpanUploadInfo.file_id, aliyunpanUploadInfo.upload_id, 4)).f548b.c());
         if (z4) {
             kotlin.reflect.w.t("AliyunpanHelper", "delete file:" + file.getPath());
-            com.cxincx.jz.core.state.l.f(file);
+            com.ledger.jz.core.state.l.f(file);
         }
     }
 
@@ -760,10 +760,10 @@ public final class b implements v2.b, h {
         if (!dVar.a() || !"ali".equals(dVar.f()) || ((bVar = ((com.alicloud.databox.opensdk.auth.a) this.c).c) != null && bVar.f501a.length() > 0 && System.currentTimeMillis() < bVar.c)) {
             return true;
         }
-        com.cxincx.jz.core.state.d.A(Boolean.TRUE, "backup_tip_ali_invalid");
+        com.ledger.jz.core.state.d.A(Boolean.TRUE, "backup_tip_ali_invalid");
         dVar.b();
         try {
-            Toast.makeText(BaseApplication.f1092a, com.cxincx.jz.R.string.backup_aliyunpan_reset, 1).show();
+            Toast.makeText(BaseApplication.f1092a, com.ledger.jz.R.string.backup_aliyunpan_reset, 1).show();
         } catch (Exception e2) {
             e2.printStackTrace();
         }
@@ -781,11 +781,11 @@ public final class b implements v2.b, h {
     }
     public void i(Object obj) {
         Long l7 = ((i4.a) this.c).g;
-        com.cxincx.jz.setting.backup.backend.a aVar = (com.cxincx.jz.setting.backup.backend.a) this.d;
+        com.ledger.jz.setting.backup.backend.a aVar = (com.ledger.jz.setting.backup.backend.a) this.d;
         aVar.getClass();
         XXBaseActivity xXBaseActivity = (XXBaseActivity) this.f333b;
-        com.cxincx.jz.core.util.i.t(new com.cxincx.jz.setting.backup.backend.h(xXBaseActivity, 0));
-        new com.cxincx.jz.setting.backup.backend.i(aVar, (String) obj, xXBaseActivity, l7).f(new Void[0]);
+        com.ledger.jz.core.util.i.t(new com.ledger.jz.setting.backup.backend.h(xXBaseActivity, 0));
+        new com.ledger.jz.setting.backup.backend.i(aVar, (String) obj, xXBaseActivity, l7).f(new Void[0]);
     }
 
 
@@ -914,7 +914,7 @@ public final class b implements v2.b, h {
         String[] strArr = {null};
         while (true) {
             String str2 = str;
-            com.bumptech.glide.c.i(new com.cxincx.jz.core.db.l(this, strQ, strArr, str2, arrayList), 260);
+            com.bumptech.glide.c.i(new com.ledger.jz.core.db.l(this, strQ, strArr, str2, arrayList), 260);
             if (TextUtils.isEmpty(strArr[0])) {
                 kotlin.reflect.w.t("AliyunpanHelper", "getFileListAll:" + arrayList.size());
                 return arrayList;
@@ -963,7 +963,7 @@ public final class b implements v2.b, h {
         return null;
     }
 
-    public com.cxincx.jz.setting.backup.aliyun.AliyunpanUploadInfo k(final String str, final String str2, String str3) {
+    public com.ledger.jz.setting.backup.aliyun.AliyunpanUploadInfo k(final String str, final String str2, String str3) {
         if (str3 != null) {
             try {
                 String strR = u().r(str3);
@@ -992,10 +992,10 @@ public final class b implements v2.b, h {
             }
         }).f548b;
         kotlin.reflect.w.I("AliyunpanHelper", jVar.c());
-        return (com.cxincx.jz.setting.backup.aliyun.AliyunpanUploadInfo) com.cxincx.jz.utils.a.b(com.cxincx.jz.setting.backup.aliyun.AliyunpanUploadInfo.class, jVar.c());
+        return (com.ledger.jz.setting.backup.aliyun.AliyunpanUploadInfo) com.ledger.jz.utils.a.b(com.ledger.jz.setting.backup.aliyun.AliyunpanUploadInfo.class, jVar.c());
     }
 
-    public void O(com.cxincx.jz.setting.backup.aliyun.AliyunpanUploadInfo aliyunpanUploadInfo, String str) throws IOException {
+    public void O(com.ledger.jz.setting.backup.aliyun.AliyunpanUploadInfo aliyunpanUploadInfo, String str) throws IOException {
         if (aliyunpanUploadInfo == null || k0.a.B(aliyunpanUploadInfo.part_info_list)) {
             kotlin.reflect.w.x("get upload info failure");
             return;

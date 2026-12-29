@@ -2,9 +2,9 @@ package kotlin.text;
 
 import android.content.Context;
 import android.text.TextUtils;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.DetailEntity_;
-import com.cxincx.jz.main.praise.PraiseModel;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailEntity_;
+import com.ledger.jz.main.praise.PraiseModel;
 import io.objectbox.Property;
 import io.objectbox.query.Query;
 import io.objectbox.query.QueryBuilder;
@@ -80,19 +80,19 @@ public abstract class m {
     }
 
     public static void k() {
-        QueryBuilder queryBuilderL = com.cxincx.jz.core.db.h.n(DetailEntity.class).l();
+        QueryBuilder queryBuilderL = com.ledger.jz.core.db.h.n(DetailEntity.class).l();
         queryBuilderL.filter(new c8.d(2));
         Query queryD = queryBuilderL.build();
         List listR = queryD.find();
         queryD.close();
         if (k0.a.C(listR)) {
-            com.cxincx.jz.core.db.h.I(new com.cxincx.jz.core.db.b(listR, 0));
+            com.ledger.jz.core.db.h.I(new com.ledger.jz.core.db.b(listR, 0));
             j7.c.a("fixBaseCurrencyAmountNotEqualAmount " + listR.size());
         }
     }
 
     public static void l() {
-        QueryBuilder queryBuilderL = com.cxincx.jz.core.db.h.n(DetailEntity.class).l();
+        QueryBuilder queryBuilderL = com.ledger.jz.core.db.h.n(DetailEntity.class).l();
         Property<DetailEntity> property = DetailEntity_.amount;
         queryBuilderL.greater(property, 0L);
         queryBuilderL.or();
@@ -105,15 +105,15 @@ public abstract class m {
         List<DetailEntity> listR = queryD.find();
         queryD.close();
         if (k0.a.C(listR)) {
-            int i10 = com.cxincx.jz.core.state.d.s().a().currency;
+            int i10 = com.ledger.jz.core.state.d.s().a().currency;
             for (DetailEntity detailEntity : listR) {
                 detailEntity.baseCurrencyAmount = detailEntity.amount;
                 detailEntity.baseCurrency = i10;
             }
-            com.cxincx.jz.core.db.h.n(DetailEntity.class).k(listR);
+            com.ledger.jz.core.db.h.n(DetailEntity.class).k(listR);
             j7.c.a("fix 3300 fixBaseCurrencyAmount " + listR.size());
         }
-        QueryBuilder queryBuilderL2 = com.cxincx.jz.core.db.h.n(DetailEntity.class).l();
+        QueryBuilder queryBuilderL2 = com.ledger.jz.core.db.h.n(DetailEntity.class).l();
         Property<DetailEntity> property3 = DetailEntity_.accountAmount;
         queryBuilderL2.isNull(property3);
         queryBuilderL2.or();
@@ -136,7 +136,7 @@ public abstract class m {
                             detailEntity2.currency = detailEntity2.baseCurrency;
                         } else {
                             detailEntity2.currencyAmount = detailEntity2.amount;
-                            detailEntity2.currency = com.cxincx.jz.core.state.d.s().a().currency;
+                            detailEntity2.currency = com.ledger.jz.core.state.d.s().a().currency;
                         }
                     }
                 }
@@ -148,23 +148,23 @@ public abstract class m {
                     if (iD == detailEntity2.baseCurrency) {
                         detailEntity2.accountAmount = detailEntity2.baseCurrencyAmount;
                     } else {
-                        detailEntity2.accountAmount = com.cxincx.jz.setting.currency.c.b(detailEntity2.currencyAmount, detailEntity2.currency, iD);
+                        detailEntity2.accountAmount = com.ledger.jz.setting.currency.c.b(detailEntity2.currencyAmount, detailEntity2.currency, iD);
                     }
                     int iC = detailEntity2.c();
                     if (iC == detailEntity2.baseCurrency) {
                         detailEntity2.accountAmount2 = detailEntity2.baseCurrencyAmount;
                     } else {
-                        detailEntity2.accountAmount2 = com.cxincx.jz.setting.currency.c.b(detailEntity2.currencyAmount, detailEntity2.currency, iC);
+                        detailEntity2.accountAmount2 = com.ledger.jz.setting.currency.c.b(detailEntity2.currencyAmount, detailEntity2.currency, iC);
                     }
                 }
             }
-            com.cxincx.jz.core.db.h.n(DetailEntity.class).k(listR2);
+            com.ledger.jz.core.db.h.n(DetailEntity.class).k(listR2);
             j7.c.a("fix 3300 currency " + listR2.size());
         }
     }
 
     public static void m() {
-        QueryBuilder queryBuilderL = com.cxincx.jz.core.db.h.n(DetailEntity.class).l();
+        QueryBuilder queryBuilderL = com.ledger.jz.core.db.h.n(DetailEntity.class).l();
         queryBuilderL.equal(DetailEntity_.from, 3L);
         queryBuilderL.greater(DetailEntity_.installment, 1L);
         queryBuilderL.greater(DetailEntity_.preferentialAmount, 0L);
@@ -176,14 +176,14 @@ public abstract class m {
             while (it.hasNext()) {
                 ((DetailEntity) it.next()).preferentialAmount = 0.0d;
             }
-            com.cxincx.jz.core.db.h.n(DetailEntity.class).k(listR);
+            com.ledger.jz.core.db.h.n(DetailEntity.class).k(listR);
             j7.c.a("fixCyclePreferentialAmount " + listR.size());
         }
     }
 
 
     public static PraiseModel o() {
-        PraiseModel praiseModel = (PraiseModel) com.cxincx.jz.utils.a.b(PraiseModel.class, com.cxincx.jz.core.state.d.q("praise_data", ""));
+        PraiseModel praiseModel = (PraiseModel) com.ledger.jz.utils.a.b(PraiseModel.class, com.ledger.jz.core.state.d.q("praise_data", ""));
         return praiseModel == null ? new PraiseModel() : praiseModel;
     }
 

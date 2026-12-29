@@ -29,7 +29,7 @@ public final class f implements Runnable {
                 ViewGroup viewGroup = calendarLayout.f4020h;
                 ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat(viewGroup, "translationY", viewGroup.getTranslationY(), -calendarLayout.f4023k);
                 objectAnimatorOfFloat.setDuration(0L);
-                objectAnimatorOfFloat.addUpdateListener(new com.cxincx.jz.setting.auto.u(6, this));
+                objectAnimatorOfFloat.addUpdateListener(new com.ledger.jz.setting.auto.u(6, this));
                 objectAnimatorOfFloat.addListener(new com.andrognito.patternlockview.c(8, this));
                 objectAnimatorOfFloat.start();
                 break;

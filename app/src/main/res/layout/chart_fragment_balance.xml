@@ -17,9 +17,9 @@
             </LinearLayout>
             <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/chart_height_line" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip">
                 <com.github.mikephil.charting.charts.LineChart android:id="@id/chart_balance_line" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-                <com.cxincx.jz.chart.widget.CapsuleBarChartView android:id="@+id/chart_balance_capsule" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-                <com.cxincx.jz.chart.widget.ComboBarLineChartView android:id="@+id/chart_balance_combo" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-                <com.cxincx.jz.chart.widget.SharpLineChartView android:id="@+id/chart_balance_sharp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.ledger.jz.chart.widget.CapsuleBarChartView android:id="@+id/chart_balance_capsule" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.ledger.jz.chart.widget.ComboBarLineChartView android:id="@+id/chart_balance_combo" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.ledger.jz.chart.widget.SharpLineChartView android:id="@+id/chart_balance_sharp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
             </FrameLayout>
         </LinearLayout>
         <include layout="@layout/include_line_padding" />

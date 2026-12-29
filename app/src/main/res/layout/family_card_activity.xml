@@ -2,10 +2,10 @@
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_account" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/detail_filter_account" />
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_type" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/cycle_family_type" />
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_date" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/cycle_family_time" />
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_amount" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/cycle_family_amount" app:value_is_amount="true" />
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/tv_account" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/detail_filter_account" />
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/tv_type" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/cycle_family_type" />
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/tv_date" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/cycle_family_time" />
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/tv_amount" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/cycle_family_amount" app:value_is_amount="true" />
         <com.google.android.material.checkbox.MaterialCheckBox android:id="@id/ckb_delete_all" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:text="@string/cycle_delete_bill" />
         <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="16.0dip">
             <com.google.android.material.button.MaterialButton android:textColor="?colorError" android:id="@id/btn_delete" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="16.0dip" android:text="@string/cycle_delete_normal" android:layout_weight="1.0" style="@style/Widget.Material3Expressive.Button.OutlinedButton" />

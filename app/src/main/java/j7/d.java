@@ -10,26 +10,26 @@ import android.text.TextUtils;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.collection.ArrayMap;
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.core.db.m;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.core.db.m;
 import com.bumptech.glide.load.EncodeStrategy;
-import com.cxincx.jz.account.AccountDetailActivity;
-import com.cxincx.jz.account.AccountDetailCheckActivity;
-import com.cxincx.jz.account.vm.AccountDetailCheckViewModel;
-import com.cxincx.jz.account.vm.AccountDetailViewModel;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.chart.ChartListActivity;
-import com.cxincx.jz.chart.vm.ChartListViewModel;
-import com.cxincx.jz.detail.search.SearchActivity;
-import com.cxincx.jz.detail.search.vm.DetailFilterModel;
-import com.cxincx.jz.detail.selector.AccountSelectDialog;
-import com.cxincx.jz.detail.vm.DetailQueryModel;
-import com.cxincx.jz.detail.widget.s;
-import com.cxincx.jz.entity.AccountEntity;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.h0;
-import com.cxincx.jz.setting.bx.BxWaitFragment;
-import com.cxincx.jz.setting.bx.vm.BxWaitViewModel;
+import com.ledger.jz.account.AccountDetailActivity;
+import com.ledger.jz.account.AccountDetailCheckActivity;
+import com.ledger.jz.account.vm.AccountDetailCheckViewModel;
+import com.ledger.jz.account.vm.AccountDetailViewModel;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.chart.ChartListActivity;
+import com.ledger.jz.chart.vm.ChartListViewModel;
+import com.ledger.jz.detail.search.SearchActivity;
+import com.ledger.jz.detail.search.vm.DetailFilterModel;
+import com.ledger.jz.detail.selector.AccountSelectDialog;
+import com.ledger.jz.detail.vm.DetailQueryModel;
+import com.ledger.jz.detail.widget.s;
+import com.ledger.jz.entity.AccountEntity;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.h0;
+import com.ledger.jz.setting.bx.BxWaitFragment;
+import com.ledger.jz.setting.bx.vm.BxWaitViewModel;
 import com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton;
 import com.hjq.permissions.OnPermissionCallback;
 import com.hjq.permissions.XXPermissions;
@@ -52,7 +52,7 @@ import v1.g;
 import v1.i;
 
 /* JADX INFO: loaded from: classes4.dex */
-public final class d implements f, com.cxincx.base.adapter.e, com.cxincx.jz.chart.b, com.cxincx.jz.widget.dialog.b, com.cxincx.jz.detail.selector.base.e, s, v2.a, OnPermissionCallback, i9.d {
+public final class d implements f, com.ledger.base.adapter.e, com.ledger.jz.chart.b, com.ledger.jz.widget.dialog.b, com.ledger.jz.detail.selector.base.e, s, v2.a, OnPermissionCallback, i9.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     public final /* synthetic */ int f6678a;
@@ -127,7 +127,7 @@ public final class d implements f, com.cxincx.base.adapter.e, com.cxincx.jz.char
 
     /* JADX WARN: Code duplicated, block: B:19:0x003a A[Catch: IOException -> 0x006d, TryCatch #0 {IOException -> 0x006d, blocks: (B:2:0x0000, B:3:0x000a, B:5:0x000d, B:7:0x001e, B:9:0x0026, B:21:0x0042, B:19:0x003a, B:20:0x003d, B:23:0x0047, B:24:0x004a, B:25:0x005b), top: B:30:0x0000 }] */
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.chart.ChartListActivity.m(com.cxincx.jz.chart.ChartListActivity, i3.a):void */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.chart.ChartListActivity.m(com.ledger.jz.chart.ChartListActivity, i3.a):void */
     public void a() {
         ((ChartListActivity) this.c).startDetailListActivity((i3.a) this.f6679b);
     }
@@ -136,7 +136,7 @@ public final class d implements f, com.cxincx.base.adapter.e, com.cxincx.jz.char
     public void a(boolean z4, String str) {
     }
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.account.AccountDetailActivity.k(com.cxincx.jz.account.AccountDetailActivity):com.cxincx.jz.detail.adapter.DetailYearListAdapter */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.account.AccountDetailActivity.k(com.ledger.jz.account.AccountDetailActivity):com.ledger.jz.detail.adapter.DetailYearListAdapter */
     public void b(int i10, View view) {
         switch (this.f6678a) {
             case 5:
@@ -171,12 +171,12 @@ public final class d implements f, com.cxincx.base.adapter.e, com.cxincx.jz.char
         ChartListActivity chartListActivity = (ChartListActivity) this.c;
         int i12 = 2;
         if (((ChartListViewModel) chartListActivity.getViewModel()).isSpeedingType()) {
-            i11 = com.cxincx.jz.R.string.chart_type_speeding_item;
+            i11 = com.ledger.jz.R.string.chart_type_speeding_item;
         } else if (((ChartListViewModel) chartListActivity.getViewModel()).isIncomeType()) {
-            i11 = com.cxincx.jz.R.string.chart_type_income;
+            i11 = com.ledger.jz.R.string.chart_type_income;
             i12 = 3;
         } else {
-            i11 = i10 == 2 ? com.cxincx.jz.R.string.chart_type_income : com.cxincx.jz.R.string.chart_type_speeding_item;
+            i11 = i10 == 2 ? com.ledger.jz.R.string.chart_type_income : com.ledger.jz.R.string.chart_type_speeding_item;
             i12 = 4;
         }
         int i13 = i11;
@@ -200,11 +200,11 @@ public final class d implements f, com.cxincx.base.adapter.e, com.cxincx.jz.char
         return i11;
     }
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.detail.selector.AccountSelectDialog.h(com.cxincx.jz.detail.selector.AccountSelectDialog, com.cxincx.jz.entity.AccountEntity, double):void */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.detail.selector.AccountSelectDialog.h(com.ledger.jz.detail.selector.AccountSelectDialog, com.ledger.jz.entity.AccountEntity, double):void */
     public void f(Dialog dialog, String str) {
-        double dB = com.cxincx.jz.core.util.d.B(str);
+        double dB = com.ledger.jz.core.util.d.B(str);
         if (dB <= 0.0d) {
-            Toaster.show(com.cxincx.jz.R.string.common_error_amount_invalid);
+            Toaster.show(com.ledger.jz.R.string.common_error_amount_invalid);
             return;
         }
         dialog.dismiss();
@@ -239,7 +239,7 @@ public final class d implements f, com.cxincx.base.adapter.e, com.cxincx.jz.char
         SearchActivity.startForBatch(bxWaitFragment.getActivity(), filterModel, ((DetailEntity) this.f6679b).id);
     }
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.account.AccountDetailCheckActivity.h(com.cxincx.jz.account.AccountDetailCheckActivity):com.cxincx.jz.detail.adapter.DetailReconciliationListAdapter */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.account.AccountDetailCheckActivity.h(com.ledger.jz.account.AccountDetailCheckActivity):com.ledger.jz.detail.adapter.DetailReconciliationListAdapter */
     public void k(View view, int i10, Object obj, int i11) {
         DetailEntity detailEntity = (DetailEntity) obj;
         detailEntity.refundAccountId = !detailEntity.v() ? -100L : 0L;
@@ -256,10 +256,10 @@ public final class d implements f, com.cxincx.base.adapter.e, com.cxincx.jz.char
         accountDetailCheckViewModel.setUse(true);
     }
     public void l(int i10, Object obj) {
-        ((com.cxincx.jz.widget.datepicker.g) this.c).f2464a.dismiss();
+        ((com.ledger.jz.widget.datepicker.g) this.c).f2464a.dismiss();
         Calendar calendar = (Calendar) this.f6679b;
         calendar.set(2, i10);
-        da.e.b().e(new com.cxincx.jz.widget.datepicker.h(calendar, false));
+        da.e.b().e(new com.ledger.jz.widget.datepicker.h(calendar, false));
     }
 
     public boolean m() {
@@ -298,18 +298,18 @@ public final class d implements f, com.cxincx.base.adapter.e, com.cxincx.jz.char
     }
     public void onDenied(List list, boolean z4) {
         if (!z4) {
-            Toaster.show(com.cxincx.jz.R.string.permission_sd_request_failure);
+            Toaster.show(com.ledger.jz.R.string.permission_sd_request_failure);
         } else {
-            Toaster.show(com.cxincx.jz.R.string.permission_sd_denied_never);
+            Toaster.show(com.ledger.jz.R.string.permission_sd_denied_never);
             XXPermissions.startPermissionActivity((Activity) this.f6679b, (List<String>) list);
         }
     }
     public void onGranted(List list, boolean z4) {
         if (z4) {
             da.e.b().e(new h0(24));
-            com.cxincx.jz.setting.backup.backend.g gVar = (com.cxincx.jz.setting.backup.backend.g) this.c;
+            com.ledger.jz.setting.backup.backend.g gVar = (com.ledger.jz.setting.backup.backend.g) this.c;
             gVar.getClass();
-            int i10 = com.cxincx.jz.R.string.setting_backup_exporting;
+            int i10 = com.ledger.jz.R.string.setting_backup_exporting;
             XXBaseActivity xXBaseActivity = (XXBaseActivity) this.f6679b;
             xXBaseActivity.showLoadingDialog(i10);
             new c5.a(6, gVar, xXBaseActivity).f(new Void[0]);
@@ -323,7 +323,7 @@ public final class d implements f, com.cxincx.base.adapter.e, com.cxincx.jz.char
                 str2 = "Empty/NULL log message";
             }
             for (Object _o : (ArrayList) this.c) {
-                com.cxincx.jz.core.util.e eVar = (com.cxincx.jz.core.util.e) _o;
+                com.ledger.jz.core.util.e eVar = (com.ledger.jz.core.util.e) _o;
                 switch (eVar.f8648a) {
                     case 0:
                         z4 = w.c;

@@ -1,6 +1,6 @@
 package t4;
 
-import com.cxincx.jz.entity.AccountEntity;
+import com.ledger.jz.entity.AccountEntity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a {

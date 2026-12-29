@@ -3,7 +3,7 @@ package l5;
 import android.animation.ValueAnimator;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
-import com.cxincx.jz.widget.keyboard.KeyboardWidget;
+import com.ledger.jz.widget.keyboard.KeyboardWidget;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class b implements ValueAnimator.AnimatorUpdateListener {

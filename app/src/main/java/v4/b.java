@@ -1,7 +1,7 @@
 package v4;
 
 import android.view.View;
-import com.cxincx.jz.setting.export.widget.ImportTypeDialog;
+import com.ledger.jz.setting.export.widget.ImportTypeDialog;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class b implements View.OnClickListener {

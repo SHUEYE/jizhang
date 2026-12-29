@@ -3,11 +3,11 @@ package k5;
 import android.appwidget.AppWidgetManager;
 import android.content.ComponentName;
 import android.content.Intent;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.widget.appwidget.AppWidget;
-import com.cxincx.jz.widget.appwidget.AppWidget2;
-import com.cxincx.jz.widget.appwidget.MiuiWidget;
-import com.cxincx.jz.widget.appwidget.MiuiWidget2;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.widget.appwidget.AppWidget;
+import com.ledger.jz.widget.appwidget.AppWidget2;
+import com.ledger.jz.widget.appwidget.MiuiWidget;
+import com.ledger.jz.widget.appwidget.MiuiWidget2;
 import kotlin.reflect.w;
 
 /* JADX INFO: loaded from: classes3.dex */
@@ -27,7 +27,7 @@ public final class a implements Runnable {
         w.E("AppWidget update");
         BaseApplication baseApplication = BaseApplication.f1092a;
         if (this.f7180a) {
-            baseApplication.sendBroadcast(new Intent((com.cxincx.jz.BuildConfig.APPLICATION_ID + ".auto.action.UPDATE")));
+            baseApplication.sendBroadcast(new Intent((com.ledger.jz.BuildConfig.APPLICATION_ID + ".auto.action.UPDATE")));
         }
         try {
             AppWidgetManager appWidgetManager = AppWidgetManager.getInstance(baseApplication);

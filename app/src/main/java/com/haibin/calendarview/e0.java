@@ -1,6 +1,6 @@
 package com.haibin.calendarview;
 
-import com.cxincx.jz.R;
+import com.ledger.jz.R;
 
 /* JADX INFO: loaded from: classes4.dex */
 public abstract class e0 {

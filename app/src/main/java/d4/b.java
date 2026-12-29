@@ -1,20 +1,20 @@
 package d4;
 
-import com.cxincx.jz.setting.auto.billparser.e;
+import com.ledger.jz.setting.auto.billparser.e;
 import android.text.TextUtils;
 import androidx.lifecycle.MutableLiveData;
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.entity.AccountBookEntity;
-import com.cxincx.jz.entity.AutoBookMapEntity;
-import com.cxincx.jz.entity.AutoBookMapEntity_;
-import com.cxincx.jz.entity.AutoRemarkMapEntity;
-import com.cxincx.jz.entity.AutoRemarkMapEntity_;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.setting.auto.parser.ParserModel;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.entity.AccountBookEntity;
+import com.ledger.jz.entity.AutoBookMapEntity;
+import com.ledger.jz.entity.AutoBookMapEntity_;
+import com.ledger.jz.entity.AutoRemarkMapEntity;
+import com.ledger.jz.entity.AutoRemarkMapEntity_;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.setting.auto.parser.ParserModel;
 import io.objectbox.query.Query;
 import io.objectbox.query.QueryBuilder;
 import java.util.ArrayList;
-import com.cxincx.jz.core.state.d;
+import com.ledger.jz.core.state.d;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class b {
@@ -56,7 +56,7 @@ public final class b {
         this.f6129f = i10;
         this.g = detailEntity.detailType == 1;
         this.f6130h = detailEntity.remark;
-        int i11 = com.cxincx.jz.core.state.d.S;
+        int i11 = com.ledger.jz.core.state.d.S;
         if (i11 == 1) {
             detailEntity.remark = "";
         } else if (i11 == 2 && i10 == 0) {
@@ -78,16 +78,16 @@ public final class b {
         }
         if (j3 <= 0) {
             String str4 = parserModel.shop;
-            long j4 = com.cxincx.jz.core.state.d.I ? com.cxincx.jz.core.state.d.s().a().id : com.cxincx.jz.core.state.d.f9450h;
+            long j4 = com.ledger.jz.core.state.d.I ? com.ledger.jz.core.state.d.s().a().id : com.ledger.jz.core.state.d.f9450h;
             if (j4 > 0) {
                 AccountBookEntity accountBookEntity = (AccountBookEntity) h.n(AccountBookEntity.class).d(j4);
                 if (accountBookEntity == null || accountBookEntity.isDelete) {
-                    detailEntity.accountBook.setTarget(com.cxincx.jz.core.state.d.s().a());
+                    detailEntity.accountBook.setTarget(com.ledger.jz.core.state.d.s().a());
                 } else {
                     detailEntity.accountBook.setTarget(accountBookEntity);
                 }
             } else if (j4 == 0 || TextUtils.isEmpty(str4)) {
-                detailEntity.accountBook.setTarget(com.cxincx.jz.core.state.d.s().a());
+                detailEntity.accountBook.setTarget(com.ledger.jz.core.state.d.s().a());
             } else {
                 QueryBuilder queryBuilderL2 = h.n(AutoBookMapEntity.class).l();
                 queryBuilderL2.equal(AutoBookMapEntity_.text, str4, QueryBuilder.StringOrder.CASE_SENSITIVE);
@@ -95,7 +95,7 @@ public final class b {
                 AutoBookMapEntity autoBookMapEntity = (AutoBookMapEntity) queryD2.findFirst();
                 queryD2.close();
                 if (autoBookMapEntity == null || autoBookMapEntity.book.getTarget() == null || autoBookMapEntity.book.getTarget().isDelete) {
-                    detailEntity.accountBook.setTarget(com.cxincx.jz.core.state.d.s().a());
+                    detailEntity.accountBook.setTarget(com.ledger.jz.core.state.d.s().a());
                 } else {
                     detailEntity.accountBook.setTarget(autoBookMapEntity.book.getTarget());
                 }

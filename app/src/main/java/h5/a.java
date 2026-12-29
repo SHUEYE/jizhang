@@ -1,9 +1,9 @@
 package h5;
 
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.DetailEntity_;
-import com.cxincx.jz.setting.type.vm.TypeEditViewModel;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailEntity_;
+import com.ledger.jz.setting.type.vm.TypeEditViewModel;
 import io.objectbox.Property;
 import io.objectbox.query.Query;
 import io.objectbox.query.QueryBuilder;

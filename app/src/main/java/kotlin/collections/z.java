@@ -9,11 +9,11 @@ import android.view.View;
 import android.view.inputmethod.InputMethodManager;
 import android.widget.EditText;
 import android.widget.TextView;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.databinding.BudgetListItemBinding;
-import com.cxincx.jz.entity.BudgetItemEntity;
-import com.cxincx.jz.main.budget.BudgetDetailActivity;
-import com.cxincx.jz.about.FreeEditionInfo;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.databinding.BudgetListItemBinding;
+import com.ledger.jz.entity.BudgetItemEntity;
+import com.ledger.jz.main.budget.BudgetDetailActivity;
+import com.ledger.jz.about.FreeEditionInfo;
 import com.umeng.analytics.pro.ek;
 import java.io.UnsupportedEncodingException;
 import java.security.KeyFactory;
@@ -289,7 +289,7 @@ public abstract class z {
                 e2.printStackTrace();
             }
         }
-        editText.postDelayed(new com.cxincx.jz.account.vm.f(context, editText, z4), i10);
+        editText.postDelayed(new com.ledger.jz.account.vm.f(context, editText, z4), i10);
     }
 
     public static Map q(ArrayList arrayList) {
@@ -352,33 +352,33 @@ public abstract class z {
                 d7 = 0.0d;
                 i10 = 1;
                 d10 = 100.0d;
-                dA = com.cxincx.jz.core.util.d.A(d12 - budgetItemEntity.speeding);
+                dA = com.ledger.jz.core.util.d.A(d12 - budgetItemEntity.speeding);
                 if (dA >= 0.0d) {
-                    budgetListItemBinding.tvBudget.setText(com.cxincx.jz.utils.b.g(dA));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.cxincx.jz.core.util.c.j(context));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.cxincx.jz.R.string.home_budget_balance);
+                    budgetListItemBinding.tvBudget.setText(com.ledger.jz.utils.b.g(dA));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.ledger.jz.core.util.c.j(context));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.ledger.jz.R.string.home_budget_balance);
                 } else {
-                    budgetListItemBinding.tvBudget.setText(com.cxincx.jz.utils.b.g(dA * (-1.0d)));
+                    budgetListItemBinding.tvBudget.setText(com.ledger.jz.utils.b.g(dA * (-1.0d)));
                     if (budgetItemEntity.detailType == 0) {
-                        budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.cxincx.jz.core.util.c.b(context));
-                        budgetListItemBinding.tvBudgetBalanceTitle.setText(com.cxincx.jz.R.string.home_budget_balance2);
+                        budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.ledger.jz.core.util.c.b(context));
+                        budgetListItemBinding.tvBudgetBalanceTitle.setText(com.ledger.jz.R.string.home_budget_balance2);
                     } else {
-                        budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(context.getColor(com.cxincx.jz.R.color.amount_green));
-                        budgetListItemBinding.tvBudgetBalanceTitle.setText(com.cxincx.jz.R.string.home_budget_balance2_income);
+                        budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(context.getColor(com.ledger.jz.R.color.amount_green));
+                        budgetListItemBinding.tvBudgetBalanceTitle.setText(com.ledger.jz.R.string.home_budget_balance2_income);
                     }
                 }
                 budgetListItemBinding.progressBar.setProgress((int) Math.ceil(d12 > 0.0d ? (budgetItemEntity.speeding / d12) * 100.0d : 100.0d));
             } else if (d12 >= 0.0d) {
                 d10 = 100.0d;
-                dA = com.cxincx.jz.core.util.d.A(d12 - budgetItemEntity.speeding);
+                dA = com.ledger.jz.core.util.d.A(d12 - budgetItemEntity.speeding);
                 if (dA >= 0.0d) {
-                    budgetListItemBinding.tvBudget.setText(com.cxincx.jz.utils.b.g(dA));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.cxincx.jz.core.util.c.j(context));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.cxincx.jz.R.string.home_budget_balance);
+                    budgetListItemBinding.tvBudget.setText(com.ledger.jz.utils.b.g(dA));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.ledger.jz.core.util.c.j(context));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.ledger.jz.R.string.home_budget_balance);
                 } else {
-                    budgetListItemBinding.tvBudget.setText(com.cxincx.jz.utils.b.g((-1.0d) * dA));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(context.getColor(com.cxincx.jz.R.color.amount_green));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.cxincx.jz.R.string.home_budget_balance2_income);
+                    budgetListItemBinding.tvBudget.setText(com.ledger.jz.utils.b.g((-1.0d) * dA));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(context.getColor(com.ledger.jz.R.color.amount_green));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.ledger.jz.R.string.home_budget_balance2_income);
                 }
                 d7 = 0.0d;
                 double d13 = budgetItemEntity.speeding;
@@ -393,53 +393,53 @@ public abstract class z {
                 d7 = 0.0d;
                 d10 = 100.0d;
                 double d14 = -d12;
-                dA = com.cxincx.jz.core.util.d.A(budgetItemEntity.speeding + d14);
+                dA = com.ledger.jz.core.util.d.A(budgetItemEntity.speeding + d14);
                 if (dA >= 0.0d) {
-                    budgetListItemBinding.tvBudget.setText(com.cxincx.jz.utils.b.g(dA));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.cxincx.jz.core.util.c.j(context));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.cxincx.jz.R.string.home_budget_balance);
+                    budgetListItemBinding.tvBudget.setText(com.ledger.jz.utils.b.g(dA));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.ledger.jz.core.util.c.j(context));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.ledger.jz.R.string.home_budget_balance);
                 } else {
-                    budgetListItemBinding.tvBudget.setText(com.cxincx.jz.utils.b.g((-1.0d) * dA));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.cxincx.jz.core.util.c.b(context));
-                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.cxincx.jz.R.string.home_budget_balance2);
+                    budgetListItemBinding.tvBudget.setText(com.ledger.jz.utils.b.g((-1.0d) * dA));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setTextColor(com.ledger.jz.core.util.c.b(context));
+                    budgetListItemBinding.tvBudgetBalanceTitle.setText(com.ledger.jz.R.string.home_budget_balance2);
                 }
                 i10 = 1;
                 budgetListItemBinding.progressBar.setProgress((int) Math.ceil(((-budgetItemEntity.speeding) / d14) * 100.0d));
             }
             Date date = new Date();
-            String strE = com.cxincx.jz.utils.b.e(d12);
+            String strE = com.ledger.jz.utils.b.e(d12);
             if (budgetItemEntity.isRepeat || !budgetItemEntity.f(date)) {
-                int iJ = com.cxincx.jz.setting.cycle.m.j(new Date(), budgetItemEntity.endDate);
+                int iJ = com.ledger.jz.setting.cycle.m.j(new Date(), budgetItemEntity.endDate);
                 if (budgetItemEntity.detailType == 2 && d12 < d7) {
                     d12 = -d12;
                 }
                 double dMax = Math.max(d7, dA / ((double) iJ));
                 TextView textView = budgetListItemBinding.tvValue;
-                int i11 = com.cxincx.jz.R.string.budget_last_amount;
+                int i11 = com.ledger.jz.R.string.budget_last_amount;
                 Object[] objArr = new Object[2];
-                objArr[0] = com.cxincx.jz.utils.b.e(budgetItemEntity.speeding);
+                objArr[0] = com.ledger.jz.utils.b.e(budgetItemEntity.speeding);
                 objArr[i10] = strE;
                 textView.setText(context.getString(i11, objArr));
                 TextView textView2 = budgetListItemBinding.tvLastAvg;
-                int i12 = com.cxincx.jz.R.string.budget_last_amount2;
+                int i12 = com.ledger.jz.R.string.budget_last_amount2;
                 Object[] objArr2 = new Object[i10];
-                objArr2[0] = com.cxincx.jz.utils.b.e(dMax);
+                objArr2[0] = com.ledger.jz.utils.b.e(dMax);
                 textView2.setText(context.getString(i12, objArr2));
-                budgetListItemBinding.progressBar.setSecondaryProgress(d12 > 0.0d ? (int) Math.ceil((((d12 / ((double) com.cxincx.jz.setting.cycle.m.j(budgetItemEntity.startDate, budgetItemEntity.endDate))) * ((double) com.cxincx.jz.setting.cycle.m.j(budgetItemEntity.startDate, new Date()))) / d12) * d10) : 0);
+                budgetListItemBinding.progressBar.setSecondaryProgress(d12 > 0.0d ? (int) Math.ceil((((d12 / ((double) com.ledger.jz.setting.cycle.m.j(budgetItemEntity.startDate, budgetItemEntity.endDate))) * ((double) com.ledger.jz.setting.cycle.m.j(budgetItemEntity.startDate, new Date()))) / d12) * d10) : 0);
             } else {
                 budgetListItemBinding.progressBar.setSecondaryProgress(0);
                 budgetListItemBinding.tvLastAvg.setText("");
                 TextView textView3 = budgetListItemBinding.tvValue;
-                int i13 = com.cxincx.jz.R.string.budget_last_amount;
+                int i13 = com.ledger.jz.R.string.budget_last_amount;
                 Object[] objArr3 = new Object[2];
-                objArr3[0] = com.cxincx.jz.utils.b.e(budgetItemEntity.speeding);
+                objArr3[0] = com.ledger.jz.utils.b.e(budgetItemEntity.speeding);
                 objArr3[i10] = strE;
                 textView3.setText(context.getString(i13, objArr3));
             }
         } else {
             budgetListItemBinding.progressBar.setProgress(0);
             budgetListItemBinding.progressBar.setSecondaryProgress(0);
-            budgetListItemBinding.tvValue.setText(com.cxincx.jz.R.string.budget_no_vip_tip);
+            budgetListItemBinding.tvValue.setText(com.ledger.jz.R.string.budget_no_vip_tip);
             budgetListItemBinding.tvLastAvg.setVisibility(8);
             budgetListItemBinding.tvBudget.setText("");
             budgetListItemBinding.tvBudgetBalanceTitle.setText("");

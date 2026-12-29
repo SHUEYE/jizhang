@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:orientation="vertical" android:paddingBottom="24.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/layout_summary" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_sub_title="记录月度、年度的收支总结与心得" app:cs_title="@string/chart_summary" />
-    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/layout_tag" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/setting_chart_tag" />
-    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/layout_shop" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/setting_chart_shop" />
+    <com.ledger.jz.widget.CommonSettingSwitch android:id="@id/layout_summary" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_sub_title="记录月度、年度的收支总结与心得" app:cs_title="@string/chart_summary" />
+    <com.ledger.jz.widget.CommonSettingSwitch android:id="@id/layout_tag" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/setting_chart_tag" />
+    <com.ledger.jz.widget.CommonSettingSwitch android:id="@id/layout_shop" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/setting_chart_shop" />
     <TextView android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="趋势图样式" style="@style/Text.Category" />
     <com.google.android.material.button.MaterialButtonToggleGroup android:gravity="center_horizontal" android:id="@+id/tg_chart_trend_style" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip" android:layout_marginBottom="4.0dip" app:selectionRequired="true" app:singleSelection="true">
         <com.google.android.material.button.MaterialButton android:id="@+id/btn_setting_trend_curve" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:maxLines="1" android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:text="柔光曲线" android:textSize="12.0sp" style="@style/SelectableButton.OnButtonGroup" />

@@ -10,7 +10,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.appcompat.app.f;
 import androidx.core.widget.NestedScrollView;
-import com.cxincx.jz.setting.recycle.j;
+import com.ledger.jz.setting.recycle.j;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;

@@ -46,31 +46,31 @@
     "app/src/main/java/c1/c.java",
     "app/src/main/java/com/alipay/sdk/app/AuthTask.java",
     "app/src/main/java/com/alipay/sdk/app/PayTask.java",
-    "app/src/main/java/com/cxincx/jz/wxapi/WxAppRegister.java",
-    "app/src/main/java/com/cxincx/jz/wxapi/WXEntryActivity.java",
-    "app/src/main/java/com/cxincx/jz/wxapi/WXPayEntryActivity.java",
-    "app/src/main/java/com/cxincx/jz/z/config/VipConfig.java",
-    "app/src/main/java/com/cxincx/jz/z/config/VipOperationConfig.java",
-    "app/src/main/java/com/cxincx/jz/z/pay/OrderModel.java",
-    "app/src/main/java/com/cxincx/jz/z/pay/PayActivity.java",
-    "app/src/main/java/com/cxincx/jz/z/pay/PayViewModel.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/a.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/b.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/c.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/d.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/e.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/f.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/g.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/h.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/i.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/j.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/k.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/VipActivity.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/VipDeviceNoMatchActivity.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/VipDialog.java",
-    "app/src/main/java/com/cxincx/jz/z/ui/VipForgetActivity.java",
-    "app/src/main/java/com/cxincx/jz/z/vm/VipForgetViewModel.java",
-    "app/src/main/java/com/cxincx/jz/z/vm/VipViewModel.java",
+    "app/src/main/java/com/ledger/jz/wxapi/WxAppRegister.java",
+    "app/src/main/java/com/ledger/jz/wxapi/WXEntryActivity.java",
+    "app/src/main/java/com/ledger/jz/wxapi/WXPayEntryActivity.java",
+    "app/src/main/java/com/ledger/jz/z/config/VipConfig.java",
+    "app/src/main/java/com/ledger/jz/z/config/VipOperationConfig.java",
+    "app/src/main/java/com/ledger/jz/z/pay/OrderModel.java",
+    "app/src/main/java/com/ledger/jz/z/pay/PayActivity.java",
+    "app/src/main/java/com/ledger/jz/z/pay/PayViewModel.java",
+    "app/src/main/java/com/ledger/jz/z/ui/a.java",
+    "app/src/main/java/com/ledger/jz/z/ui/b.java",
+    "app/src/main/java/com/ledger/jz/z/ui/c.java",
+    "app/src/main/java/com/ledger/jz/z/ui/d.java",
+    "app/src/main/java/com/ledger/jz/z/ui/e.java",
+    "app/src/main/java/com/ledger/jz/z/ui/f.java",
+    "app/src/main/java/com/ledger/jz/z/ui/g.java",
+    "app/src/main/java/com/ledger/jz/z/ui/h.java",
+    "app/src/main/java/com/ledger/jz/z/ui/i.java",
+    "app/src/main/java/com/ledger/jz/z/ui/j.java",
+    "app/src/main/java/com/ledger/jz/z/ui/k.java",
+    "app/src/main/java/com/ledger/jz/z/ui/VipActivity.java",
+    "app/src/main/java/com/ledger/jz/z/ui/VipDeviceNoMatchActivity.java",
+    "app/src/main/java/com/ledger/jz/z/ui/VipDialog.java",
+    "app/src/main/java/com/ledger/jz/z/ui/VipForgetActivity.java",
+    "app/src/main/java/com/ledger/jz/z/vm/VipForgetViewModel.java",
+    "app/src/main/java/com/ledger/jz/z/vm/VipViewModel.java",
     "app/src/main/java/com/tencent/mm/opensdk/constants/ConstantsAPI.java",
     "app/src/main/java/com/tencent/mm/opensdk/modelbase/BaseReq.java",
     "app/src/main/java/com/tencent/mm/opensdk/modelbase/BaseResp.java",
@@ -441,107 +441,107 @@
       "sha256": "617bd01a57f42ea5816bcd2b6652de1408ec5b91d490edda3d13d1982f67f8d1"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/chart/g.java",
+      "path": "app/src/main/java/com/ledger/jz/chart/g.java",
       "sha256": "f517ada9694d62bdffdd4d726db43f040ed6736a0e4e7be127adbaff3561ce70"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/detail/DetailCreateActivity.java",
+      "path": "app/src/main/java/com/ledger/jz/detail/DetailCreateActivity.java",
       "sha256": "0b13d163c71764d2b590d7c295e15e8cce54f693f4c837981570c91071fc2d57"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/detail/l0.java",
+      "path": "app/src/main/java/com/ledger/jz/detail/l0.java",
       "sha256": "1095cba777328112498a0b9ff6ddb1d26a21fd75f6ef7bb827ca5ecd64e7b0bd"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/detail/search/SearchActivity.java",
+      "path": "app/src/main/java/com/ledger/jz/detail/search/SearchActivity.java",
       "sha256": "b6f809ef857c0699527aa2378d25c11e1adbc123b0bf935c08df1adb686716c7"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/detail/vm/a.java",
+      "path": "app/src/main/java/com/ledger/jz/detail/vm/a.java",
       "sha256": "def656574a83bf573b54444a399c6c80527b36ed90b09c01607c53e1f370f050"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/detail/vm/DetailCreateFragmentViewModel.java",
+      "path": "app/src/main/java/com/ledger/jz/detail/vm/DetailCreateFragmentViewModel.java",
       "sha256": "e5647ba173cd151dce2a6dcea3448d6435c25bdefb6c0b463b34451821aa6603"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/detail/w1.java",
+      "path": "app/src/main/java/com/ledger/jz/detail/w1.java",
       "sha256": "8a83763076a284c99478057093dda41b6531b12d3b8dcac862c4b679f7cbbd52"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/detail/widget/i.java",
+      "path": "app/src/main/java/com/ledger/jz/detail/widget/i.java",
       "sha256": "2e91f945691b82725a656de64b35b87fd9fcb57e3d54093bf9c5c9083a46edbc"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/main/b.java",
+      "path": "app/src/main/java/com/ledger/jz/main/b.java",
       "sha256": "abd3e0e7a1fe64e7b49e6edb6327b8eb8175551836adf9d0de9bf099fe28cb82"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/main/home/a.java",
+      "path": "app/src/main/java/com/ledger/jz/main/home/a.java",
       "sha256": "1ae635525fa8de3d03aecb407684700d2292bdbb2da92049668ccf3181c09e25"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/main/home/h.java",
+      "path": "app/src/main/java/com/ledger/jz/main/home/h.java",
       "sha256": "a09811cde97c4261fe7cde6b76c71ab0483e390295765e0a06da7001794d66fa"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/main/MainActivity.java",
+      "path": "app/src/main/java/com/ledger/jz/main/MainActivity.java",
       "sha256": "599fb360c0e3b968cb6013fb4ba0ced4fa4ca44b096e4a6dc3b32e246dfd36ee"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/a.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/a.java",
       "sha256": "bf444d1efd6d2d4296bfa68f778c255d50a1579c1b642c703d5c5104ed7ab3ee"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/auto/parser/a.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/auto/parser/a.java",
       "sha256": "27adec24cdb99726e9e306639b0bb5e5639845dfb3f7f2e5f5e5ce1dd7869cab"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/auto/s.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/auto/s.java",
       "sha256": "6c0c348ea1c38f9d4eb0dad0571432f59ee25e0d8b606a385e37f7252e5e7cf7"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/auto/service/AutoConfig.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/auto/service/AutoConfig.java",
       "sha256": "68f7b8976a3880d0ae3acd6fd31409f34d888386da2e6d817e83dd60d8c92470"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/auto/service/AutoService.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/auto/service/AutoService.java",
       "sha256": "1f6b7e8b51485c863f761e12d7c815a5830cb8b42dafcfb9e6b6b1e89ecf7157"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/backup/BackupLoginActivity.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/backup/BackupLoginActivity.java",
       "sha256": "1c5d6a272ab32d77c5d2340a1d8d842b8c82ec8c5090ad9afeb7f8363fdbc492"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/export/ImportManageActivity.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/export/ImportManageActivity.java",
       "sha256": "983f86a7ddf6787870ab0493c28fceed8b6383d7cd0a78de2d6eb662bac1e243"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/export/p.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/export/p.java",
       "sha256": "8e47e84817f826ec396bd77e7416cfed6f250fe8def558257c7702a685924584"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/h0.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/h0.java",
       "sha256": "f59945611f4039f024042c78274ed32a3546b024bf0a95b75de9017ce27e8180"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/HelpActivity.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/HelpActivity.java",
       "sha256": "1a8161802be0ff8bb969af594980d346a6c8c9feb5984059aba0fa4ac0997a7a"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/recycle/j.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/recycle/j.java",
       "sha256": "e91030989b8a101f193349c860800304e8e4d38cb99cd198aa24d38f23092579"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/setting/type/g.java",
+      "path": "app/src/main/java/com/ledger/jz/setting/type/g.java",
       "sha256": "ab3a338a0c75e1929b9900b6c9792655ae39c4ca70f56435061de4662fe0de00"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/utils/b.java",
+      "path": "app/src/main/java/com/ledger/jz/utils/b.java",
       "sha256": "fd1407cb5be333a2eae03d558675a04f4132e186fc32cf8db23dfba3f7134ddd"
     },
     {
-      "path": "app/src/main/java/com/cxincx/jz/widget/h.java",
+      "path": "app/src/main/java/com/ledger/jz/widget/h.java",
       "sha256": "6d493bb6fe9fc055f65c09255092180c578cbf8c88ffe5ad31250bf16ba4ae91"
     },
     {
@@ -665,7 +665,7 @@
       "sha256": "9bfea062f3b290470b5ce153f90c96633812b01a2f298771eecbb81c1776990e"
     },
     {
-      "path": "app/src/test/java/com/cxincx/jz/AppSmokeTest.java",
+      "path": "app/src/test/java/com/ledger/jz/AppSmokeTest.java",
       "sha256": "9803d2f8f61c76102f9a55a1d4da7e7cecdf806588e5f45f130ae69c78a1c866"
     },
     {
@@ -686,14 +686,14 @@
     ".github/ISSUE_TEMPLATE/bug_report.yml",
     ".github/pull_request_template.md",
     ".gitignore",
-    "app/src/main/java/com/cxincx/jz/about/FreeEditionActivity.java",
-    "app/src/main/java/com/cxincx/jz/about/FreeEditionInfo.java",
-    "app/src/main/java/com/cxincx/jz/setting/backup/worker/BackupDatabaseCopy.java",
-    "app/src/main/java/com/cxincx/jz/setting/backup/worker/BackupUploadTask.java",
+    "app/src/main/java/com/ledger/jz/about/FreeEditionActivity.java",
+    "app/src/main/java/com/ledger/jz/about/FreeEditionInfo.java",
+    "app/src/main/java/com/ledger/jz/setting/backup/worker/BackupDatabaseCopy.java",
+    "app/src/main/java/com/ledger/jz/setting/backup/worker/BackupUploadTask.java",
     "app/src/main/res/drawable-xxhdpi/ic_channel_alipay.webp",
     "app/src/main/res/drawable-xxhdpi/ic_channel_wechat.webp",
     "app/src/main/res/values/retired_purchase_ids.xml",
-    "app/src/test/java/com/cxincx/jz/FreeEditionTest.java",
+    "app/src/test/java/com/ledger/jz/FreeEditionTest.java",
     "CONTRIBUTING.md",
     "docs/ARCHITECTURE.md",
     "docs/asset-inventory.csv",

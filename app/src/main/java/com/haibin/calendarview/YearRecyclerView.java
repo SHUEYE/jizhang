@@ -22,7 +22,7 @@ public final class YearRecyclerView extends RecyclerView {
         this.mAdapter = new YearViewAdapter(context);
         setLayoutManager(new GridLayoutManager(context, 3));
         setAdapter(this.mAdapter);
-        this.mAdapter.setOnItemClickListener(new com.cxincx.jz.setting.export.p(23, this));
+        this.mAdapter.setOnItemClickListener(new com.ledger.jz.setting.export.p(23, this));
     }
 
     public final void init(int i10) {

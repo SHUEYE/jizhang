@@ -31,7 +31,7 @@ import org.w3c.dom.Document;
 import org.w3c.dom.Element;
 import org.w3c.dom.Node;
 import org.w3c.dom.NodeList;
-import com.cxincx.jz.core.state.l;
+import com.ledger.jz.core.state.l;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class a {

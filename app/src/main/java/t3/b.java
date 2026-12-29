@@ -22,7 +22,7 @@ public abstract class b extends c {
     public final int a() {
         switch (this.f9027b) {
             case 0:
-                return this.f9028a.getColor(com.cxincx.jz.R.color.type_9);
+                return this.f9028a.getColor(com.ledger.jz.R.color.type_9);
             case 1:
                 return l3.b.c(this.f9028a, 1, 0, false, 0);
             case 2:
@@ -34,7 +34,7 @@ public abstract class b extends c {
     public final int b() {
         switch (this.f9027b) {
             case 0:
-                return this.f9028a.getColor(com.cxincx.jz.R.color.on_type_9);
+                return this.f9028a.getColor(com.ledger.jz.R.color.on_type_9);
             case 1:
                 return l3.b.d(this.f9028a, 1, 0, false, 0);
             case 2:

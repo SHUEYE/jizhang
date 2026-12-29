@@ -67,7 +67,7 @@ public abstract class e extends BaseView {
         v vVar4 = this.f3998a;
         o oVar = vVar4.f4111o0;
         if (oVar != null && z4 && vVar4.d == 0) {
-            ((com.cxincx.jz.detail.h) oVar).c(calendar3);
+            ((com.ledger.jz.detail.h) oVar).c(calendar3);
         }
         this.f4008n.f();
         v vVar5 = this.f3998a;

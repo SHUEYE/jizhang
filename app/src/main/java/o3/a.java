@@ -1,7 +1,7 @@
 package o3;
 
 /* JADX INFO: loaded from: classes3.dex */
-public final class a extends com.cxincx.base.adapter.a {
+public final class a extends com.ledger.base.adapter.a {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
     public long f7891f;

@@ -15,7 +15,7 @@ import android.widget.ScrollView;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.f;
 import androidx.core.view.ViewCompat;
-import com.cxincx.base.activity.BaseApplication;
+import com.ledger.base.activity.BaseApplication;
 import com.google.android.material.checkbox.MaterialCheckBox;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.umeng.analytics.pro.cl;
@@ -204,7 +204,7 @@ public final class b {
                 materialCheckBox.setTextSize(16.0f);
                 materialCheckBox.setPadding(f1.b.j(BaseApplication.f1092a, 20.0f), 0, 0, 0);
                 materialCheckBox.setTextColor(f6.e.b(context, a6.c.colorOnSurfaceVariant, ViewCompat.MEASURED_STATE_MASK));
-                materialCheckBox.setOnCheckedChangeListener(new com.cxincx.base.widget.b(this, i10));
+                materialCheckBox.setOnCheckedChangeListener(new com.ledger.base.widget.b(this, i10));
                 linearLayout.addView(materialCheckBox);
             }
             ScrollView scrollView = new ScrollView(context);

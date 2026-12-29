@@ -19,15 +19,15 @@ import android.view.animation.PathInterpolator;
 import androidx.appcompat.app.f;
 import androidx.core.graphics.PathParser;
 import androidx.dynamicanimation.animation.SpringForce;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.detail.DetailRefundActivity;
-import com.cxincx.jz.detail.DetailRefundListActivity;
-import com.cxincx.jz.detail.search.vm.RefundParams;
-import com.cxincx.jz.detail.vm.DetailRefundModel;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.h0;
-import com.cxincx.jz.entity.j0;
+import com.ledger.jz.core.db.q;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.detail.DetailRefundActivity;
+import com.ledger.jz.detail.DetailRefundListActivity;
+import com.ledger.jz.detail.search.vm.RefundParams;
+import com.ledger.jz.detail.vm.DetailRefundModel;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.h0;
+import com.ledger.jz.entity.j0;
 import com.hjq.toast.Toaster;
 import e0.c;
 import java.io.File;
@@ -223,7 +223,7 @@ public abstract class b {
 
     public static void o(XXBaseActivity xXBaseActivity, DetailEntity detailEntity, RefundParams refundParams) {
         if (detailEntity.h() <= 0.0d) {
-            Toaster.show(com.cxincx.jz.R.string.detail_refund_amount_error);
+            Toaster.show(com.ledger.jz.R.string.detail_refund_amount_error);
             return;
         }
         ArrayList arrayListB = q.B(detailEntity);

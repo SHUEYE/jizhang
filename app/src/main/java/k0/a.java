@@ -16,10 +16,10 @@ import com.alicloud.databox.opensdk.http.AliyunpanHttpException;
 import com.alicloud.databox.opensdk.http.AliyunpanUrlExpiredException;
 import com.alicloud.databox.opensdk.i;
 import com.alicloud.databox.opensdk.j;
-import com.cxincx.jz.setting.auto.service.AutoService;
-import com.cxincx.jz.setting.cycle.m;
-import com.cxincx.jz.widget.CommonDatePickerDialog;
-import com.cxincx.jz.widget.c;
+import com.ledger.jz.setting.auto.service.AutoService;
+import com.ledger.jz.setting.cycle.m;
+import com.ledger.jz.widget.CommonDatePickerDialog;
+import com.ledger.jz.widget.c;
 import com.umeng.analytics.pro.cl;
 import com.umeng.analytics.pro.ek;
 import java.io.BufferedOutputStream;
@@ -60,7 +60,7 @@ import kotlin.reflect.w;
 import org.apache.log4j.spi.LocationInfo;
 import org.json.JSONObject;
 import t0.d;
-import com.cxincx.jz.core.state.n;
+import com.ledger.jz.core.state.n;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class a {

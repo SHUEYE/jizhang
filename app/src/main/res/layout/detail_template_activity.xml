@@ -2,6 +2,6 @@
 <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <com.google.android.material.appbar.MaterialToolbar android:id="@id/toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" app:menu="@menu/common_action_menu_add_outline" app:navigationIcon="@drawable/ic_action_back" app:navigationIconTint="?colorControlNormal" app:title="@string/template_title" app:titleCentered="false" style="@style/CommonToolbarStyle" />
-    <com.cxincx.base.widget.EmptySwipeRecyclerView android:id="@id/rv_list" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-    <com.cxincx.jz.widget.EmptyView android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/empty_view_margin" android:layout_marginBottom="@dimen/empty_view_margin" app:anim="anim/puzzle.json" app:text="@string/template_empty" />
+    <com.ledger.base.widget.EmptySwipeRecyclerView android:id="@id/rv_list" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <com.ledger.jz.widget.EmptyView android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/empty_view_margin" android:layout_marginBottom="@dimen/empty_view_margin" app:anim="anim/puzzle.json" app:text="@string/template_empty" />
 </LinearLayout>

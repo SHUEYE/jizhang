@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout android:orientation="vertical" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <com.cxincx.jz.widget.PositionCardView android:id="@id/setting_book_card" android:layout_width="fill_parent" android:layout_height="wrap_content" app:position_mode="top">
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/setting_book" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_bookmark_multiple_outline" app:show_icon="true" app:sub_title_text="收支类别、标签等数据管理" app:title_text="@string/setting_book" />
-    </com.cxincx.jz.widget.PositionCardView>
-    <com.cxincx.jz.widget.PositionCardView android:id="@id/setting_display_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/setting_display" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_palette_outline" app:show_icon="true" app:sub_title_text="界面外观、功能显示等选项" app:title_text="@string/setting_display" />
-    </com.cxincx.jz.widget.PositionCardView>
-    <com.cxincx.jz.widget.PositionCardView android:id="@id/setting_create_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/setting_create" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_pencil_outline" app:show_icon="true" app:sub_title_text="记账选项、报销、币种" app:title_text="@string/setting_create_title" />
-    </com.cxincx.jz.widget.PositionCardView>
-    <com.cxincx.jz.widget.PositionCardView android:id="@id/setting_chart_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/setting_chart" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_chart_outline" app:show_icon="true" app:sub_title_text="报表显示、每月起始日" app:title_text="@string/setting_chart" />
-    </com.cxincx.jz.widget.PositionCardView>
-    <com.cxincx.jz.widget.PositionCardView android:id="@id/setting_notification_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/setting_notification" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_bell_outline" app:show_icon="true" app:sub_title_text="记账提醒、还款提醒" app:title_text="@string/setting_notify_activity" />
-    </com.cxincx.jz.widget.PositionCardView>
-    <com.cxincx.jz.widget.PositionCardView android:id="@id/setting_lock_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/setting_lock" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_shield_lock_outline" app:show_icon="true" app:sub_title_text="指纹解锁、手势解锁" app:title_text="@string/setting_lock" />
-    </com.cxincx.jz.widget.PositionCardView>
-    <com.cxincx.jz.widget.PositionCardView android:id="@id/setting_more_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/setting_more" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_widgets_outline" app:show_icon="true" app:sub_title_text="桌面小组件、URL Scheme" app:title_text="扩展功能" />
-    </com.cxincx.jz.widget.PositionCardView>
-    <com.cxincx.jz.widget.PositionCardView android:id="@id/setting_about_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="bottom">
-        <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/setting_about" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_information_outline" app:show_icon="true" app:sub_title_text="v" app:title_text="@string/setting_contact" />
-    </com.cxincx.jz.widget.PositionCardView>
+    <com.ledger.jz.widget.PositionCardView android:id="@id/setting_book_card" android:layout_width="fill_parent" android:layout_height="wrap_content" app:position_mode="top">
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/setting_book" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_bookmark_multiple_outline" app:show_icon="true" app:sub_title_text="收支类别、标签等数据管理" app:title_text="@string/setting_book" />
+    </com.ledger.jz.widget.PositionCardView>
+    <com.ledger.jz.widget.PositionCardView android:id="@id/setting_display_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/setting_display" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_palette_outline" app:show_icon="true" app:sub_title_text="界面外观、功能显示等选项" app:title_text="@string/setting_display" />
+    </com.ledger.jz.widget.PositionCardView>
+    <com.ledger.jz.widget.PositionCardView android:id="@id/setting_create_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/setting_create" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_pencil_outline" app:show_icon="true" app:sub_title_text="记账选项、报销、币种" app:title_text="@string/setting_create_title" />
+    </com.ledger.jz.widget.PositionCardView>
+    <com.ledger.jz.widget.PositionCardView android:id="@id/setting_chart_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/setting_chart" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_chart_outline" app:show_icon="true" app:sub_title_text="报表显示、每月起始日" app:title_text="@string/setting_chart" />
+    </com.ledger.jz.widget.PositionCardView>
+    <com.ledger.jz.widget.PositionCardView android:id="@id/setting_notification_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/setting_notification" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_bell_outline" app:show_icon="true" app:sub_title_text="记账提醒、还款提醒" app:title_text="@string/setting_notify_activity" />
+    </com.ledger.jz.widget.PositionCardView>
+    <com.ledger.jz.widget.PositionCardView android:id="@id/setting_lock_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/setting_lock" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_shield_lock_outline" app:show_icon="true" app:sub_title_text="指纹解锁、手势解锁" app:title_text="@string/setting_lock" />
+    </com.ledger.jz.widget.PositionCardView>
+    <com.ledger.jz.widget.PositionCardView android:id="@id/setting_more_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="center">
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/setting_more" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_widgets_outline" app:show_icon="true" app:sub_title_text="桌面小组件、URL Scheme" app:title_text="扩展功能" />
+    </com.ledger.jz.widget.PositionCardView>
+    <com.ledger.jz.widget.PositionCardView android:id="@id/setting_about_card" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/card_recycle_line" app:position_mode="bottom">
+        <com.ledger.jz.widget.CommonSettingTextView android:id="@id/setting_about" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" app:icon_src="@drawable/ic_information_outline" app:show_icon="true" app:sub_title_text="v" app:title_text="@string/setting_contact" />
+    </com.ledger.jz.widget.PositionCardView>
 </LinearLayout>

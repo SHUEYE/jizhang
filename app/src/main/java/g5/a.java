@@ -1,7 +1,7 @@
 package g5;
 
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.TagEntity;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.TagEntity;
 import io.objectbox.query.QueryFilter;
 import java.util.Iterator;
 

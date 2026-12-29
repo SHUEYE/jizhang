@@ -39,8 +39,8 @@ public class f implements m {
         return this.f9499a.isInstance(sSLSocket);
     }
     public final boolean b() {
-        boolean z4 = com.cxincx.jz.core.state.c.f9440e;
-        return com.cxincx.jz.core.state.c.f9440e;
+        boolean z4 = com.ledger.jz.core.state.c.f9440e;
+        return com.ledger.jz.core.state.c.f9440e;
     }
     public final String c(SSLSocket sSLSocket) {
         if (this.f9499a.isInstance(sSLSocket)) {
@@ -69,7 +69,7 @@ public class f implements m {
                     this.c.invoke(sSLSocket, str);
                 }
                 Method method = this.f9501e;
-                com.cxincx.jz.core.state.n nVar = com.cxincx.jz.core.state.n.f9477a;
+                com.ledger.jz.core.state.n nVar = com.ledger.jz.core.state.n.f9477a;
                 method.invoke(sSLSocket, new byte[0]);
             } catch (IllegalAccessException e2) {
                 throw new AssertionError(e2);

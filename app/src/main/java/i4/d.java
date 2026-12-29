@@ -5,11 +5,11 @@ import android.content.ContextWrapper;
 import android.content.IntentFilter;
 import android.content.SharedPreferences;
 import android.text.TextUtils;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.entity.h0;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.entity.h0;
 import kotlin.collections.z;
 import kotlin.jvm.internal.k;
-import com.cxincx.jz.core.state.l;
+import com.ledger.jz.core.state.l;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class d {
@@ -45,11 +45,11 @@ public final class d {
     public final String c() {
         if ("ali".equals(f())) return "未配置云盘";
         if (h()) {
-            StringBuilder sbW2 = androidx.appcompat.app.f.w("云盘：" + BaseApplication.f1092a.getString(com.cxincx.jz.R.string.backup_login_type_jgy), "\n账号：");
+            StringBuilder sbW2 = androidx.appcompat.app.f.w("云盘：" + BaseApplication.f1092a.getString(com.ledger.jz.R.string.backup_login_type_jgy), "\n账号：");
             sbW2.append(g());
             return sbW2.toString();
         }
-        StringBuilder sbW3 = androidx.appcompat.app.f.w("云盘：" + BaseApplication.f1092a.getString(com.cxincx.jz.R.string.backup_login_type_webdav), "\n地址：");
+        StringBuilder sbW3 = androidx.appcompat.app.f.w("云盘：" + BaseApplication.f1092a.getString(com.ledger.jz.R.string.backup_login_type_webdav), "\n地址：");
         sbW3.append(e());
         StringBuilder sbW4 = androidx.appcompat.app.f.w(sbW3.toString(), "\n账号：");
         sbW4.append(g());

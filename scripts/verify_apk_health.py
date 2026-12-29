@@ -52,7 +52,7 @@ for tag in ("application", "activity", "service", "receiver", "provider"):
     for elem in manifest_tree.iter(tag):
         name = elem.attrib.get(ns + "name", "")
         if not name: continue
-        cls = ("com.cxincx.jz" + name) if name.startswith(".") else name
+        cls = ("com.ledger.jz" + name) if name.startswith(".") else name
         checked_manifest += 1
         if cls not in dex_classes:
             missing_manifest.append((tag, cls))

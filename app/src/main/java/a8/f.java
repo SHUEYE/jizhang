@@ -6,7 +6,7 @@ import android.os.Looper;
 import android.text.TextUtils;
 import android.util.Log;
 import androidx.core.content.ContextCompat;
-import com.cxincx.jz.entity.j0;
+import com.ledger.jz.entity.j0;
 import com.hjq.permissions.Permission;
 import com.tencent.cloud.qcloudasrsdk.onesentence.common.QCloudSourceType;
 import java.io.File;
@@ -14,7 +14,7 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.text.SimpleDateFormat;
 import java.util.concurrent.ExecutorService;
-import com.cxincx.jz.core.util.g;
+import com.ledger.jz.core.util.g;
 
 /* JADX INFO: loaded from: classes4.dex */
 public final class f extends a {

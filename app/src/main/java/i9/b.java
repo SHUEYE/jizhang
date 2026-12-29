@@ -1,10 +1,10 @@
 package i9;
 
-import com.cxincx.jz.main.home.h;
+import com.ledger.jz.main.home.h;
 import java.security.SecureRandom;
 import net.lingala.zip4j.exception.ZipException;
 import net.lingala.zip4j.model.enums.AesKeyStrength;
-import com.cxincx.jz.core.state.l;
+import com.ledger.jz.core.state.l;
 
 /* JADX INFO: loaded from: classes4.dex */
 public final class b implements d {

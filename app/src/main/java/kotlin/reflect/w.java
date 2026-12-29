@@ -19,10 +19,10 @@ import android.view.View;
 import android.view.WindowManager;
 import android.widget.PopupWindow;
 import b9.b;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.base.XxActivity;
-import com.cxincx.jz.databinding.DetailAmountPasteViewBinding;
-import com.cxincx.jz.entity.j0;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.base.XxActivity;
+import com.ledger.jz.databinding.DetailAmountPasteViewBinding;
+import com.ledger.jz.entity.j0;
 import com.umeng.analytics.pro.ek;
 import com.yalantis.ucrop.view.CropImageView;
 import java.io.BufferedReader;
@@ -133,7 +133,7 @@ public abstract class w {
         j7.e eVar = new j7.e();
         eVar.f6680a = 0;
         eVar.f6681b = false;
-        eVar.d = "CXINCX_LOG";
+        eVar.d = "LEDGER_LOG";
         if (eVar.c == null) {
             eVar.c = new j0(27);
         }
@@ -142,7 +142,7 @@ public abstract class w {
         eVar2.f6681b = eVar.f6681b;
         eVar2.c = eVar.c;
         eVar2.d = eVar.d;
-        ((ArrayList) j7.c.f6677a.c).add(new com.cxincx.jz.core.util.e(i10, eVar2));
+        ((ArrayList) j7.c.f6677a.c).add(new com.ledger.jz.core.util.e(i10, eVar2));
     }
 
 
@@ -356,8 +356,8 @@ public abstract class w {
     }
 
     public static void z(XxActivity xxActivity) {
-        if (com.cxincx.jz.core.state.d.b("open_sms_clip", false)) {
-            com.cxincx.jz.core.util.i.m().postDelayed(new a8.c(2, xxActivity), 1000L);
+        if (com.ledger.jz.core.state.d.b("open_sms_clip", false)) {
+            com.ledger.jz.core.util.i.m().postDelayed(new a8.c(2, xxActivity), 1000L);
         }
     }
 }

@@ -1,9 +1,9 @@
 package o3;
 
-import com.cxincx.jz.detail.search.vm.SearchViewModel;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.MemberEntity;
-import com.cxincx.jz.entity.TagEntity;
+import com.ledger.jz.detail.search.vm.SearchViewModel;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.MemberEntity;
+import com.ledger.jz.entity.TagEntity;
 import io.objectbox.query.QueryFilter;
 import java.util.Iterator;
 
@@ -14,7 +14,7 @@ public final class c implements QueryFilter<DetailEntity> {
     public final /* synthetic */ SearchViewModel f7894a;
 
     /* JADX DEBUG: Marked for inline */
-    /* JADX DEBUG: Method not inlined, still used in: [com.cxincx.jz.detail.search.vm.SearchViewModel.loadData():void] */
+    /* JADX DEBUG: Method not inlined, still used in: [com.ledger.jz.detail.search.vm.SearchViewModel.loadData():void] */
     public /* synthetic */ c(SearchViewModel searchViewModel) {
         this.f7894a = searchViewModel;
     }

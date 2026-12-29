@@ -5,7 +5,7 @@
 -keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod,Exceptions,SourceFile,LineNumberTable
 
 # Keep all first-party app classes and restored accessibility service
--keep class com.cxincx.** { *; }
+-keep class com.ledger.** { *; }
 -keep class com.google.android.accessibility.** { *; }
 
 # Keep all short-package first-party/helper classes (avoid stripping any decompiled helpers)

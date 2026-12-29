@@ -1,8 +1,8 @@
 package w4;
 
 import android.view.View;
-import com.cxincx.jz.detail.DetailCreateStarter;
-import com.cxincx.jz.setting.lock.LockActivity;
+import com.ledger.jz.detail.DetailCreateStarter;
+import com.ledger.jz.setting.lock.LockActivity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class b implements View.OnClickListener {
@@ -24,7 +24,7 @@ public final class b implements View.OnClickListener {
                 break;
             case 1:
                 LockActivity lockActivity = this.f9226b;
-                if (lockActivity.mBinding.tvSubTitle.getText().toString().equals(lockActivity.getString(com.cxincx.jz.R.string.lock_error))) {
+                if (lockActivity.mBinding.tvSubTitle.getText().toString().equals(lockActivity.getString(com.ledger.jz.R.string.lock_error))) {
                     lockActivity.showForgetDialog();
                 }
                 break;

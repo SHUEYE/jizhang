@@ -1,6 +1,6 @@
 package k3;
 
-import com.cxincx.jz.entity.DetailRestartConfig;
+import com.ledger.jz.entity.DetailRestartConfig;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class c {

@@ -1,6 +1,6 @@
 package u5;
 
-import com.cxincx.base.activity.BaseApplication;
+import com.ledger.base.activity.BaseApplication;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a {

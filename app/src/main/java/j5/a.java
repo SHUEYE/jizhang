@@ -2,8 +2,8 @@
 package j5;
 
 import android.view.View;
-import com.cxincx.jz.startup.StartupActivity;
-import com.cxincx.jz.widget.CommonWebViewActivity;
+import com.ledger.jz.startup.StartupActivity;
+import com.ledger.jz.widget.CommonWebViewActivity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a implements View.OnClickListener {
@@ -22,11 +22,11 @@ public final class a implements View.OnClickListener {
         switch (this.f6662a) {
             case 0:
                 StartupActivity startupActivity = this.f6663b;
-                CommonWebViewActivity.start(startupActivity.getActivity(), startupActivity.getString(com.cxincx.jz.R.string.user_agreement), (com.cxincx.jz.BuildConfig.LEGACY_SERVICE_BASE_URL + "/user/index.html"));
+                CommonWebViewActivity.start(startupActivity.getActivity(), startupActivity.getString(com.ledger.jz.R.string.user_agreement), (com.ledger.jz.BuildConfig.LEGACY_SERVICE_BASE_URL + "/user/index.html"));
                 break;
             default:
                 StartupActivity startupActivity2 = this.f6663b;
-                CommonWebViewActivity.start(startupActivity2.getActivity(), startupActivity2.getString(com.cxincx.jz.R.string.setting_privacy), (com.cxincx.jz.BuildConfig.LEGACY_SERVICE_BASE_URL + "/privacy/index.html"));
+                CommonWebViewActivity.start(startupActivity2.getActivity(), startupActivity2.getString(com.ledger.jz.R.string.setting_privacy), (com.ledger.jz.BuildConfig.LEGACY_SERVICE_BASE_URL + "/privacy/index.html"));
                 break;
         }
     }

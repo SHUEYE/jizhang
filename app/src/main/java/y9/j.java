@@ -13,8 +13,8 @@ public final class j implements m {
     }
 
     public final boolean b() {
-        boolean z4 = com.cxincx.jz.core.state.h.d;
-        return com.cxincx.jz.core.state.h.d;
+        boolean z4 = com.ledger.jz.core.state.h.d;
+        return com.ledger.jz.core.state.h.d;
     }
 
     public final String c(SSLSocket sSLSocket) {

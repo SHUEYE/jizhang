@@ -2,10 +2,10 @@
 <LinearLayout android:orientation="vertical" android:paddingBottom="16.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_app_title" style="@style/Text.Category" />
-    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_app_widget" android:layout_width="fill_parent" android:layout_height="wrap_content" app:drawableRightCompat="@drawable/ic_arrow_right_small" app:sub_title_text="在桌面上长按可添加小组件" app:title_text="@string/setting_app_widget" />
-    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_shortcut" android:layout_width="fill_parent" android:layout_height="wrap_content" app:drawableRightCompat="@drawable/ic_arrow_right_small" app:title_text="@string/setting_shortcut" />
-    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_remove_recent" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_sub_title="@string/auto_remove_recent_sub" app:cs_title="@string/auto_remove_recent" />
+    <com.ledger.jz.widget.CommonSettingTextView android:id="@id/tv_app_widget" android:layout_width="fill_parent" android:layout_height="wrap_content" app:drawableRightCompat="@drawable/ic_arrow_right_small" app:sub_title_text="在桌面上长按可添加小组件" app:title_text="@string/setting_app_widget" />
+    <com.ledger.jz.widget.CommonSettingTextView android:id="@id/tv_shortcut" android:layout_width="fill_parent" android:layout_height="wrap_content" app:drawableRightCompat="@drawable/ic_arrow_right_small" app:title_text="@string/setting_shortcut" />
+    <com.ledger.jz.widget.CommonSettingSwitch android:id="@id/switch_remove_recent" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_sub_title="@string/auto_remove_recent_sub" app:cs_title="@string/auto_remove_recent" />
     <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="接口" style="@style/Text.Category" />
-    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/ckb_scheme" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_sub_title="@string/scheme_sub" app:cs_title="@string/scheme2" />
-    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_scheme_doc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" app:title_text="@string/scheme_doc" />
+    <com.ledger.jz.widget.CommonSettingSwitch android:id="@id/ckb_scheme" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_sub_title="@string/scheme_sub" app:cs_title="@string/scheme2" />
+    <com.ledger.jz.widget.CommonSettingTextView android:id="@id/tv_scheme_doc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" app:title_text="@string/scheme_doc" />
 </LinearLayout>

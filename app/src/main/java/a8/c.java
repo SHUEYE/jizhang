@@ -3,68 +3,68 @@ package a8;
 import android.os.Process;
 import android.text.TextUtils;
 import android.util.Log;
-import com.cxincx.jz.core.db.h;
+import com.ledger.jz.core.db.h;
 import com.bumptech.glide.RequestManager;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.base.activity.PagingViewModel;
-import com.cxincx.base.widget.BottomSheetRecyclerView;
-import com.cxincx.jz.account.t0;
-import com.cxincx.jz.account.vm.AccountChartViewModel;
-import com.cxincx.jz.account.vm.AccountDetailCheckViewModel;
-import com.cxincx.jz.account.vm.AccountFragmentViewModel;
-import com.cxincx.jz.account.vm.AccountGroupSortViewModel;
-import com.cxincx.jz.account.vm.AccountIconViewModel;
-import com.cxincx.jz.account.vm.AccountManageViewModel;
-import com.cxincx.jz.account.vm.AccountTypeSelectViewModel;
-import com.cxincx.jz.account.vm.j;
-import com.cxincx.jz.base.XxActivity;
-import com.cxincx.jz.book.BookCoverActivity;
-import com.cxincx.jz.book.vm.BookEditViewModel;
-import com.cxincx.jz.entity.AccountBookEntity;
-import com.cxincx.jz.entity.AccountBookEntity_;
-import com.cxincx.jz.entity.AccountEntity;
-import com.cxincx.jz.entity.AccountEntity_;
-import com.cxincx.jz.entity.AccountGroupEntity;
-import com.cxincx.jz.entity.AccountGroupEntity_;
-import com.cxincx.jz.entity.BudgetEntity;
-import com.cxincx.jz.entity.BudgetEntity_;
-import com.cxincx.jz.entity.BudgetGroupEntity;
-import com.cxincx.jz.entity.BudgetGroupEntity_;
-import com.cxincx.jz.entity.BudgetItemEntity;
-import com.cxincx.jz.entity.BudgetItemEntity_;
-import com.cxincx.jz.entity.ChartSummaryEntity;
-import com.cxincx.jz.entity.ChartSummaryEntity_;
-import com.cxincx.jz.entity.CycleEntity;
-import com.cxincx.jz.entity.CycleEntity_;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.DetailEntity_;
-import com.cxincx.jz.entity.ImportTypeMapEntity;
-import com.cxincx.jz.entity.ImportTypeMapEntity_;
-import com.cxincx.jz.entity.ItemTypeEntity;
-import com.cxincx.jz.entity.ItemTypeEntity_;
-import com.cxincx.jz.entity.MemberEntity;
-import com.cxincx.jz.entity.MemberEntity_;
-import com.cxincx.jz.entity.SearchHistoryEntity;
-import com.cxincx.jz.entity.SearchHistoryEntity_;
-import com.cxincx.jz.entity.ShopEntity;
-import com.cxincx.jz.entity.ShopEntity_;
-import com.cxincx.jz.entity.ShopGroupEntity;
-import com.cxincx.jz.entity.ShopGroupEntity_;
-import com.cxincx.jz.entity.SmsEntity;
-import com.cxincx.jz.entity.TagEntity;
-import com.cxincx.jz.entity.TagEntity_;
-import com.cxincx.jz.entity.TagGroupEntity;
-import com.cxincx.jz.entity.TagGroupEntity_;
-import com.cxincx.jz.entity.TemplateEntity;
-import com.cxincx.jz.entity.TemplateEntity_;
-import com.cxincx.jz.entity.TypeEntity;
-import com.cxincx.jz.entity.TypeEntity_;
-import com.cxincx.jz.setting.auto.SmsActivity;
-import com.cxincx.jz.setting.auto.parser.ParserModel;
-import com.cxincx.jz.setting.auto.vm.AutoDraftViewModel;
-import com.cxincx.jz.setting.recycle.vm.RecycleForAccountViewModel;
-import com.cxincx.jz.setting.recycle.vm.RecycleForBookViewModel;
-import com.cxincx.jz.setting.recycle.vm.RecycleForDetailViewModel;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.base.activity.PagingViewModel;
+import com.ledger.base.widget.BottomSheetRecyclerView;
+import com.ledger.jz.account.t0;
+import com.ledger.jz.account.vm.AccountChartViewModel;
+import com.ledger.jz.account.vm.AccountDetailCheckViewModel;
+import com.ledger.jz.account.vm.AccountFragmentViewModel;
+import com.ledger.jz.account.vm.AccountGroupSortViewModel;
+import com.ledger.jz.account.vm.AccountIconViewModel;
+import com.ledger.jz.account.vm.AccountManageViewModel;
+import com.ledger.jz.account.vm.AccountTypeSelectViewModel;
+import com.ledger.jz.account.vm.j;
+import com.ledger.jz.base.XxActivity;
+import com.ledger.jz.book.BookCoverActivity;
+import com.ledger.jz.book.vm.BookEditViewModel;
+import com.ledger.jz.entity.AccountBookEntity;
+import com.ledger.jz.entity.AccountBookEntity_;
+import com.ledger.jz.entity.AccountEntity;
+import com.ledger.jz.entity.AccountEntity_;
+import com.ledger.jz.entity.AccountGroupEntity;
+import com.ledger.jz.entity.AccountGroupEntity_;
+import com.ledger.jz.entity.BudgetEntity;
+import com.ledger.jz.entity.BudgetEntity_;
+import com.ledger.jz.entity.BudgetGroupEntity;
+import com.ledger.jz.entity.BudgetGroupEntity_;
+import com.ledger.jz.entity.BudgetItemEntity;
+import com.ledger.jz.entity.BudgetItemEntity_;
+import com.ledger.jz.entity.ChartSummaryEntity;
+import com.ledger.jz.entity.ChartSummaryEntity_;
+import com.ledger.jz.entity.CycleEntity;
+import com.ledger.jz.entity.CycleEntity_;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailEntity_;
+import com.ledger.jz.entity.ImportTypeMapEntity;
+import com.ledger.jz.entity.ImportTypeMapEntity_;
+import com.ledger.jz.entity.ItemTypeEntity;
+import com.ledger.jz.entity.ItemTypeEntity_;
+import com.ledger.jz.entity.MemberEntity;
+import com.ledger.jz.entity.MemberEntity_;
+import com.ledger.jz.entity.SearchHistoryEntity;
+import com.ledger.jz.entity.SearchHistoryEntity_;
+import com.ledger.jz.entity.ShopEntity;
+import com.ledger.jz.entity.ShopEntity_;
+import com.ledger.jz.entity.ShopGroupEntity;
+import com.ledger.jz.entity.ShopGroupEntity_;
+import com.ledger.jz.entity.SmsEntity;
+import com.ledger.jz.entity.TagEntity;
+import com.ledger.jz.entity.TagEntity_;
+import com.ledger.jz.entity.TagGroupEntity;
+import com.ledger.jz.entity.TagGroupEntity_;
+import com.ledger.jz.entity.TemplateEntity;
+import com.ledger.jz.entity.TemplateEntity_;
+import com.ledger.jz.entity.TypeEntity;
+import com.ledger.jz.entity.TypeEntity_;
+import com.ledger.jz.setting.auto.SmsActivity;
+import com.ledger.jz.setting.auto.parser.ParserModel;
+import com.ledger.jz.setting.auto.vm.AutoDraftViewModel;
+import com.ledger.jz.setting.recycle.vm.RecycleForAccountViewModel;
+import com.ledger.jz.setting.recycle.vm.RecycleForBookViewModel;
+import com.ledger.jz.setting.recycle.vm.RecycleForDetailViewModel;
 import io.objectbox.Property;
 import io.objectbox.query.Query;
 import io.objectbox.query.QueryBuilder;
@@ -83,7 +83,7 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
 import kotlin.reflect.w;
-import com.cxincx.jz.core.util.g;
+import com.ledger.jz.core.util.g;
 
 /* JADX INFO: loaded from: classes4.dex */
 public final class c implements Runnable {
@@ -119,16 +119,16 @@ public final class c implements Runnable {
                 x3.d dVar = (x3.d) aVar.f7596b;
                 dVar.g = false;
                 if (!x3.d.a(dVar)) {
-                    dVar.f9428e.tvState.setText(com.cxincx.jz.R.string.home_voice_complete);
+                    dVar.f9428e.tvState.setText(com.ledger.jz.R.string.home_voice_complete);
                     break;
                 }
                 break;
             case 2:
-                String strT = com.cxincx.jz.account.vm.b.t();
-                com.cxincx.jz.account.vm.e.g("sms clip read:", strT);
+                String strT = com.ledger.jz.account.vm.b.t();
+                com.ledger.jz.account.vm.e.g("sms clip read:", strT);
                 XxActivity xxActivity = (XxActivity) obj;
                 if (!xxActivity.isFinishingOrDestroyed() && !TextUtils.isEmpty(strT)) {
-                    if (strT.equals(com.cxincx.jz.core.state.d.q("sms_clip_last", ""))) {
+                    if (strT.equals(com.ledger.jz.core.state.d.q("sms_clip_last", ""))) {
                         w.K("sms same data,return");
                     } else {
                         g.a(new e(5, strT, xxActivity, false));
@@ -137,7 +137,7 @@ public final class c implements Runnable {
                 }
                 break;
             case 3:
-                com.cxincx.jz.setting.auto.accessibility.f fVar = (com.cxincx.jz.setting.auto.accessibility.f) obj;
+                com.ledger.jz.setting.auto.accessibility.f fVar = (com.ledger.jz.setting.auto.accessibility.f) obj;
                 SmsActivity.parse((XxActivity) fVar.f259b, (SmsEntity) fVar.c, 1);
                 break;
             case 4:
@@ -331,12 +331,12 @@ public final class c implements Runnable {
                 j7.c.a("recyclerview height is " + height + " count " + bottomSheetRecyclerView.interceptCount);
                 break;
             case 16:
-                AccountChartViewModel accountChartViewModel = ((com.cxincx.jz.account.vm.c) obj).f1208b;
+                AccountChartViewModel accountChartViewModel = ((com.ledger.jz.account.vm.c) obj).f1208b;
                 accountChartViewModel.loadAccountLineData();
                 accountChartViewModel.loadAccountPieData();
                 break;
             case 17:
-                ((com.cxincx.jz.account.vm.c) obj).f1208b.loadAccountPieData();
+                ((com.ledger.jz.account.vm.c) obj).f1208b.loadAccountPieData();
                 break;
             case 18:
                 AccountDetailCheckViewModel accountDetailCheckViewModel = (AccountDetailCheckViewModel) obj;
@@ -344,7 +344,7 @@ public final class c implements Runnable {
                 QueryBuilder queryBuilderL21 = h.n(DetailEntity.class).l();
                 queryBuilderL21.equal(DetailEntity_.isDelete, false);
                 Property<DetailEntity> property = DetailEntity_.isPre;
-                com.cxincx.jz.account.vm.e.d(queryBuilderL21, property, false, property);
+                com.ledger.jz.account.vm.e.d(queryBuilderL21, property, false, property);
                 queryBuilderL21.equal(DetailEntity_.accountId, accountDetailCheckViewModel.mAccountEntity.id);
                 queryBuilderL21.or();
                 queryBuilderL21.equal(DetailEntity_.account2Id, accountDetailCheckViewModel.mAccountEntity.id);
@@ -365,18 +365,18 @@ public final class c implements Runnable {
                     detailEntity2.z();
                     int i12 = detailEntity2.detailType;
                     if (i12 == 1) {
-                        dH = com.cxincx.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
+                        dH = com.ledger.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
                     } else {
                         if (i12 == 0) {
-                            dH2 -= com.cxincx.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
+                            dH2 -= com.ledger.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
                         } else if (i12 == 3 || i12 == 2) {
                             if (detailEntity2.account.getTarget().id == accountDetailCheckViewModel.mAccountEntity.id) {
-                                dH2 -= com.cxincx.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
+                                dH2 -= com.ledger.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
                             } else if (detailEntity2.account2.getTarget().id == accountDetailCheckViewModel.mAccountEntity.id) {
-                                dH2 += com.cxincx.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
+                                dH2 += com.ledger.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
                             }
                         } else if (i12 == 4) {
-                            dH = com.cxincx.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
+                            dH = com.ledger.jz.setting.currency.c.h(accountDetailCheckViewModel.mAccountEntity.currency, detailEntity2);
                         }
                         detailEntity2.balanceAmount = dH2;
                         continue;
@@ -398,7 +398,7 @@ public final class c implements Runnable {
                             if (!cycleEntity.notIncludeSum) {
                                 double dC2 = cycleEntity.c();
                                 DetailEntity detailEntity3 = cycleEntity.detailEntity;
-                                dC += com.cxincx.jz.setting.currency.c.c(com.cxincx.jz.setting.currency.c.a(dC2, detailEntity3 == null ? accountDetailCheckViewModel.mAccountEntity.currency : detailEntity3.currency), accountDetailCheckViewModel.mAccountEntity.currency);
+                                dC += com.ledger.jz.setting.currency.c.c(com.ledger.jz.setting.currency.c.a(dC2, detailEntity3 == null ? accountDetailCheckViewModel.mAccountEntity.currency : detailEntity3.currency), accountDetailCheckViewModel.mAccountEntity.currency);
                             }
                         }
                         accountDetailCheckViewModel.mBalance -= dC;
@@ -415,13 +415,13 @@ public final class c implements Runnable {
                 h.H(new c(19, this));
                 break;
             case 21:
-                Iterator it2 = ((com.cxincx.jz.core.db.b) obj).f306b.iterator();
+                Iterator it2 = ((com.ledger.jz.core.db.b) obj).f306b.iterator();
                 while (it2.hasNext()) {
                     ((j) it2.next()).b();
                 }
                 break;
             case 22:
-                String[] stringArray = BaseApplication.f1092a.getResources().getStringArray(com.cxincx.jz.R.array.account_type_name);
+                String[] stringArray = BaseApplication.f1092a.getResources().getStringArray(com.ledger.jz.R.array.account_type_name);
                 ArrayList arrayList2 = new ArrayList(8);
                 while (r14 <= 7) {
                     j jVar = new j((int) r14);
@@ -454,8 +454,8 @@ public final class c implements Runnable {
                 h.H(new c(24, this));
                 break;
             case 26:
-                String[] stringArray2 = BaseApplication.f1092a.getResources().getStringArray(com.cxincx.jz.R.array.account_type_name);
-                String[] stringArray3 = BaseApplication.f1092a.getResources().getStringArray(com.cxincx.jz.R.array.account_type_sub_name);
+                String[] stringArray2 = BaseApplication.f1092a.getResources().getStringArray(com.ledger.jz.R.array.account_type_name);
+                String[] stringArray3 = BaseApplication.f1092a.getResources().getStringArray(com.ledger.jz.R.array.account_type_sub_name);
                 AccountTypeSelectViewModel accountTypeSelectViewModel = (AccountTypeSelectViewModel) obj;
                 int length = accountTypeSelectViewModel.mAccountEditMode ? stringArray2.length - 1 : stringArray2.length;
                 ArrayList arrayList3 = new ArrayList(length);
@@ -473,19 +473,19 @@ public final class c implements Runnable {
                 queryD24.close();
                 if (k0.a.C(listR6)) {
                     for (AccountGroupEntity accountGroupEntity : listR6) {
-                        arrayList3.add(new t0((int) accountGroupEntity.id, accountGroupEntity.name, TextUtils.isEmpty(accountGroupEntity.remark) ? BaseApplication.f1092a.getString(com.cxincx.jz.R.string.account_type_custom2) : accountGroupEntity.remark, AccountGroupEntity.a(100), accountGroupEntity));
+                        arrayList3.add(new t0((int) accountGroupEntity.id, accountGroupEntity.name, TextUtils.isEmpty(accountGroupEntity.remark) ? BaseApplication.f1092a.getString(com.ledger.jz.R.string.account_type_custom2) : accountGroupEntity.remark, AccountGroupEntity.a(100), accountGroupEntity));
                     }
                 }
                 accountTypeSelectViewModel.mLiveData.postValue(arrayList3);
                 break;
             case 27:
-                h1.a.w(((BookCoverActivity) ((com.cxincx.jz.book.a) obj).f1245b).getActivity(), false);
+                h1.a.w(((BookCoverActivity) ((com.ledger.jz.book.a) obj).f1245b).getActivity(), false);
                 break;
             case 28:
-                com.cxincx.jz.setting.currency.c.l(((com.cxincx.jz.book.b) obj).c.getActivity(), new a2.a(i10, this));
+                com.ledger.jz.setting.currency.c.l(((com.ledger.jz.book.b) obj).c.getActivity(), new a2.a(i10, this));
                 break;
             default:
-                com.cxincx.jz.book.c cVar2 = (com.cxincx.jz.book.c) obj;
+                com.ledger.jz.book.c cVar2 = (com.ledger.jz.book.c) obj;
                 ((BookEditViewModel) cVar2.d.getViewModel()).save(cVar2.f1249b, cVar2.c);
                 break;
         }

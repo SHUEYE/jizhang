@@ -1,12 +1,12 @@
 package n4;
 
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.entity.AccountBookEntity;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.setting.currency.c;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.entity.AccountBookEntity;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.setting.currency.c;
 import java.util.ArrayList;
 import java.util.Iterator;
-import com.cxincx.jz.core.state.d;
+import com.ledger.jz.core.state.d;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a implements Runnable {
@@ -49,7 +49,7 @@ public final class a implements Runnable {
                     if (detailEntity.currency == i10) {
                         detailEntity.refundAmount = detailEntity.refundCurrencyAmount;
                     } else {
-                        detailEntity.refundAmount = com.cxincx.jz.core.util.d.A((detailEntity.refundCurrencyAmount * dH) / d10);
+                        detailEntity.refundAmount = com.ledger.jz.core.util.d.A((detailEntity.refundCurrencyAmount * dH) / d10);
                     }
                 }
             }
@@ -63,7 +63,7 @@ public final class a implements Runnable {
                     if (detailEntity.currency == i10) {
                         detailEntity.bxAmount = detailEntity.bxCurrencyAmount;
                     } else {
-                        detailEntity.bxAmount = com.cxincx.jz.core.util.d.A((detailEntity.bxCurrencyAmount * detailEntity.amount) / d12);
+                        detailEntity.bxAmount = com.ledger.jz.core.util.d.A((detailEntity.bxCurrencyAmount * detailEntity.amount) / d12);
                     }
                 }
             }

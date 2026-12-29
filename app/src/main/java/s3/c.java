@@ -1,10 +1,10 @@
 package s3;
 
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.entity.BudgetItemEntity;
-import com.cxincx.jz.entity.BudgetItemEntity_;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.core.db.q;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.entity.BudgetItemEntity;
+import com.ledger.jz.entity.BudgetItemEntity_;
 import io.objectbox.Property;
 import io.objectbox.query.Query;
 import io.objectbox.query.QueryBuilder;
@@ -13,7 +13,7 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import com.cxincx.jz.core.state.d;
+import com.ledger.jz.core.state.d;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class c implements Runnable {
@@ -40,7 +40,7 @@ public final class c implements Runnable {
         Class cls;
         int i10;
         String string;
-        long j3 = com.cxincx.jz.core.state.d.s().a().id;
+        long j3 = com.ledger.jz.core.state.d.s().a().id;
         boolean z4 = this.d;
         boolean z7 = this.c;
         int i11 = this.f8962b;
@@ -82,11 +82,11 @@ public final class c implements Runnable {
                 }
                 for (Map.Entry entry : ((java.util.Map<?, ?>) map).entrySet()) {
                     if (((Integer) entry.getKey()).intValue() == 0) {
-                        string = BaseApplication.f1092a.getString(i11 == 0 ? com.cxincx.jz.R.string.budget_type_month : com.cxincx.jz.R.string.budget_type_month2);
+                        string = BaseApplication.f1092a.getString(i11 == 0 ? com.ledger.jz.R.string.budget_type_month : com.ledger.jz.R.string.budget_type_month2);
                     } else if (((Integer) entry.getKey()).intValue() == 1) {
-                        string = BaseApplication.f1092a.getString(i11 == 0 ? com.cxincx.jz.R.string.budget_type_year : com.cxincx.jz.R.string.budget_type_year2);
+                        string = BaseApplication.f1092a.getString(i11 == 0 ? com.ledger.jz.R.string.budget_type_year : com.ledger.jz.R.string.budget_type_year2);
                     } else if (((Integer) entry.getKey()).intValue() == 2) {
-                        string = BaseApplication.f1092a.getString(i11 == 0 ? com.cxincx.jz.R.string.budget_type_week : com.cxincx.jz.R.string.budget_type_week2);
+                        string = BaseApplication.f1092a.getString(i11 == 0 ? com.ledger.jz.R.string.budget_type_week : com.ledger.jz.R.string.budget_type_week2);
                     } else {
                         string = "";
                     }
@@ -129,7 +129,7 @@ public final class c implements Runnable {
                 b bVar2 = new b(100);
                 bVar2.f1093a = listR2;
                 bVar2.f1094b = true;
-                bVar2.c = BaseApplication.f1092a.getString(com.cxincx.jz.R.string.custom);
+                bVar2.c = BaseApplication.f1092a.getString(com.ledger.jz.R.string.custom);
                 arrayList.add(bVar2);
             }
         } else {

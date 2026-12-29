@@ -2,8 +2,8 @@ package x3;
 
 import android.content.Context;
 import android.content.DialogInterface;
-import com.cxincx.jz.detail.DetailCreateStarter;
-import com.cxincx.jz.entity.AppConfigEntity;
+import com.ledger.jz.detail.DetailCreateStarter;
+import com.ledger.jz.entity.AppConfigEntity;
 import com.hjq.permissions.Permission;
 import com.hjq.permissions.XXPermissions;
 
@@ -23,12 +23,12 @@ public final class c implements DialogInterface.OnClickListener {
     public final void onClick(DialogInterface dialogInterface, int i10) {
         switch (this.f9422a) {
             case 0:
-                com.cxincx.jz.core.state.d.R = 0;
+                com.ledger.jz.core.state.d.R = 0;
                 AppConfigEntity.d(0, "long_click_action");
                 this.f9423b.b(true);
                 break;
             case 1:
-                com.cxincx.jz.core.state.d.R = 1;
+                com.ledger.jz.core.state.d.R = 1;
                 AppConfigEntity.d(1, "long_click_action");
                 d dVar = this.f9423b;
                 DetailCreateStarter.startToCreateNew((Context) dVar.d, dVar.f9426a, true);

@@ -12,7 +12,7 @@ import android.widget.ImageView;
 import androidx.appcompat.app.f;
 import androidx.appcompat.widget.TooltipCompat;
 import androidx.core.graphics.drawable.DrawableCompat;
-import com.cxincx.base.activity.BaseApplication;
+import com.ledger.base.activity.BaseApplication;
 import com.google.android.material.internal.CheckableImageButton;
 import com.google.android.material.textfield.TextInputLayout;
 import java.nio.ByteBuffer;
@@ -24,7 +24,7 @@ import javax.net.ssl.TrustManager;
 import jxl.common.AssertionFailed;
 import kotlin.jvm.internal.k;
 import kotlin.text.m;
-import com.cxincx.jz.core.state.n;
+import com.ledger.jz.core.state.n;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class d {
@@ -99,8 +99,8 @@ public abstract class d {
     }
 
     public static double m(byte[] bArr, int i10) {
-        int iK = com.cxincx.jz.core.state.d.k(bArr[i10], bArr[i10 + 1], bArr[i10 + 2], bArr[i10 + 3]);
-        int iK2 = com.cxincx.jz.core.state.d.k(bArr[i10 + 4], bArr[i10 + 5], bArr[i10 + 6], bArr[i10 + 7]);
+        int iK = com.ledger.jz.core.state.d.k(bArr[i10], bArr[i10 + 1], bArr[i10 + 2], bArr[i10 + 3]);
+        int iK2 = com.ledger.jz.core.state.d.k(bArr[i10 + 4], bArr[i10 + 5], bArr[i10 + 6], bArr[i10 + 7]);
         boolean z4 = (Integer.MIN_VALUE & iK2) != 0;
         long j3 = ((long) (iK2 & Integer.MAX_VALUE)) * 4294967296L;
         long j4 = iK;

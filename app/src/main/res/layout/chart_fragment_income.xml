@@ -14,9 +14,9 @@
                 </com.google.android.material.tabs.TabLayout>
                 <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_income_pie" android:background="?selectableItemBackground" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:layout_width="fill_parent" android:layout_height="@dimen/chart_layout_height">
                     <com.github.mikephil.charting.charts.PieChart android:id="@id/chart_income_pie" android:layout_width="@dimen/chart_height" android:layout_height="@dimen/chart_height" />
-                    <com.cxincx.base.widget.EmptyNonClickableRecyclerView android:id="@id/chart_income_list" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_weight="1.0" android:nestedScrollingEnabled="false" />
-                    <com.cxincx.jz.chart.widget.HorizontalRatioChartView android:id="@+id/chart_income_ratio" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-                    <com.cxincx.jz.chart.widget.BubbleRatioChartView android:id="@+id/chart_income_bubble" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <com.ledger.base.widget.EmptyNonClickableRecyclerView android:id="@id/chart_income_list" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_weight="1.0" android:nestedScrollingEnabled="false" />
+                    <com.ledger.jz.chart.widget.HorizontalRatioChartView android:id="@+id/chart_income_ratio" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                    <com.ledger.jz.chart.widget.BubbleRatioChartView android:id="@+id/chart_income_bubble" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
                     <TextView android:gravity="center_horizontal" android:id="@id/tv_empty_income" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/chart_empty_income_month" style="@style/Text.EmptyTip" />
                 </LinearLayout>
             </LinearLayout>
@@ -30,9 +30,9 @@
             </LinearLayout>
             <FrameLayout android:layout_width="fill_parent" android:layout_height="@dimen/chart_height_line" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip">
                 <com.github.mikephil.charting.charts.LineChart android:id="@id/chart_income_line" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-                <com.cxincx.jz.chart.widget.CapsuleBarChartView android:id="@+id/chart_income_capsule" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-                <com.cxincx.jz.chart.widget.ComboBarLineChartView android:id="@+id/chart_income_combo" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-                <com.cxincx.jz.chart.widget.SharpLineChartView android:id="@+id/chart_income_sharp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.ledger.jz.chart.widget.CapsuleBarChartView android:id="@+id/chart_income_capsule" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.ledger.jz.chart.widget.ComboBarLineChartView android:id="@+id/chart_income_combo" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+                <com.ledger.jz.chart.widget.SharpLineChartView android:id="@+id/chart_income_sharp" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
             </FrameLayout>
         </LinearLayout>
         <include layout="@layout/include_line_padding" />

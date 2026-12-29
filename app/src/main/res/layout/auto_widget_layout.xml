@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.cxincx.jz.ui.UiCardLayout android:orientation="vertical" android:id="@id/layout_card" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+<com.ledger.jz.ui.UiCardLayout android:orientation="vertical" android:id="@id/layout_card" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_title" android:layout_width="fill_parent" android:layout_height="36.0dip" android:layout_marginLeft="12.0dip" android:layout_marginTop="8.0dip" android:layout_marginRight="16.0dip">
         <androidx.appcompat.widget.AppCompatImageView android:id="@id/img_logo" android:layout_width="36.0dip" android:layout_height="36.0dip" android:src="@drawable/ic_logo" />
@@ -9,7 +9,7 @@
     <TextView android:gravity="center" android:id="@id/tv_expand" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="44.0dip" android:text="轻触屏幕重新展开" style="@style/Text.EmptyTip" />
     <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
         <LinearLayout android:orientation="vertical" android:paddingBottom="8.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
-            <com.cxincx.jz.widget.CommonTextTipView android:id="@id/tv_drag_tip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginTop="@dimen/content_margin" android:layout_marginRight="@dimen/content_margin" app:text_tip_text="下滑可临时收起记账面板，以便出示支付结果、查看账单" />
+            <com.ledger.jz.widget.CommonTextTipView android:id="@id/tv_drag_tip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/content_margin" android:layout_marginTop="@dimen/content_margin" android:layout_marginRight="@dimen/content_margin" app:text_tip_text="下滑可临时收起记账面板，以便出示支付结果、查看账单" />
             <LinearLayout android:orientation="vertical" android:id="@id/layout_create" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
                 <com.google.android.material.tabs.TabLayout app:tabTextAppearance="@style/UiCard.TabText" android:id="@id/tab" android:layout_width="fill_parent" android:layout_height="wrap_content" app:tabGravity="fill" app:tabIndicatorFullWidth="false" app:tabMode="fixed" style="@style/Widget.Material3.TabLayout.OnSurface">
                     <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/speeding" />
@@ -50,10 +50,10 @@
                 </LinearLayout>
                 <include layout="@layout/include_line" />
                 <HorizontalScrollView android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:scrollbars="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dip">
-                    <com.cxincx.jz.detail.widget.DetailActionChipGroup android:id="@id/chips" android:layout_width="wrap_content" android:layout_height="wrap_content" app:chipSpacingVertical="-8.0dip" />
+                    <com.ledger.jz.detail.widget.DetailActionChipGroup android:id="@id/chips" android:layout_width="wrap_content" android:layout_height="wrap_content" app:chipSpacingVertical="-8.0dip" />
                 </HorizontalScrollView>
                 <HorizontalScrollView android:id="@id/layout_more" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip">
-                    <com.cxincx.jz.detail.widget.DetailActionChipGroup2 android:id="@id/chips2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:chipSpacingVertical="-8.0dip" />
+                    <com.ledger.jz.detail.widget.DetailActionChipGroup2 android:id="@id/chips2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:chipSpacingVertical="-8.0dip" />
                 </HorizontalScrollView>
             </LinearLayout>
             <LinearLayout android:orientation="vertical" android:id="@id/layout_tip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
@@ -67,4 +67,4 @@
             </LinearLayout>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
-</com.cxincx.jz.ui.UiCardLayout>
+</com.ledger.jz.ui.UiCardLayout>

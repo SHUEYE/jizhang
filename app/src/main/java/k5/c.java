@@ -2,13 +2,13 @@ package k5;
 
 import android.appwidget.AppWidgetManager;
 import android.content.Context;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.jz.entity.ConfigEntity;
-import com.cxincx.jz.widget.appwidget.AppWidget;
-import com.cxincx.jz.widget.appwidget.AppWidget2;
+import com.ledger.jz.core.db.q;
+import com.ledger.jz.entity.ConfigEntity;
+import com.ledger.jz.widget.appwidget.AppWidget;
+import com.ledger.jz.widget.appwidget.AppWidget2;
 
 /* JADX INFO: loaded from: classes3.dex */
-public final class c extends com.cxincx.jz.core.db.a {
+public final class c extends com.ledger.jz.core.db.a {
     public final /* synthetic */ ConfigEntity.DataConfig d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
@@ -32,9 +32,9 @@ public final class c extends com.cxincx.jz.core.db.a {
         }
         w0.d dVar = AppWidget.f2440a;
         ConfigEntity.DataConfig dataConfig = this.d;
-        dVar.f9213b = com.cxincx.jz.utils.b.g(q.o(dataConfig.f1789a1, dataConfig.getBook()));
-        AppWidget.f2440a.c = com.cxincx.jz.utils.b.g(q.o(dataConfig.f1790a2, dataConfig.getBook()));
-        AppWidget.f2440a.d = com.cxincx.jz.utils.b.g(q.o(dataConfig.a3, dataConfig.getBook()));
+        dVar.f9213b = com.ledger.jz.utils.b.g(q.o(dataConfig.f1789a1, dataConfig.getBook()));
+        AppWidget.f2440a.c = com.ledger.jz.utils.b.g(q.o(dataConfig.f1790a2, dataConfig.getBook()));
+        AppWidget.f2440a.d = com.ledger.jz.utils.b.g(q.o(dataConfig.a3, dataConfig.getBook()));
         return null;
     }
     public final void m(Object obj) {

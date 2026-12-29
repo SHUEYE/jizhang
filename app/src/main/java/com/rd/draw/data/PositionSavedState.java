@@ -3,7 +3,7 @@ package com.rd.draw.data;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.view.View;
-import com.cxincx.jz.detail.vm.a;
+import com.ledger.jz.detail.vm.a;
 
 /* JADX INFO: loaded from: classes4.dex */
 public class PositionSavedState extends View.BaseSavedState {

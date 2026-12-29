@@ -1,6 +1,6 @@
 package j7;
 
-import com.cxincx.jz.entity.j0;
+import com.ledger.jz.entity.j0;
 
 /* JADX INFO: loaded from: classes4.dex */
 public final class e {

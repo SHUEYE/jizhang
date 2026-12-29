@@ -16,8 +16,8 @@ public final class b extends BroadcastReceiver {
         int i10 = a.f6209a[AliyunpanAction.valueOf(action).ordinal()];
         if (i10 == 1) {
             j7.c.b("AliyunpanHelper").q(4, "授权成功", new Object[0]);
-            if (com.cxincx.jz.core.state.d.b("backup_tip_ali_invalid", false)) {
-                com.cxincx.jz.core.state.d.A(Boolean.FALSE, "backup_tip_ali_invalid");
+            if (com.ledger.jz.core.state.d.b("backup_tip_ali_invalid", false)) {
+                com.ledger.jz.core.state.d.A(Boolean.FALSE, "backup_tip_ali_invalid");
             }
             da.e.b().e(new f4.c("ali", null, true));
             return;

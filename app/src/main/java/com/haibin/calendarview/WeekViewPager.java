@@ -188,7 +188,7 @@ public final class WeekViewPager extends ViewPager {
         }
         o oVar = this.mDelegate.f4111o0;
         if (oVar != null && z7) {
-            ((com.cxincx.jz.detail.h) oVar).c(calendar);
+            ((com.ledger.jz.detail.h) oVar).c(calendar);
         }
         this.mParentLayout.h(a0.q(calendar, this.mDelegate.f4091b));
     }
@@ -209,7 +209,7 @@ public final class WeekViewPager extends ViewPager {
         }
         if (this.mDelegate.f4111o0 != null && getVisibility() == 0) {
             v vVar2 = this.mDelegate;
-            ((com.cxincx.jz.detail.h) vVar2.f4111o0).c(vVar2.f4117r0);
+            ((com.ledger.jz.detail.h) vVar2.f4111o0).c(vVar2.f4117r0);
         }
         if (getVisibility() == 0) {
             v vVar3 = this.mDelegate;
@@ -273,7 +273,7 @@ public final class WeekViewPager extends ViewPager {
         }
         o oVar = this.mDelegate.f4111o0;
         if (oVar != null) {
-            ((com.cxincx.jz.detail.h) oVar).c(calendar);
+            ((com.ledger.jz.detail.h) oVar).c(calendar);
         }
         this.mParentLayout.h(a0.q(calendar, this.mDelegate.f4091b));
     }

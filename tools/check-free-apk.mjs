@@ -24,9 +24,9 @@ for(let entry=0;entry<count;entry++){
   }
 }
 if(!dexFiles)throw new Error('No DEX files');
-const bannedPrefixes=['Lcom/alipay/','Lcom/tencent/mm/opensdk/','Lcom/cxincx/jz/z/pay/','Lcom/cxincx/jz/z/ui/'];
+const bannedPrefixes=['Lcom/alipay/','Lcom/tencent/mm/opensdk/','Lcom/ledger/jz/z/pay/','Lcom/ledger/jz/z/ui/'];
 const found=[...descriptors].filter(name=>bannedPrefixes.some(prefix=>name.startsWith(prefix)));
-const required=['Lcom/cxincx/jz/about/FreeEditionActivity;','Lcom/cxincx/jz/setting/auto/service/AutoService;','Lcom/cxincx/jz/setting/backup/worker/BackupDatabaseCopy;','Lcom/cxincx/jz/setting/backup/worker/BackupUploadTask;'];
+const required=['Lcom/ledger/jz/about/FreeEditionActivity;','Lcom/ledger/jz/setting/auto/service/AutoService;','Lcom/ledger/jz/setting/backup/worker/BackupDatabaseCopy;','Lcom/ledger/jz/setting/backup/worker/BackupUploadTask;'];
 const missing=required.filter(name=>!descriptors.has(name));
 const status=found.length||missing.length||purchaseAssets?'FAIL':'PASS';
 console.log(JSON.stringify({status,dexFiles,definedClasses:descriptors.size,purchaseSdkOrScreenClasses:found,missingRequiredClasses:missing,purchaseHelpAssets:purchaseAssets},null,2));

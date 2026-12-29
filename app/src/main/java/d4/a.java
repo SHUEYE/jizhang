@@ -1,8 +1,8 @@
 package d4;
 
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.entity.AutoDraftEntity;
-import com.cxincx.jz.entity.SmsEntity;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.entity.AutoDraftEntity;
+import com.ledger.jz.entity.SmsEntity;
 import da.e;
 import java.util.ArrayList;
 

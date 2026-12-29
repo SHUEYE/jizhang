@@ -2,7 +2,7 @@
 <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
-        <com.cxincx.jz.widget.CommonTextTipView android:id="@id/tv_edit_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/content_margin" app:text_tip_text="@string/setting_tag_manage_tip" />
+        <com.ledger.jz.widget.CommonTextTipView android:id="@id/tv_edit_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/content_margin" app:text_tip_text="@string/setting_tag_manage_tip" />
         <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="fill_parent">
             <com.yanzhenjie.recyclerview.SwipeRecyclerView android:id="@id/rv_group" android:paddingBottom="16.0dip" android:clipToPadding="false" android:layout_width="108.0dip" android:layout_height="fill_parent" />
             <com.yanzhenjie.recyclerview.SwipeRecyclerView android:id="@id/rv_item" android:paddingBottom="16.0dip" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0" />

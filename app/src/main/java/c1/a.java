@@ -7,19 +7,19 @@ import android.content.Context;
 import android.content.Intent;
 import android.text.TextUtils;
 import androidx.appcompat.app.f;
-import com.cxincx.jz.core.db.m;
+import com.ledger.jz.core.db.m;
 
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.detail.vm.DetailSplitViewModel;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.DetailLinkEntity;
-import com.cxincx.jz.setting.auto.s;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.detail.vm.DetailSplitViewModel;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailLinkEntity;
+import com.ledger.jz.setting.auto.s;
 
 import com.hjq.toast.Toaster;
 import com.umeng.analytics.pro.cl;
-import com.cxincx.jz.setting.backup.backend.h;
-import com.cxincx.jz.setting.backup.backend.j;
+import com.ledger.jz.setting.backup.backend.h;
+import com.ledger.jz.setting.backup.backend.j;
 import i4.e;
 import java.io.File;
 import java.io.FileOutputStream;
@@ -36,7 +36,7 @@ import kotlin.collections.z;
 import kotlin.reflect.w;
 import o1.g;
 import org.json.JSONObject;
-import com.cxincx.jz.core.util.i;
+import com.ledger.jz.core.util.i;
 import w0.d;
 
 /* JADX INFO: loaded from: classes3.dex */
@@ -65,7 +65,7 @@ public final class a implements Runnable {
     }
 
     
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.detail.vm.DetailSplitViewModel.a(com.cxincx.jz.detail.vm.DetailSplitViewModel):com.cxincx.jz.entity.DetailEntity */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.detail.vm.DetailSplitViewModel.a(com.ledger.jz.detail.vm.DetailSplitViewModel):com.ledger.jz.entity.DetailEntity */
     /* JADX WARN: Code duplicated, block: B:148:0x0407 A[EXC_TOP_SPLITTER, SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:177:? A[Catch: all -> 0x03d2, SYNTHETIC, TryCatch #1 {all -> 0x03d2, blocks: (B:99:0x03aa, B:101:0x03c0, B:103:0x03ce, B:106:0x03d4, B:117:0x03f5, B:131:0x040f, B:130:0x040c, B:132:0x0410, B:133:0x0425, B:107:0x03d8, B:116:0x03f2, B:125:0x0404, B:124:0x0401, B:127:0x0407), top: B:138:0x03aa, inners: #5, #8 }] */
     public final void run() {
@@ -114,19 +114,19 @@ public final class a implements Runnable {
                 Long l7 = aVar.g;
                 XXBaseActivity xXBaseActivity = (XXBaseActivity) this.c;
                 i.t(new h(xXBaseActivity, i10));
-                new com.cxincx.jz.setting.backup.backend.i(jVar, strA, xXBaseActivity, l7).f(new Void[0]);
+                new com.ledger.jz.setting.backup.backend.i(jVar, strA, xXBaseActivity, l7).f(new Void[0]);
                 return;
             case 4:
-                int i12 = com.cxincx.jz.R.string.setting_backup_version_no_support_title;
+                int i12 = com.ledger.jz.R.string.setting_backup_version_no_support_title;
                 Context context = (Context) this.f290b;
-                com.cxincx.jz.widget.dialog.d.f(context, context.getString(i12), context.getString(com.cxincx.jz.R.string.setting_backup_version_no_support, (String) this.c, (String) this.d), context.getString(com.cxincx.jz.R.string.setting_update_btn_update), new s(26, this));
+                com.ledger.jz.widget.dialog.d.f(context, context.getString(i12), context.getString(com.ledger.jz.R.string.setting_backup_version_no_support, (String) this.c, (String) this.d), context.getString(com.ledger.jz.R.string.setting_update_btn_update), new s(26, this));
                 return;
             case 5:
                 try {
                     n3.a.g((n3.a) this.d, (String[]) this.f290b, (String) this.c);
                     return;
                 } catch (Exception unused) {
-                    Toaster.show(com.cxincx.jz.R.string.scheme_error);
+                    Toaster.show(com.ledger.jz.R.string.scheme_error);
                     return;
                 }
             case 6:

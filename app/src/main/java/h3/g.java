@@ -24,12 +24,12 @@ public final class g extends ValueFormatter {
         if (this.f6331b && dDoubleValue == 0.0d) {
             return "";
         }
-        return (this.f6330a && barEntry.getData() != null && (barEntry.getData() instanceof h) && ((h) barEntry.getData()).f6332a) ? com.cxincx.jz.utils.b.e(dDoubleValue * (-1.0d)) : com.cxincx.jz.utils.b.e(dDoubleValue);
+        return (this.f6330a && barEntry.getData() != null && (barEntry.getData() instanceof h) && ((h) barEntry.getData()).f6332a) ? com.ledger.jz.utils.b.e(dDoubleValue * (-1.0d)) : com.ledger.jz.utils.b.e(dDoubleValue);
     }
     public final String getFormattedValue(float f3) {
-        return com.cxincx.jz.utils.b.e(f3);
+        return com.ledger.jz.utils.b.e(f3);
     }
     public final String getPointLabel(Entry entry) {
-        return (!(this.f6331b && entry.getY() == 0.0f) && entry.getData() != null && (entry.getData() instanceof h) && ((h) entry.getData()).f6332a) ? com.cxincx.jz.utils.b.e(entry.getY()) : "";
+        return (!(this.f6331b && entry.getY() == 0.0f) && entry.getData() != null && (entry.getData() instanceof h) && ((h) entry.getData()).f6332a) ? com.ledger.jz.utils.b.e(entry.getY()) : "";
     }
 }

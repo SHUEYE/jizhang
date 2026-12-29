@@ -11,8 +11,8 @@
     </com.google.android.material.appbar.AppBarLayout>
     <FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
         <FrameLayout android:id="@id/layout" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
-            <com.cxincx.base.widget.EmptySwipeRecyclerView android:id="@id/main_list" android:paddingBottom="@dimen/has_batch_list_bottom_margin" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-            <com.cxincx.jz.widget.EmptyView android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/empty_view_margin" android:layout_marginBottom="@dimen/empty_view_margin" app:anim="anim/empty.json" app:text="@string/search_empty_tip" />
+            <com.ledger.base.widget.EmptySwipeRecyclerView android:id="@id/main_list" android:paddingBottom="@dimen/has_batch_list_bottom_margin" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <com.ledger.jz.widget.EmptyView android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/empty_view_margin" android:layout_marginBottom="@dimen/empty_view_margin" app:anim="anim/empty.json" app:text="@string/search_empty_tip" />
         </FrameLayout>
         <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/tv_tip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="120.0dip">
             <TextView android:textColor="?colorOnSurfaceVariant" android:id="@id/tv_tip1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search_hint" style="@style/Text.SettingItemTitle" />

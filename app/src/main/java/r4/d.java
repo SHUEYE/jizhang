@@ -1,9 +1,9 @@
 package r4;
 
 import android.text.TextUtils;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.ItemTypeEntity;
+import com.ledger.jz.core.db.q;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.ItemTypeEntity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class d extends s4.a {

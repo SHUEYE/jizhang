@@ -1,25 +1,25 @@
 package s4;
 
 import android.text.TextUtils;
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.core.db.m;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.entity.AccountBookEntity;
-import com.cxincx.jz.entity.AccountEntity;
-import com.cxincx.jz.entity.AccountEntity_;
-import com.cxincx.jz.entity.AutoAccountMapEntity;
-import com.cxincx.jz.entity.AutoAccountMapEntity_;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.ImportTypeMapEntity;
-import com.cxincx.jz.entity.ImportTypeMapEntity_;
-import com.cxincx.jz.entity.ItemTypeEntity;
-import com.cxincx.jz.entity.MemberAmountEntity$Data;
-import com.cxincx.jz.entity.MemberAmountEntity$Item;
-import com.cxincx.jz.entity.MemberEntity;
-import com.cxincx.jz.entity.ShopEntity;
-import com.cxincx.jz.entity.ShopEntity_;
-import com.cxincx.jz.entity.TypeEntity;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.core.db.m;
+import com.ledger.jz.core.db.q;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.entity.AccountBookEntity;
+import com.ledger.jz.entity.AccountEntity;
+import com.ledger.jz.entity.AccountEntity_;
+import com.ledger.jz.entity.AutoAccountMapEntity;
+import com.ledger.jz.entity.AutoAccountMapEntity_;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.ImportTypeMapEntity;
+import com.ledger.jz.entity.ImportTypeMapEntity_;
+import com.ledger.jz.entity.ItemTypeEntity;
+import com.ledger.jz.entity.MemberAmountEntity$Data;
+import com.ledger.jz.entity.MemberAmountEntity$Item;
+import com.ledger.jz.entity.MemberEntity;
+import com.ledger.jz.entity.ShopEntity;
+import com.ledger.jz.entity.ShopEntity_;
+import com.ledger.jz.entity.TypeEntity;
 import com.umeng.analytics.pro.bv;
 import com.umeng.commonsdk.UMConfigure;
 import io.objectbox.Property;
@@ -77,7 +77,7 @@ public abstract class a {
                 detailEntity.members.add(memberEntityY);
                 MemberAmountEntity$Item memberAmountEntity$Item = new MemberAmountEntity$Item();
                 memberAmountEntity$Item.memberId = memberEntityY.id;
-                memberAmountEntity$Item.amount = com.cxincx.jz.core.util.d.B(strSubstring2);
+                memberAmountEntity$Item.amount = com.ledger.jz.core.util.d.B(strSubstring2);
                 memberAmountEntity$Item.custom = true;
                 memberAmountEntity$Data.data.add(memberAmountEntity$Item);
             } else {
@@ -165,7 +165,7 @@ public abstract class a {
     }
 
     public static void r(DetailEntity detailEntity, String str) {
-        detailEntity.C(Math.abs(com.cxincx.jz.core.util.d.B(com.cxincx.jz.core.util.d.i(str))), 0);
+        detailEntity.C(Math.abs(com.ledger.jz.core.util.d.B(com.ledger.jz.core.util.d.i(str))), 0);
     }
 
     public AccountEntity d(String str, boolean z4) {
@@ -184,7 +184,7 @@ public abstract class a {
         Query queryD = queryBuilderL.build();
         AccountEntity accountEntity = (AccountEntity) queryD.findFirst();
         if (accountEntity == null) {
-            String strB = com.cxincx.jz.utils.e.b(str);
+            String strB = com.ledger.jz.utils.e.b(str);
             if (!str.equals(strB)) {
                 queryD.setParameter(AccountEntity_.name, strB);
                 accountEntity = (AccountEntity) queryD.findFirst();
@@ -202,7 +202,7 @@ public abstract class a {
         accountEntity.books = arrayList;
         long j3 = f8964e;
         if (j3 <= 0) {
-            j3 = com.cxincx.jz.core.state.d.s().a().id;
+            j3 = com.ledger.jz.core.state.d.s().a().id;
         }
         Long lValueOf = Long.valueOf(j3);
         if (!arrayList.contains(lValueOf)) {

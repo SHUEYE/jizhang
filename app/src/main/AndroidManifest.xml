@@ -38,13 +38,13 @@
     <uses-permission android:name="${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
     <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
     <uses-permission android:name="freemme.permission.msa" />
-    <application android:allowBackup="false" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.cxincx.jz.base.XxApplication" android:requestLegacyExternalStorage="true" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="false" android:theme="@style/Theme.Jz" android:usesCleartextTraffic="true">
+    <application android:allowBackup="false" android:extractNativeLibs="false" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:largeHeap="true" android:name="com.ledger.jz.base.XxApplication" android:requestLegacyExternalStorage="true" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="false" android:theme="@style/Theme.Jz" android:usesCleartextTraffic="true">
         <meta-data android:name="miuiWidgetVersion" android:value="6" />
         <meta-data android:name="android.max_aspect" android:value="2.34" />
-        <receiver android:name="com.cxincx.jz.utils.SystemTimeBroadcastReceiver" />
-        <receiver android:name="com.cxincx.jz.setting.auto.service.DateChangedBroadcastReceiver" />
-        <receiver android:name="com.cxincx.jz.setting.auto.service.SmsDialogReceiver" />
-        <receiver android:exported="true" android:name="com.cxincx.jz.setting.auto.service.AutoServiceReceiver">
+        <receiver android:name="com.ledger.jz.utils.SystemTimeBroadcastReceiver" />
+        <receiver android:name="com.ledger.jz.setting.auto.service.DateChangedBroadcastReceiver" />
+        <receiver android:name="com.ledger.jz.setting.auto.service.SmsDialogReceiver" />
+        <receiver android:exported="true" android:name="com.ledger.jz.setting.auto.service.AutoServiceReceiver">
             <intent-filter>
                 <action android:name="${applicationId}.auto.action.CLOSE" />
                 <action android:name="${applicationId}.auto.action.PAUSE" />
@@ -53,19 +53,19 @@
             </intent-filter>
         </receiver>
         
-        <receiver android:exported="true" android:label="@string/widget_common" android:name="com.cxincx.jz.widget.appwidget.AppWidget">
+        <receiver android:exported="true" android:label="@string/widget_common" android:name="com.ledger.jz.widget.appwidget.AppWidget">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/app_widget_config" />
         </receiver>
-        <receiver android:exported="true" android:label="@string/widget_common" android:name="com.cxincx.jz.widget.appwidget.AppWidget2">
+        <receiver android:exported="true" android:label="@string/widget_common" android:name="com.ledger.jz.widget.appwidget.AppWidget2">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
             </intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/app_widget_config2" />
         </receiver>
-        <receiver android:exported="true" android:label="@string/widget_label" android:name="com.cxincx.jz.widget.appwidget.MiuiWidget" android:process=":widgetProvider">
+        <receiver android:exported="true" android:label="@string/widget_label" android:name="com.ledger.jz.widget.appwidget.MiuiWidget" android:process=":widgetProvider">
             <meta-data android:name="miuiWidgetRefresh" android:value="exposure" />
             <meta-data android:name="miuiWidgetRefreshMinInterval" android:value="43200000" />
             <meta-data android:name="miuiWidget" android:value="true" />
@@ -75,7 +75,7 @@
             </intent-filter>
             <meta-data android:name="android.appwidget.provider" android:resource="@xml/miui_widget_config" />
         </receiver>
-        <receiver android:exported="true" android:label="@string/widget_label2" android:name="com.cxincx.jz.widget.appwidget.MiuiWidget2" android:process=":widgetProvider">
+        <receiver android:exported="true" android:label="@string/widget_label2" android:name="com.ledger.jz.widget.appwidget.MiuiWidget2" android:process=":widgetProvider">
             <meta-data android:name="miuiWidgetRefresh" android:value="exposure" />
             <meta-data android:name="miuiWidgetRefreshMinInterval" android:value="43200000" />
             <meta-data android:name="miuiWidget" android:value="true" />
@@ -88,12 +88,12 @@
         <provider android:authorities="${applicationId}.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
             <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_provider_config" />
         </provider>
-        <activity android:exported="true" android:launchMode="singleTop" android:name="com.cxincx.jz.setting.push.OpenAppActivity" android:screenOrientation="portrait" android:theme="@style/StartupTheme">
+        <activity android:exported="true" android:launchMode="singleTop" android:name="com.ledger.jz.setting.push.OpenAppActivity" android:screenOrientation="portrait" android:theme="@style/StartupTheme">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
             </intent-filter>
         </activity>
-        <activity android:exported="true" android:label="@string/app_name" android:name="com.cxincx.jz.startup.StartupActivity" android:screenOrientation="portrait" android:theme="@style/StartupTheme">
+        <activity android:exported="true" android:label="@string/app_name" android:name="com.ledger.jz.startup.StartupActivity" android:screenOrientation="portrait" android:theme="@style/StartupTheme">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -107,43 +107,43 @@
         </activity>
         
         
-        <activity android:exported="false" android:name="com.cxincx.jz.ui.ThemeStoreActivity" android:screenOrientation="portrait" />
-        <activity android:launchMode="singleTask" android:name="com.cxincx.jz.main.MainActivity" android:screenOrientation="portrait" />
-        <activity android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.cxincx.jz.detail.DetailCreateActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan|stateHidden" />
-        <activity android:label="@string/budget_label_home" android:name="com.cxincx.jz.main.budget.BudgetActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.setting.type.TypeManageActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.setting.type.BigTypeSelectActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/detail_type_title" android:name="com.cxincx.jz.setting.type.CommonlyTypeActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_member" android:name="com.cxincx.jz.setting.member.MemberManageActivity" android:screenOrientation="portrait" />
-        <activity android:label="" android:name="com.cxincx.jz.detail.DetailListActivity" android:screenOrientation="portrait" />
-        <activity android:label="" android:name="com.cxincx.jz.chart.ChartDetailListActivity" android:screenOrientation="portrait" />
-        <activity android:label="" android:name="com.cxincx.jz.detail.DetailLinkActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/detail_split" android:name="com.cxincx.jz.detail.DetailSplitActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/account_type_select" android:name="com.cxincx.jz.account.AccountTypeSelectActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/account_type_custom" android:name="com.cxincx.jz.account.AccountTypeCreateActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.account.AccountEditActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.account.AccountBankSelectActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/account_action_sort" android:name="com.cxincx.jz.account.AccountSortActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/account_action_sort_group" android:name="com.cxincx.jz.account.AccountGroupSortActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.account.AccountDetailActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/account_hidden" android:name="com.cxincx.jz.account.AccountListActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/app_name" android:launchMode="singleTop" android:name="com.cxincx.jz.detail.search.SearchActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
-        <activity android:exported="true" android:label="@string/app_name" android:name="com.cxincx.jz.detail.search.RefundSearchActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
-        <activity android:label="@string/menu_recycle" android:name="com.cxincx.jz.setting.recycle.RecycleTypeActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/recycle_label_detail" android:name="com.cxincx.jz.setting.recycle.RecycleForDetailActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/recycle_label_book" android:name="com.cxincx.jz.setting.recycle.RecycleForBookActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/recycle_label_account" android:name="com.cxincx.jz.setting.recycle.RecycleForAccountActivity" android:screenOrientation="portrait" />
-        <activity android:label="" android:name="com.cxincx.jz.chart.ChartListActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/menu_setting" android:name="com.cxincx.jz.setting.SettingHomeActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_font_scale" android:name="com.cxincx.jz.setting.SettingFontScaleActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_app_more" android:name="com.cxincx.jz.setting.SettingMoreActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_lock" android:name="com.cxincx.jz.setting.SettingLockActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_notify_activity" android:name="com.cxincx.jz.setting.SettingNotifyActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_contact" android:name="com.cxincx.jz.setting.AboutActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/menu_backup" android:launchMode="singleTop" android:name="com.cxincx.jz.setting.backup.BackupActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/backup_web_login_label" android:launchMode="singleTop" android:name="com.cxincx.jz.setting.backup.WebDavSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="" android:launchMode="singleTop" android:name="com.cxincx.jz.setting.backup.BackupLoginActivity" android:screenOrientation="portrait" />
-        <activity android:exported="true" android:label="@string/menu_export" android:launchMode="singleTask" android:name="com.cxincx.jz.setting.export.ExportImportHomeActivity" android:screenOrientation="portrait">
+        <activity android:exported="false" android:name="com.ledger.jz.ui.ThemeStoreActivity" android:screenOrientation="portrait" />
+        <activity android:launchMode="singleTask" android:name="com.ledger.jz.main.MainActivity" android:screenOrientation="portrait" />
+        <activity android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.ledger.jz.detail.DetailCreateActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan|stateHidden" />
+        <activity android:label="@string/budget_label_home" android:name="com.ledger.jz.main.budget.BudgetActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.setting.type.TypeManageActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.setting.type.BigTypeSelectActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/detail_type_title" android:name="com.ledger.jz.setting.type.CommonlyTypeActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_member" android:name="com.ledger.jz.setting.member.MemberManageActivity" android:screenOrientation="portrait" />
+        <activity android:label="" android:name="com.ledger.jz.detail.DetailListActivity" android:screenOrientation="portrait" />
+        <activity android:label="" android:name="com.ledger.jz.chart.ChartDetailListActivity" android:screenOrientation="portrait" />
+        <activity android:label="" android:name="com.ledger.jz.detail.DetailLinkActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/detail_split" android:name="com.ledger.jz.detail.DetailSplitActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/account_type_select" android:name="com.ledger.jz.account.AccountTypeSelectActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/account_type_custom" android:name="com.ledger.jz.account.AccountTypeCreateActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.account.AccountEditActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.account.AccountBankSelectActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/account_action_sort" android:name="com.ledger.jz.account.AccountSortActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/account_action_sort_group" android:name="com.ledger.jz.account.AccountGroupSortActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.account.AccountDetailActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/account_hidden" android:name="com.ledger.jz.account.AccountListActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/app_name" android:launchMode="singleTop" android:name="com.ledger.jz.detail.search.SearchActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
+        <activity android:exported="true" android:label="@string/app_name" android:name="com.ledger.jz.detail.search.RefundSearchActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
+        <activity android:label="@string/menu_recycle" android:name="com.ledger.jz.setting.recycle.RecycleTypeActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/recycle_label_detail" android:name="com.ledger.jz.setting.recycle.RecycleForDetailActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/recycle_label_book" android:name="com.ledger.jz.setting.recycle.RecycleForBookActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/recycle_label_account" android:name="com.ledger.jz.setting.recycle.RecycleForAccountActivity" android:screenOrientation="portrait" />
+        <activity android:label="" android:name="com.ledger.jz.chart.ChartListActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/menu_setting" android:name="com.ledger.jz.setting.SettingHomeActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_font_scale" android:name="com.ledger.jz.setting.SettingFontScaleActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_app_more" android:name="com.ledger.jz.setting.SettingMoreActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_lock" android:name="com.ledger.jz.setting.SettingLockActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_notify_activity" android:name="com.ledger.jz.setting.SettingNotifyActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_contact" android:name="com.ledger.jz.setting.AboutActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/menu_backup" android:launchMode="singleTop" android:name="com.ledger.jz.setting.backup.BackupActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/backup_web_login_label" android:launchMode="singleTop" android:name="com.ledger.jz.setting.backup.WebDavSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="" android:launchMode="singleTop" android:name="com.ledger.jz.setting.backup.BackupLoginActivity" android:screenOrientation="portrait" />
+        <activity android:exported="true" android:label="@string/menu_export" android:launchMode="singleTask" android:name="com.ledger.jz.setting.export.ExportImportHomeActivity" android:screenOrientation="portrait">
             <intent-filter android:label="@string/setting_import_label">
                 <action android:name="android.intent.action.SEND" />
                 <action android:name="android.intent.action.VIEW" />
@@ -156,115 +156,115 @@
             </intent-filter>
         </activity>
         
-        <activity android:label="" android:name="com.cxincx.jz.setting.HelpActivity" android:screenOrientation="portrait" />
-        <activity android:label="" android:name="com.cxincx.jz.widget.CommonWebViewActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_create_title2" android:name="com.cxincx.jz.setting.DetailCreateSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="" android:name="com.ledger.jz.setting.HelpActivity" android:screenOrientation="portrait" />
+        <activity android:label="" android:name="com.ledger.jz.widget.CommonWebViewActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_create_title2" android:name="com.ledger.jz.setting.DetailCreateSettingActivity" android:screenOrientation="portrait" />
         
-        <activity android:label="@string/notify_channel_auto_create" android:launchMode="singleTop" android:name="com.cxincx.jz.setting.auto.AutoSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="识别卡片设置" android:name="com.cxincx.jz.setting.auto.AutoCardSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="AI 识别设置" android:name="com.cxincx.jz.setting.auto.AutoAiSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="截屏识别设置" android:name="com.cxincx.jz.setting.auto.AutoOcrSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="通知栏识别设置" android:name="com.cxincx.jz.setting.auto.AutoNotificationSettingActivity" android:screenOrientation="portrait" />
-        <service android:exported="true" android:label="记账通知栏识别" android:name="com.cxincx.jz.setting.auto.service.BillNotificationListenerService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+        <activity android:label="@string/notify_channel_auto_create" android:launchMode="singleTop" android:name="com.ledger.jz.setting.auto.AutoSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="识别卡片设置" android:name="com.ledger.jz.setting.auto.AutoCardSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="AI 识别设置" android:name="com.ledger.jz.setting.auto.AutoAiSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="截屏识别设置" android:name="com.ledger.jz.setting.auto.AutoOcrSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="通知栏识别设置" android:name="com.ledger.jz.setting.auto.AutoNotificationSettingActivity" android:screenOrientation="portrait" />
+        <service android:exported="true" android:label="记账通知栏识别" android:name="com.ledger.jz.setting.auto.service.BillNotificationListenerService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
             <intent-filter>
                 <action android:name="android.service.notification.NotificationListenerService" />
             </intent-filter>
         </service>
-        <activity android:exported="true" android:label="@string/bx_action_name" android:name="com.cxincx.jz.setting.bx.BxActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/bx" android:name="com.cxincx.jz.setting.bx.BxConfirmActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_home_data" android:name="com.cxincx.jz.setting.HomeDataSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_app_widget_title" android:name="com.cxincx.jz.setting.AppWidgetDataSettingActivity" android:screenOrientation="portrait" />
-        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/setting_miui_widget_title" android:launchMode="singleTask" android:name="com.cxincx.jz.setting.MiuiWidgetDataSettingActivity" android:screenOrientation="portrait" android:taskAffinity=":miui_setting">
+        <activity android:exported="true" android:label="@string/bx_action_name" android:name="com.ledger.jz.setting.bx.BxActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/bx" android:name="com.ledger.jz.setting.bx.BxConfirmActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_home_data" android:name="com.ledger.jz.setting.HomeDataSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_app_widget_title" android:name="com.ledger.jz.setting.AppWidgetDataSettingActivity" android:screenOrientation="portrait" />
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/setting_miui_widget_title" android:launchMode="singleTask" android:name="com.ledger.jz.setting.MiuiWidgetDataSettingActivity" android:screenOrientation="portrait" android:taskAffinity=":miui_setting">
             <meta-data android:name="miuiWidgetTransitionAnimation" android:value="false" />
             <intent-filter>
-                <data android:host="com.cxincx.jz" android:path="/setting/MiuiWidgetDataSettingActivity" android:scheme="jz" />
+                <data android:host="com.ledger.jz" android:path="/setting/MiuiWidgetDataSettingActivity" android:scheme="jz" />
                 <action android:name="android.intent.action.VIEW" />
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
-        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/setting_miui_widget_title" android:launchMode="singleTask" android:name="com.cxincx.jz.setting.MiuiWidgetDataSettingActivity2" android:screenOrientation="portrait" android:taskAffinity=":miui_setting2">
+        <activity android:excludeFromRecents="true" android:exported="true" android:label="@string/setting_miui_widget_title" android:launchMode="singleTask" android:name="com.ledger.jz.setting.MiuiWidgetDataSettingActivity2" android:screenOrientation="portrait" android:taskAffinity=":miui_setting2">
             <meta-data android:name="miuiWidgetTransitionAnimation" android:value="false" />
             <intent-filter>
-                <data android:host="com.cxincx.jz" android:path="/setting/MiuiWidgetDataSettingActivity2" android:scheme="jz" />
+                <data android:host="com.ledger.jz" android:path="/setting/MiuiWidgetDataSettingActivity2" android:scheme="jz" />
                 <action android:name="android.intent.action.VIEW" />
                 <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
-        <activity android:label="@string/cycle_title" android:name="com.cxincx.jz.setting.cycle.CycleActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/cycle_add_cycle" android:name="com.cxincx.jz.setting.cycle.CycleEditActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/cycle_menu_installment" android:name="com.cxincx.jz.setting.cycle.InstallmentCreateActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/cycle_installment_detail" android:name="com.cxincx.jz.setting.cycle.InstallmentDetailActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/cycle_list_title" android:name="com.cxincx.jz.setting.cycle.CycleListActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/book_title" android:name="com.cxincx.jz.book.BookManageActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/book_add" android:name="com.cxincx.jz.book.BookEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
-        <activity android:label="@string/auto_account_setting" android:name="com.cxincx.jz.setting.auto.AutoAccountSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/import_account" android:name="com.cxincx.jz.setting.export.ImportAccountActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/import_detail_default_title" android:name="com.cxincx.jz.setting.export.ImportDetailActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/import_manage" android:name="com.cxincx.jz.setting.export.ImportManageActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/detail_refund" android:name="com.cxincx.jz.detail.DetailRefundActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/batch_edit" android:name="com.cxincx.jz.detail.DetailBatchEditActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/account_chart_label" android:name="com.cxincx.jz.account.AccountChartActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_item_show_image" android:name="com.cxincx.jz.detail.DetailPhotoActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.setting.type.TypeEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
-        <activity android:label="@string/account_icon" android:name="com.cxincx.jz.account.AccountIconActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_tag" android:name="com.cxincx.jz.setting.tag.TagManageActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_shop" android:name="com.cxincx.jz.setting.shop.ShopManageActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.setting.shop.ShopEditActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.setting.member.MemberEditActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/detail_member_icon_title" android:name="com.cxincx.jz.setting.member.MemberIconActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.setting.tag.TagGroupEditActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.setting.shop.ShopGroupEditActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.setting.tag.TagEditActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/search_filter" android:name="com.cxincx.jz.detail.search.SearchFilterActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.detail.search.SearchFilterSelectActivity" android:screenOrientation="portrait" />
-        <activity android:label="" android:name="com.cxincx.jz.detail.DetailCalendarActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/account_sort_manage" android:name="com.cxincx.jz.account.AccountSortHomeActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_detail_style" android:name="com.cxincx.jz.setting.DetailStyleSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_chart_home" android:name="com.cxincx.jz.setting.ChartHomeSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_chart" android:name="com.cxincx.jz.setting.SettingChartActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_create_title" android:name="com.cxincx.jz.setting.SettingCreateActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_display" android:name="com.cxincx.jz.setting.SettingThemeActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_book" android:name="com.cxincx.jz.setting.SettingBookActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_bx" android:name="com.cxincx.jz.setting.BxSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_link" android:name="com.cxincx.jz.setting.LinkSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/lock_title" android:launchMode="singleTop" android:name="com.cxincx.jz.setting.lock.LockActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/cycle_title" android:name="com.ledger.jz.setting.cycle.CycleActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/cycle_add_cycle" android:name="com.ledger.jz.setting.cycle.CycleEditActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/cycle_menu_installment" android:name="com.ledger.jz.setting.cycle.InstallmentCreateActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/cycle_installment_detail" android:name="com.ledger.jz.setting.cycle.InstallmentDetailActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/cycle_list_title" android:name="com.ledger.jz.setting.cycle.CycleListActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/book_title" android:name="com.ledger.jz.book.BookManageActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/book_add" android:name="com.ledger.jz.book.BookEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
+        <activity android:label="@string/auto_account_setting" android:name="com.ledger.jz.setting.auto.AutoAccountSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/import_account" android:name="com.ledger.jz.setting.export.ImportAccountActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/import_detail_default_title" android:name="com.ledger.jz.setting.export.ImportDetailActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/import_manage" android:name="com.ledger.jz.setting.export.ImportManageActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/detail_refund" android:name="com.ledger.jz.detail.DetailRefundActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/batch_edit" android:name="com.ledger.jz.detail.DetailBatchEditActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/account_chart_label" android:name="com.ledger.jz.account.AccountChartActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_item_show_image" android:name="com.ledger.jz.detail.DetailPhotoActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.setting.type.TypeEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
+        <activity android:label="@string/account_icon" android:name="com.ledger.jz.account.AccountIconActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_tag" android:name="com.ledger.jz.setting.tag.TagManageActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_shop" android:name="com.ledger.jz.setting.shop.ShopManageActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.setting.shop.ShopEditActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.setting.member.MemberEditActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/detail_member_icon_title" android:name="com.ledger.jz.setting.member.MemberIconActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.setting.tag.TagGroupEditActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.setting.shop.ShopGroupEditActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.setting.tag.TagEditActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/search_filter" android:name="com.ledger.jz.detail.search.SearchFilterActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.detail.search.SearchFilterSelectActivity" android:screenOrientation="portrait" />
+        <activity android:label="" android:name="com.ledger.jz.detail.DetailCalendarActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/account_sort_manage" android:name="com.ledger.jz.account.AccountSortHomeActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_detail_style" android:name="com.ledger.jz.setting.DetailStyleSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_chart_home" android:name="com.ledger.jz.setting.ChartHomeSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_chart" android:name="com.ledger.jz.setting.SettingChartActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_create_title" android:name="com.ledger.jz.setting.SettingCreateActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_display" android:name="com.ledger.jz.setting.SettingThemeActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_book" android:name="com.ledger.jz.setting.SettingBookActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_bx" android:name="com.ledger.jz.setting.BxSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_link" android:name="com.ledger.jz.setting.LinkSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/lock_title" android:launchMode="singleTop" android:name="com.ledger.jz.setting.lock.LockActivity" android:screenOrientation="portrait" />
         
-        <activity android:label="@string/book_cover_title" android:name="com.cxincx.jz.book.BookCoverActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_feature" android:name="com.cxincx.jz.setting.FeatureSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/detail_refund_list" android:name="com.cxincx.jz.detail.DetailRefundListActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.account.AccountDetailCheckActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.main.budget.BudgetEditActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/budget_transfer_label_speeding" android:name="com.cxincx.jz.main.budget.BudgetTransferActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/budget_create_icon" android:name="com.cxincx.jz.setting.type.TypeIconActivity" android:screenOrientation="portrait" />
-        <activity android:exported="true" android:label="@string/pre_title" android:name="com.cxincx.jz.detail.PreActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/pre_income_confirm" android:name="com.cxincx.jz.detail.PreIncomeConfirmActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/sms_list_title" android:launchMode="singleTop" android:name="com.cxincx.jz.setting.auto.SmsActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/sms_filter" android:name="com.cxincx.jz.setting.auto.SmsFilterActivity" android:screenOrientation="portrait" />
-        <activity android:name="com.cxincx.jz.setting.auto.AutoCustomPkgActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/currency_label" android:launchMode="singleTop" android:name="com.cxincx.jz.setting.currency.CurrencyManageActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/currency_edit_label" android:name="com.cxincx.jz.setting.currency.CurrencyEditActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/currency_detail" android:name="com.cxincx.jz.detail.widget.DetailCurrencyActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/template_add_title" android:name="com.cxincx.jz.detail.DetailTemplateCreateActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
-        <activity android:label="@string/credit_fee_label" android:name="com.cxincx.jz.account.CreditManageFeeActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/book_cover_title" android:name="com.ledger.jz.book.BookCoverActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_feature" android:name="com.ledger.jz.setting.FeatureSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/detail_refund_list" android:name="com.ledger.jz.detail.DetailRefundListActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.account.AccountDetailCheckActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.main.budget.BudgetEditActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/budget_transfer_label_speeding" android:name="com.ledger.jz.main.budget.BudgetTransferActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/budget_create_icon" android:name="com.ledger.jz.setting.type.TypeIconActivity" android:screenOrientation="portrait" />
+        <activity android:exported="true" android:label="@string/pre_title" android:name="com.ledger.jz.detail.PreActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/pre_income_confirm" android:name="com.ledger.jz.detail.PreIncomeConfirmActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/sms_list_title" android:launchMode="singleTop" android:name="com.ledger.jz.setting.auto.SmsActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/sms_filter" android:name="com.ledger.jz.setting.auto.SmsFilterActivity" android:screenOrientation="portrait" />
+        <activity android:name="com.ledger.jz.setting.auto.AutoCustomPkgActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/currency_label" android:launchMode="singleTop" android:name="com.ledger.jz.setting.currency.CurrencyManageActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/currency_edit_label" android:name="com.ledger.jz.setting.currency.CurrencyEditActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/currency_detail" android:name="com.ledger.jz.detail.widget.DetailCurrencyActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/template_add_title" android:name="com.ledger.jz.detail.DetailTemplateCreateActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustNothing" />
+        <activity android:label="@string/credit_fee_label" android:name="com.ledger.jz.account.CreditManageFeeActivity" android:screenOrientation="portrait" />
         
-        <activity android:label="@string/auto_notify_label2" android:name="com.cxincx.jz.setting.AutoNotifySettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/auto_config_label" android:name="com.cxincx.jz.setting.auto.AutoConfigActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/auto_draft" android:name="com.cxincx.jz.setting.auto.AutoDraftActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/auto_type_setting" android:name="com.cxincx.jz.setting.auto.AutoDefaultTypeActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/book_template" android:name="com.cxincx.jz.book.BookTemplateActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/account_balance_notify_title" android:name="com.cxincx.jz.account.AccountBalanceNotifyActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/account_create_expire_title" android:name="com.cxincx.jz.account.AccountExpireNotifyActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/budget_label" android:name="com.cxincx.jz.main.budget.BudgetDetailActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/detail_action_title" android:name="com.cxincx.jz.setting.DetailActionSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/cycle_family" android:name="com.cxincx.jz.setting.cycle.FamilyCardActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/detail_location_edit" android:name="com.cxincx.jz.detail.location.LocationEditActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_remark_setting" android:name="com.cxincx.jz.detail.setting.DetailRemarkSettingActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/setting_remark_common" android:name="com.cxincx.jz.detail.setting.DetailCommonRemarkManageActivity" android:screenOrientation="portrait" />
-        <activity android:label="@string/home_sum" android:name="com.cxincx.jz.main.entry.QuickEntryActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/auto_notify_label2" android:name="com.ledger.jz.setting.AutoNotifySettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/auto_config_label" android:name="com.ledger.jz.setting.auto.AutoConfigActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/auto_draft" android:name="com.ledger.jz.setting.auto.AutoDraftActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/auto_type_setting" android:name="com.ledger.jz.setting.auto.AutoDefaultTypeActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/book_template" android:name="com.ledger.jz.book.BookTemplateActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/account_balance_notify_title" android:name="com.ledger.jz.account.AccountBalanceNotifyActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/account_create_expire_title" android:name="com.ledger.jz.account.AccountExpireNotifyActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/budget_label" android:name="com.ledger.jz.main.budget.BudgetDetailActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/detail_action_title" android:name="com.ledger.jz.setting.DetailActionSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/cycle_family" android:name="com.ledger.jz.setting.cycle.FamilyCardActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/detail_location_edit" android:name="com.ledger.jz.detail.location.LocationEditActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_remark_setting" android:name="com.ledger.jz.detail.setting.DetailRemarkSettingActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/setting_remark_common" android:name="com.ledger.jz.detail.setting.DetailCommonRemarkManageActivity" android:screenOrientation="portrait" />
+        <activity android:label="@string/home_sum" android:name="com.ledger.jz.main.entry.QuickEntryActivity" android:screenOrientation="portrait" />
         <activity android:name="com.yalantis.ucrop.UCropActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
-<activity android:configChanges="fontScale|keyboard|keyboardHidden|locale|mcc|mnc|orientation|uiMode" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.cxincx.jz.detail.scheme.SchemeActivity" android:taskAffinity=":scheme" android:theme="@android:style/Theme.NoDisplay" android:windowSoftInputMode="adjustNothing|stateAlwaysHidden">
+<activity android:configChanges="fontScale|keyboard|keyboardHidden|locale|mcc|mnc|orientation|uiMode" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.ledger.jz.detail.scheme.SchemeActivity" android:taskAffinity=":scheme" android:theme="@android:style/Theme.NoDisplay" android:windowSoftInputMode="adjustNothing|stateAlwaysHidden">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.BROWSABLE" />
@@ -282,38 +282,38 @@
             <meta-data android:name="android.accessibilityservice" android:resource="@xml/auto_service_config" />
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="business" />
         </service>
-        <service android:foregroundServiceType="specialUse" android:name="com.cxincx.jz.setting.backup.worker.BackupService">
+        <service android:foregroundServiceType="specialUse" android:name="com.ledger.jz.setting.backup.worker.BackupService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="backup" />
         </service>
-        <service android:foregroundServiceType="specialUse" android:name="com.cxincx.jz.setting.backup.worker.BackupTipService">
+        <service android:foregroundServiceType="specialUse" android:name="com.ledger.jz.setting.backup.worker.BackupTipService">
             <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="backup" />
         </service>
-        <receiver android:exported="true" android:name="com.cxincx.jz.setting.auto.service.SmsBroadcastReceiver" android:permission="android.permission.BROADCAST_SMS">
+        <receiver android:exported="true" android:name="com.ledger.jz.setting.auto.service.SmsBroadcastReceiver" android:permission="android.permission.BROADCAST_SMS">
             <intent-filter android:priority="1000">
                 <action android:name="android.provider.Telephony.SMS_RECEIVED" />
             </intent-filter>
         </receiver>
-        <service android:exported="true" android:icon="@drawable/ic_action_eco" android:label="@string/tile_create" android:name="com.cxincx.jz.setting.push.tile.DetailCreateTile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+        <service android:exported="true" android:icon="@drawable/ic_action_eco" android:label="@string/tile_create" android:name="com.ledger.jz.setting.push.tile.DetailCreateTile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>
         </service>
-        <service android:exported="true" android:icon="@drawable/ic_template_tile" android:label="@string/template_label" android:name="com.cxincx.jz.setting.push.tile.DetailTemplateTile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+        <service android:exported="true" android:icon="@drawable/ic_template_tile" android:label="@string/template_label" android:name="com.ledger.jz.setting.push.tile.DetailTemplateTile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>
         </service>
-        <service android:exported="true" android:icon="@drawable/ic_action_search" android:label="@string/tile_search" android:name="com.cxincx.jz.setting.push.tile.SearchTile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+        <service android:exported="true" android:icon="@drawable/ic_action_search" android:label="@string/tile_search" android:name="com.ledger.jz.setting.push.tile.SearchTile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>
         </service>
-        <service android:exported="true" android:icon="@drawable/ic_tile_ocr" android:label="@string/tile_ocr" android:name="com.cxincx.jz.setting.push.tile.OcrCaptureTile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+        <service android:exported="true" android:icon="@drawable/ic_tile_ocr" android:label="@string/tile_ocr" android:name="com.ledger.jz.setting.push.tile.OcrCaptureTile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
             <intent-filter>
                 <action android:name="android.service.quicksettings.action.QS_TILE" />
             </intent-filter>
         </service>
-        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.cxincx.jz.setting.push.tile.OcrTriggerActivity" android:noHistory="true" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleInstance" android:name="com.ledger.jz.setting.push.tile.OcrTriggerActivity" android:noHistory="true" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar" />
         <uses-library android:name="org.apache.http.legacy" android:required="false" />
         
         
@@ -386,7 +386,7 @@
                 <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
             </intent-filter>
         </receiver>
-    <activity android:name="com.cxincx.jz.about.FreeEditionActivity" android:exported="false" /></application>
+    <activity android:name="com.ledger.jz.about.FreeEditionActivity" android:exported="false" /></application>
     <uses-permission android:name="android.permission.READ_PHONE_STATE" />
     <uses-permission android:name="android.permission.GET_TASKS" />
 </manifest>

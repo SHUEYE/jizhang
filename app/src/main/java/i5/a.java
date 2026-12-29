@@ -3,8 +3,8 @@ package i5;
 import android.text.TextUtils;
 import android.view.View;
 import androidx.appcompat.app.AlertDialog;
-import com.cxincx.base.activity.BaseActivity;
-import com.cxincx.jz.setting.update.VersionModel;
+import com.ledger.base.activity.BaseActivity;
+import com.ledger.jz.setting.update.VersionModel;
 import kotlin.collections.c0;
 
 /* JADX INFO: loaded from: classes3.dex */
@@ -29,7 +29,7 @@ public final class a implements View.OnClickListener {
         boolean zIsEmpty = TextUtils.isEmpty(versionModel.getUrl());
         BaseActivity baseActivity = this.f6498b;
         if (zIsEmpty) {
-            com.cxincx.jz.utils.a.d(baseActivity, true);
+            com.ledger.jz.utils.a.d(baseActivity, true);
         } else {
             c0.j(baseActivity, versionModel.getUrl());
         }

@@ -1,6 +1,6 @@
 package s4;
 
-import com.cxincx.base.activity.BaseApplication;
+import com.ledger.base.activity.BaseApplication;
 import java.util.ArrayList;
 
 /* JADX INFO: loaded from: classes3.dex */
@@ -36,28 +36,28 @@ public abstract class d {
 
     public static String b(int i10) {
         if (i10 == 1) {
-            return BaseApplication.f1092a.getString(com.cxincx.jz.R.string.import_wx);
+            return BaseApplication.f1092a.getString(com.ledger.jz.R.string.import_wx);
         }
         if (i10 == 2) {
-            return BaseApplication.f1092a.getString(com.cxincx.jz.R.string.import_alipay);
+            return BaseApplication.f1092a.getString(com.ledger.jz.R.string.import_alipay);
         }
         if (i10 == 3) {
-            return BaseApplication.f1092a.getResources().getStringArray(com.cxincx.jz.R.array.import_other)[2];
+            return BaseApplication.f1092a.getResources().getStringArray(com.ledger.jz.R.array.import_other)[2];
         }
         if (i10 == 4) {
-            return BaseApplication.f1092a.getResources().getStringArray(com.cxincx.jz.R.array.import_other)[3];
+            return BaseApplication.f1092a.getResources().getStringArray(com.ledger.jz.R.array.import_other)[3];
         }
         switch (i10) {
             case 80:
-                return BaseApplication.f1092a.getResources().getStringArray(com.cxincx.jz.R.array.import_other)[0];
+                return BaseApplication.f1092a.getResources().getStringArray(com.ledger.jz.R.array.import_other)[0];
             case 81:
-                return BaseApplication.f1092a.getResources().getStringArray(com.cxincx.jz.R.array.import_other)[1];
+                return BaseApplication.f1092a.getResources().getStringArray(com.ledger.jz.R.array.import_other)[1];
             case 82:
-                return BaseApplication.f1092a.getResources().getStringArray(com.cxincx.jz.R.array.import_other)[4];
+                return BaseApplication.f1092a.getResources().getStringArray(com.ledger.jz.R.array.import_other)[4];
             case 83:
-                return BaseApplication.f1092a.getString(com.cxincx.jz.R.string.import_jz);
+                return BaseApplication.f1092a.getString(com.ledger.jz.R.string.import_jz);
             default:
-                return BaseApplication.f1092a.getString(com.cxincx.jz.R.string.import_custom);
+                return BaseApplication.f1092a.getString(com.ledger.jz.R.string.import_custom);
         }
     }
 

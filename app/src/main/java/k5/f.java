@@ -7,20 +7,20 @@ import android.text.TextUtils;
 import android.widget.RemoteViews;
 import com.bumptech.glide.Glide;
 import com.bumptech.glide.request.target.AppWidgetTarget;
-import com.cxincx.jz.core.db.q;
+import com.ledger.jz.core.db.q;
 import com.bumptech.glide.RequestBuilder;
 import com.bumptech.glide.load.DecodeFormat;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.entity.AccountBookEntity;
-import com.cxincx.jz.entity.ConfigEntity;
-import com.cxincx.jz.widget.appwidget.BaseAppWidget;
-import com.cxincx.jz.widget.appwidget.MiuiWidget;
-import com.cxincx.jz.widget.appwidget.MiuiWidget2;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.entity.AccountBookEntity;
+import com.ledger.jz.entity.ConfigEntity;
+import com.ledger.jz.widget.appwidget.BaseAppWidget;
+import com.ledger.jz.widget.appwidget.MiuiWidget;
+import com.ledger.jz.widget.appwidget.MiuiWidget2;
 import com.umeng.analytics.pro.bv;
 import java.util.concurrent.Executor;
 
 /* JADX INFO: loaded from: classes3.dex */
-public final class f extends com.cxincx.jz.core.db.a {
+public final class f extends com.ledger.jz.core.db.a {
     public final /* synthetic */ ConfigEntity.DataConfig d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
@@ -44,9 +44,9 @@ public final class f extends com.cxincx.jz.core.db.a {
         }
         w0.d dVar = MiuiWidget.f2442a;
         ConfigEntity.DataConfig dataConfig = this.d;
-        dVar.f9213b = com.cxincx.jz.utils.b.g(q.o(dataConfig.f1789a1, dataConfig.getBook()));
-        MiuiWidget.f2442a.c = com.cxincx.jz.utils.b.g(q.o(dataConfig.f1790a2, dataConfig.getBook()));
-        MiuiWidget.f2442a.d = com.cxincx.jz.utils.b.g(q.o(dataConfig.a3, dataConfig.getBook()));
+        dVar.f9213b = com.ledger.jz.utils.b.g(q.o(dataConfig.f1789a1, dataConfig.getBook()));
+        MiuiWidget.f2442a.c = com.ledger.jz.utils.b.g(q.o(dataConfig.f1790a2, dataConfig.getBook()));
+        MiuiWidget.f2442a.d = com.ledger.jz.utils.b.g(q.o(dataConfig.a3, dataConfig.getBook()));
         if (MiuiWidget.f2443b != -1) {
             return null;
         }
@@ -105,24 +105,24 @@ public final class f extends com.cxincx.jz.core.db.a {
             j7.c.a("MIUIWidget2 updateView id:" + i15 + " true");
             if (MiuiWidget.f2443b == i13) {
                 Bundle appWidgetOptions = appWidgetManager.getAppWidgetOptions(i15);
-                appWidgetOptions.putString("miuiEditUri", "jz://com.cxincx.jz/setting/MiuiWidgetDataSettingActivity2");
+                appWidgetOptions.putString("miuiEditUri", "jz://com.ledger.jz/setting/MiuiWidgetDataSettingActivity2");
                 appWidgetManager.updateAppWidgetOptions(i15, appWidgetOptions);
             }
-            RemoteViews remoteViews = new RemoteViews(context.getPackageName(), com.cxincx.jz.R.layout.miui_widget_layout2);
+            RemoteViews remoteViews = new RemoteViews(context.getPackageName(), com.ledger.jz.R.layout.miui_widget_layout2);
             AccountBookEntity bookEntity = dataConfig.getBookEntity();
-            remoteViews.setTextViewText(com.cxincx.jz.R.id.tv_book, bookEntity.name);
+            remoteViews.setTextViewText(com.ledger.jz.R.id.tv_book, bookEntity.name);
             BaseApplication baseApplication = BaseApplication.f1092a;
             String strR = bookEntity.icon;
             try {
                 i10 = i13;
                 try {
-                    AppWidgetTarget aVar = new AppWidgetTarget(baseApplication, com.cxincx.jz.R.id.img, remoteViews, i15);
+                    AppWidgetTarget aVar = new AppWidgetTarget(baseApplication, com.ledger.jz.R.id.img, remoteViews, i15);
                     boolean zIsEmpty = TextUtils.isEmpty(strR);
                     if (zIsEmpty) {
-                        Glide.with(baseApplication).asBitmap().load(Integer.valueOf(com.cxincx.jz.R.drawable.home0)).format(DecodeFormat.PREFER_RGB_565).into(aVar);
+                        Glide.with(baseApplication).asBitmap().load(Integer.valueOf(com.ledger.jz.R.drawable.home0)).format(DecodeFormat.PREFER_RGB_565).into(aVar);
                     } else if (bv.aD.equals(strR)) {
                         Glide.with(baseApplication).clear(aVar);
-                        remoteViews.setImageViewResource(com.cxincx.jz.R.id.img, com.cxincx.jz.R.drawable.home_top);
+                        remoteViews.setImageViewResource(com.ledger.jz.R.id.img, com.ledger.jz.R.drawable.home_top);
                     } else if (strR.startsWith("home")) {
                         int iHashCode = strR.hashCode();
                         switch (iHashCode) {
@@ -243,55 +243,55 @@ public final class f extends com.cxincx.jz.core.db.a {
                         }
                         switch (i11) {
                             case 0:
-                                i12 = com.cxincx.jz.R.drawable.home1;
+                                i12 = com.ledger.jz.R.drawable.home1;
                                 break;
                             case 1:
-                                i12 = com.cxincx.jz.R.drawable.home2;
+                                i12 = com.ledger.jz.R.drawable.home2;
                                 break;
                             case 2:
-                                i12 = com.cxincx.jz.R.drawable.home3;
+                                i12 = com.ledger.jz.R.drawable.home3;
                                 break;
                             case 3:
-                                i12 = com.cxincx.jz.R.drawable.home4;
+                                i12 = com.ledger.jz.R.drawable.home4;
                                 break;
                             case 4:
-                                i12 = com.cxincx.jz.R.drawable.home5;
+                                i12 = com.ledger.jz.R.drawable.home5;
                                 break;
                             case 5:
-                                i12 = com.cxincx.jz.R.drawable.home6;
+                                i12 = com.ledger.jz.R.drawable.home6;
                                 break;
                             case 6:
-                                i12 = com.cxincx.jz.R.drawable.home7;
+                                i12 = com.ledger.jz.R.drawable.home7;
                                 break;
                             case 7:
-                                i12 = com.cxincx.jz.R.drawable.home8;
+                                i12 = com.ledger.jz.R.drawable.home8;
                                 break;
                             case 8:
-                                i12 = com.cxincx.jz.R.drawable.home9;
+                                i12 = com.ledger.jz.R.drawable.home9;
                                 break;
                             case 9:
-                                i12 = com.cxincx.jz.R.drawable.home10;
+                                i12 = com.ledger.jz.R.drawable.home10;
                                 break;
                             case 10:
-                                i12 = com.cxincx.jz.R.drawable.home11;
+                                i12 = com.ledger.jz.R.drawable.home11;
                                 break;
                             case 11:
-                                i12 = com.cxincx.jz.R.drawable.home12;
+                                i12 = com.ledger.jz.R.drawable.home12;
                                 break;
                             case 12:
-                                i12 = com.cxincx.jz.R.drawable.home13;
+                                i12 = com.ledger.jz.R.drawable.home13;
                                 break;
                             case 13:
-                                i12 = com.cxincx.jz.R.drawable.home14;
+                                i12 = com.ledger.jz.R.drawable.home14;
                                 break;
                             case 14:
-                                i12 = com.cxincx.jz.R.drawable.home16;
+                                i12 = com.ledger.jz.R.drawable.home16;
                                 break;
                             case 15:
-                                i12 = com.cxincx.jz.R.drawable.home17;
+                                i12 = com.ledger.jz.R.drawable.home17;
                                 break;
                             default:
-                                i12 = com.cxincx.jz.R.drawable.home0;
+                                i12 = com.ledger.jz.R.drawable.home0;
                                 break;
                         }
                         Glide.with(baseApplication).asBitmap().load(Integer.valueOf(i12)).format(DecodeFormat.PREFER_RGB_565).into(aVar);
@@ -299,9 +299,9 @@ public final class f extends com.cxincx.jz.core.db.a {
                         if (!strR.startsWith("http")) {
                             strR = h1.a.r(strR);
                         }
-                        Glide.with(baseApplication).asBitmap().load(strR).format(DecodeFormat.PREFER_RGB_565).placeholder(com.cxincx.jz.R.drawable.home0).into(aVar);
+                        Glide.with(baseApplication).asBitmap().load(strR).format(DecodeFormat.PREFER_RGB_565).placeholder(com.ledger.jz.R.drawable.home0).into(aVar);
                     } else {
-                        Glide.with(baseApplication).asBitmap().load(Integer.valueOf(com.cxincx.jz.R.drawable.home0)).format(DecodeFormat.PREFER_RGB_565).into(aVar);
+                        Glide.with(baseApplication).asBitmap().load(Integer.valueOf(com.ledger.jz.R.drawable.home0)).format(DecodeFormat.PREFER_RGB_565).into(aVar);
                     }
                 } catch (Exception e2) {
                     e2.printStackTrace();
@@ -310,28 +310,28 @@ public final class f extends com.cxincx.jz.core.db.a {
                 e5.printStackTrace();
                 i10 = i13;
             }
-            remoteViews.setViewVisibility(com.cxincx.jz.R.id.img_mask, 0);
-            remoteViews.setViewVisibility(com.cxincx.jz.R.id.empty0, 8);
+            remoteViews.setViewVisibility(com.ledger.jz.R.id.img_mask, 0);
+            remoteViews.setViewVisibility(com.ledger.jz.R.id.empty0, 8);
             if (MiuiWidget.f2442a != null) {
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.tv_left_title, 0);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.layout_left_value, 0);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.layout2, 0);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.layout3, 0);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.empty1, 8);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.layout_empty, 8);
-                MiuiWidget.c(remoteViews, com.cxincx.jz.R.id.tv_left_value, com.cxincx.jz.R.id.tv_left_value2, MiuiWidget.f2442a.f9213b);
-                MiuiWidget.c(remoteViews, com.cxincx.jz.R.id.tv_center_value, com.cxincx.jz.R.id.tv_center_value2, MiuiWidget.f2442a.c);
-                MiuiWidget.c(remoteViews, com.cxincx.jz.R.id.tv_right_value, com.cxincx.jz.R.id.tv_right_value2, MiuiWidget.f2442a.d);
-                remoteViews.setTextViewText(com.cxincx.jz.R.id.tv_left_title, dataConfig.getA1Name());
-                remoteViews.setTextViewText(com.cxincx.jz.R.id.tv_center_title, dataConfig.getA2Name());
-                remoteViews.setTextViewText(com.cxincx.jz.R.id.tv_right_title, dataConfig.getA3Name());
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.tv_left_title, 0);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.layout_left_value, 0);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.layout2, 0);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.layout3, 0);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.empty1, 8);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.layout_empty, 8);
+                MiuiWidget.c(remoteViews, com.ledger.jz.R.id.tv_left_value, com.ledger.jz.R.id.tv_left_value2, MiuiWidget.f2442a.f9213b);
+                MiuiWidget.c(remoteViews, com.ledger.jz.R.id.tv_center_value, com.ledger.jz.R.id.tv_center_value2, MiuiWidget.f2442a.c);
+                MiuiWidget.c(remoteViews, com.ledger.jz.R.id.tv_right_value, com.ledger.jz.R.id.tv_right_value2, MiuiWidget.f2442a.d);
+                remoteViews.setTextViewText(com.ledger.jz.R.id.tv_left_title, dataConfig.getA1Name());
+                remoteViews.setTextViewText(com.ledger.jz.R.id.tv_center_title, dataConfig.getA2Name());
+                remoteViews.setTextViewText(com.ledger.jz.R.id.tv_right_title, dataConfig.getA3Name());
             } else {
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.tv_left_title, 8);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.layout_left_value, 8);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.layout2, 8);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.layout3, 8);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.empty1, 0);
-                remoteViews.setViewVisibility(com.cxincx.jz.R.id.layout_empty, 0);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.tv_left_title, 8);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.layout_left_value, 8);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.layout2, 8);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.layout3, 8);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.empty1, 0);
+                remoteViews.setViewVisibility(com.ledger.jz.R.id.layout_empty, 0);
             }
             BaseAppWidget.a(context, dataConfig, remoteViews);
             try {

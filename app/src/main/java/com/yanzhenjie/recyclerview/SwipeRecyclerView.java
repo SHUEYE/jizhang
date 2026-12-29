@@ -13,7 +13,7 @@ import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.StaggeredGridLayoutManager;
-import com.cxincx.jz.entity.j0;
+import com.ledger.jz.entity.j0;
 import com.yanzhenjie.recyclerview.touch.DefaultItemTouchHelper;
 import com.yanzhenjie.recyclerview.widget.DefaultLoadMoreView;
 import java.util.ArrayList;

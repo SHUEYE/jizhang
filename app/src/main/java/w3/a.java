@@ -5,7 +5,7 @@ import android.widget.FrameLayout;
 import android.widget.RelativeLayout;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
-import com.cxincx.jz.core.state.d;
+import com.ledger.jz.core.state.d;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class a {

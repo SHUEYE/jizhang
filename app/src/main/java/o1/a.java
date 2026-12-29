@@ -15,20 +15,20 @@ import android.view.View;
 import androidx.appcompat.app.AlertDialog;
 import androidx.core.os.EnvironmentCompat;
 import androidx.exifinterface.media.ExifInterface;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.base.adapter.RecyclerViewItemDecoration;
-import com.cxincx.jz.account.p;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.base.XxActivity;
-import com.cxincx.jz.base.api.ApiModel;
-import com.cxincx.jz.databinding.DialogQuickSyncBinding;
-import com.cxincx.jz.main.MainActivity;
-import com.cxincx.jz.setting.backup.manager.QuickSyncManager$Data;
-import com.cxincx.jz.setting.cycle.m;
-import com.cxincx.jz.widget.appwidget.AppWidget;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.base.adapter.RecyclerViewItemDecoration;
+import com.ledger.jz.account.p;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.base.XxActivity;
+import com.ledger.jz.base.api.ApiModel;
+import com.ledger.jz.databinding.DialogQuickSyncBinding;
+import com.ledger.jz.main.MainActivity;
+import com.ledger.jz.setting.backup.manager.QuickSyncManager$Data;
+import com.ledger.jz.setting.cycle.m;
+import com.ledger.jz.widget.appwidget.AppWidget;
 
 
-import com.cxincx.jz.z.vm.VipSecretModel;
+import com.ledger.jz.z.vm.VipSecretModel;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.hjq.permissions.Permission;
 import com.hjq.toast.Toaster;
@@ -47,7 +47,7 @@ import kotlin.jvm.internal.k;
 import kotlin.reflect.w;
 import org.json.JSONException;
 import org.json.JSONObject;
-import com.cxincx.jz.core.event.u;
+import com.ledger.jz.core.event.u;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class a {
@@ -76,16 +76,16 @@ public abstract class a {
     public static AlertDialog a(XXBaseActivity xXBaseActivity, QuickSyncManager$Data quickSyncManager$Data) {
         int i10 = 1;
         DialogQuickSyncBinding dialogQuickSyncBindingInflate = DialogQuickSyncBinding.inflate(LayoutInflater.from(xXBaseActivity));
-        MaterialAlertDialogBuilder materialAlertDialogBuilderA = com.cxincx.jz.widget.dialog.d.a(xXBaseActivity);
-        materialAlertDialogBuilderA.setTitle(com.cxincx.jz.R.string.setting_backup_quick_sync);
+        MaterialAlertDialogBuilder materialAlertDialogBuilderA = com.ledger.jz.widget.dialog.d.a(xXBaseActivity);
+        materialAlertDialogBuilderA.setTitle(com.ledger.jz.R.string.setting_backup_quick_sync);
         if (xXBaseActivity instanceof MainActivity) {
-            dialogQuickSyncBindingInflate.tvMsg.setText(xXBaseActivity.getString(com.cxincx.jz.R.string.setting_backup_quick_sync_dialog, quickSyncManager$Data.getDisplayName()));
+            dialogQuickSyncBindingInflate.tvMsg.setText(xXBaseActivity.getString(com.ledger.jz.R.string.setting_backup_quick_sync_dialog, quickSyncManager$Data.getDisplayName()));
         } else {
-            dialogQuickSyncBindingInflate.tvMsg.setText(xXBaseActivity.getString(com.cxincx.jz.R.string.setting_backup_quick_sync_dialog2, quickSyncManager$Data.getDisplayName()));
+            dialogQuickSyncBindingInflate.tvMsg.setText(xXBaseActivity.getString(com.ledger.jz.R.string.setting_backup_quick_sync_dialog2, quickSyncManager$Data.getDisplayName()));
         }
         materialAlertDialogBuilderA.setView((View) dialogQuickSyncBindingInflate.getRoot());
-        materialAlertDialogBuilderA.setPositiveButton(com.cxincx.jz.R.string.action_confirm, (DialogInterface.OnClickListener) new p(dialogQuickSyncBindingInflate, xXBaseActivity, quickSyncManager$Data, 8, false));
-        materialAlertDialogBuilderA.setNegativeButton(com.cxincx.jz.R.string.action_cancel, (DialogInterface.OnClickListener) new com.cxincx.jz.utils.c(xXBaseActivity, i10));
+        materialAlertDialogBuilderA.setPositiveButton(com.ledger.jz.R.string.action_confirm, (DialogInterface.OnClickListener) new p(dialogQuickSyncBindingInflate, xXBaseActivity, quickSyncManager$Data, 8, false));
+        materialAlertDialogBuilderA.setNegativeButton(com.ledger.jz.R.string.action_cancel, (DialogInterface.OnClickListener) new com.ledger.jz.utils.c(xXBaseActivity, i10));
         materialAlertDialogBuilderA.setCancelable(false);
         return materialAlertDialogBuilderA.show();
     }
@@ -148,11 +148,11 @@ public abstract class a {
     }
 
     public static String j() {
-        return com.cxincx.jz.core.state.d.q("secret", "");
+        return com.ledger.jz.core.state.d.q("secret", "");
     }
 
     public static VipSecretModel k() {
-        return (VipSecretModel) com.cxincx.jz.utils.a.b(VipSecretModel.class, c0.b.e(j(), com.cxincx.jz.core.state.l.n()));
+        return (VipSecretModel) com.ledger.jz.utils.a.b(VipSecretModel.class, c0.b.e(j(), com.ledger.jz.core.state.l.n()));
     }
 
     
@@ -168,7 +168,7 @@ public abstract class a {
         boolean z10;
         boolean z11;
         String strA = null;
-        VipSecretModel vipSecretModel = (VipSecretModel) com.cxincx.jz.utils.a.b(VipSecretModel.class, c0.b.e(str, com.cxincx.jz.core.state.l.n()));
+        VipSecretModel vipSecretModel = (VipSecretModel) com.ledger.jz.utils.a.b(VipSecretModel.class, c0.b.e(str, com.ledger.jz.core.state.l.n()));
         boolean z12 = true;
         if (vipSecretModel != null) {
             int i10 = vipSecretModel.type;
@@ -301,12 +301,12 @@ public abstract class a {
     
 
     public static void s(String str) {
-        com.cxincx.jz.core.state.d.A(str, "secret");
+        com.ledger.jz.core.state.d.A(str, "secret");
         h1.a.y(BaseApplication.f1092a, "jz_config", "upload_secret");
         h1.a.y(BaseApplication.f1092a, "jz_config", "need_show_pay_tip");
         ;
         da.e.b().e(new o5.b());
-        if (com.cxincx.jz.core.state.d.s().monthStart > 1 || com.cxincx.jz.core.state.d.s().weekStart > 0) {
+        if (com.ledger.jz.core.state.d.s().monthStart > 1 || com.ledger.jz.core.state.d.s().weekStart > 0) {
             da.e.b().e(new u());
             AppWidget.c(false, true);
         }
@@ -327,7 +327,7 @@ public abstract class a {
     public static void v(Long l7) {
         if (l7 != null) {
             w.t("QuickSyncManager", "updateDbChanged " + l7);
-            com.cxincx.jz.core.state.d.A(l7, "quick_sync_time");
+            com.ledger.jz.core.state.d.A(l7, "quick_sync_time");
         }
     }
 

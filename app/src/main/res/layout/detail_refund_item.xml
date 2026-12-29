@@ -8,7 +8,7 @@
             <TextView android:id="@id/tv_amount2" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" style="@style/Text.Small" />
         </LinearLayout>
         <LinearLayout android:gravity="right" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
-            <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Amount" />
+            <com.ledger.jz.widget.AmountTextView android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Amount" />
             <TextView android:id="@id/tv_amount_sub" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" style="@style/Text.Small" />
         </LinearLayout>
     </LinearLayout>

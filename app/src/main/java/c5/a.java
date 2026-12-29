@@ -3,40 +3,40 @@ package c5;
 import android.content.Intent;
 import android.text.TextUtils;
 import androidx.fragment.app.FragmentActivity;
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.core.db.m;
-import com.cxincx.jz.core.db.q;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.core.db.m;
+import com.ledger.jz.core.db.q;
 import com.bumptech.glide.RequestBuilder;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.detail.DetailCreateStarter;
-import com.cxincx.jz.detail.DetailPhotoActivity;
-import com.cxincx.jz.detail.base.l;
-import com.cxincx.jz.detail.f0;
-import com.cxincx.jz.detail.vm.DetailCalendarViewModel;
-import com.cxincx.jz.entity.AccountEntity;
-import com.cxincx.jz.entity.AccountEntity_;
-import com.cxincx.jz.entity.AppConfigEntity;
-import com.cxincx.jz.entity.CurrencyEntity;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.ItemTypeEntity;
-import com.cxincx.jz.entity.ItemTypeEntity_;
-import com.cxincx.jz.main.home.VoiceResultModel;
-import com.cxincx.jz.setting.SettingBookActivity;
-import com.cxincx.jz.setting.auto.s;
-import com.cxincx.jz.setting.base.BaseEditActivity;
-import com.cxincx.jz.setting.base.BaseEditViewModel;
-import com.cxincx.jz.setting.currency.vm.CurrencyManageViewModel;
-import com.cxincx.jz.setting.export.ExportFragment;
-import com.cxincx.jz.setting.export.ImportAccountActivity;
-import com.cxincx.jz.setting.export.ImportDetailActivity;
-import com.cxincx.jz.setting.export.ImportFragment;
-import com.cxincx.jz.setting.export.vm.ExportViewModel;
-import com.cxincx.jz.setting.recycle.vm.RecycleForBookViewModel;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.detail.DetailCreateStarter;
+import com.ledger.jz.detail.DetailPhotoActivity;
+import com.ledger.jz.detail.base.l;
+import com.ledger.jz.detail.f0;
+import com.ledger.jz.detail.vm.DetailCalendarViewModel;
+import com.ledger.jz.entity.AccountEntity;
+import com.ledger.jz.entity.AccountEntity_;
+import com.ledger.jz.entity.AppConfigEntity;
+import com.ledger.jz.entity.CurrencyEntity;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.ItemTypeEntity;
+import com.ledger.jz.entity.ItemTypeEntity_;
+import com.ledger.jz.main.home.VoiceResultModel;
+import com.ledger.jz.setting.SettingBookActivity;
+import com.ledger.jz.setting.auto.s;
+import com.ledger.jz.setting.base.BaseEditActivity;
+import com.ledger.jz.setting.base.BaseEditViewModel;
+import com.ledger.jz.setting.currency.vm.CurrencyManageViewModel;
+import com.ledger.jz.setting.export.ExportFragment;
+import com.ledger.jz.setting.export.ImportAccountActivity;
+import com.ledger.jz.setting.export.ImportDetailActivity;
+import com.ledger.jz.setting.export.ImportFragment;
+import com.ledger.jz.setting.export.vm.ExportViewModel;
+import com.ledger.jz.setting.recycle.vm.RecycleForBookViewModel;
 import com.hjq.toast.Toaster;
 import com.umeng.analytics.pro.bv;
 import da.e;
-import com.cxincx.jz.setting.backup.backend.g;
+import com.ledger.jz.setting.backup.backend.g;
 import io.objectbox.Property;
 import io.objectbox.query.Query;
 import io.objectbox.query.QueryBuilder;
@@ -57,7 +57,7 @@ import o1.i;
 import x3.d;
 
 /* JADX INFO: loaded from: classes3.dex */
-public final class a extends com.cxincx.jz.core.db.a {
+public final class a extends com.ledger.jz.core.db.a {
     public final /* synthetic */ int d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
@@ -114,7 +114,7 @@ public final class a extends com.cxincx.jz.core.db.a {
                 try {
                     inputStreamOpen = activity2.getAssets().open("import.csv");
                     if (file.exists()) {
-                        com.cxincx.jz.core.state.l.f(file);
+                        com.ledger.jz.core.state.l.f(file);
                     } else {
                         if (file.getParentFile() != null) {
                             file.getParentFile().mkdirs();
@@ -131,7 +131,7 @@ public final class a extends com.cxincx.jz.core.db.a {
                 } catch (Throwable th) {
                     th.printStackTrace();
                     try {
-                        com.cxincx.jz.core.state.l.f(file);
+                        com.ledger.jz.core.state.l.f(file);
                     } catch (Exception e5) {
                         e5.printStackTrace();
                     }
@@ -163,7 +163,7 @@ public final class a extends com.cxincx.jz.core.db.a {
                 if (dVar.f9427b == null) {
                     date = new Date();
                 } else {
-                    com.cxincx.jz.detail.i iVar = dVar.f9427b;
+                    com.ledger.jz.detail.i iVar = dVar.f9427b;
                     Calendar calendar = Calendar.getInstance();
                     DetailCalendarViewModel detailCalendarViewModel = (DetailCalendarViewModel) iVar.f1374b;
                     calendar.set(detailCalendarViewModel.getYear(), detailCalendarViewModel.getMonth() - 1, detailCalendarViewModel.getDay());
@@ -259,7 +259,7 @@ public final class a extends com.cxincx.jz.core.db.a {
                         }
                     }
                 }
-                long j9 = com.cxincx.jz.core.state.d.s().a().id;
+                long j9 = com.ledger.jz.core.state.d.s().a().id;
                 String strReplace;
                 if (TextUtils.isEmpty(str4)) {
                     strReplace = str4;
@@ -295,7 +295,7 @@ public final class a extends com.cxincx.jz.core.db.a {
                     } else if ("买菜".equals(str4)) {
                         strReplace = "买菜原料";
                     } else {
-                        String strC2 = com.cxincx.jz.utils.e.c(str4, i11, false, new Date());
+                        String strC2 = com.ledger.jz.utils.e.c(str4, i11, false, new Date());
                         strReplace = strC2 != null ? strC2 : str4.replace("费", "");
                     }
                 }
@@ -359,11 +359,11 @@ public final class a extends com.cxincx.jz.core.db.a {
                 }
                 double dA = 0.0d;
                 try {
-                    dA = com.cxincx.jz.core.util.d.A(com.cxincx.jz.utils.a.a(str4));
+                    dA = com.ledger.jz.core.util.d.A(com.ledger.jz.utils.a.a(str4));
                 } catch (Exception e16) {
                     e16.printStackTrace();
                 }
-                j7.c.a("parse amount:" + com.cxincx.jz.utils.b.a(dA));
+                j7.c.a("parse amount:" + com.ledger.jz.utils.b.a(dA));
                 if (accountEntity1 == null && dVar.f9426a != null) {
                     accountEntity1 = dVar.f9426a;
                     if (DetailEntity.w(i11)) {
@@ -393,9 +393,9 @@ public final class a extends com.cxincx.jz.core.db.a {
                         detailEntity.account2.setTarget(accountEntity1);
                     }
                     detailEntity.from = 1;
-                    detailEntity.C(dA, com.cxincx.jz.core.state.d.s().a().currency);
+                    detailEntity.C(dA, com.ledger.jz.core.state.d.s().a().currency);
                     detailEntity.members.add(h.p());
-                    detailEntity.accountBook.setTarget(com.cxincx.jz.core.state.d.s().a());
+                    detailEntity.accountBook.setTarget(com.ledger.jz.core.state.d.s().a());
                     detailEntity.detailType = i11;
                     detailEntity.itemType.setTarget(itemTypeEntity4);
                     detailEntity.type.setTarget(itemTypeEntity4.type.getTarget());
@@ -405,9 +405,9 @@ public final class a extends com.cxincx.jz.core.db.a {
                     }
                     m.j(detailEntity, 0.0d, false, 0.0d, true);
                     if (accountEntity2 != null) {
-                        Toaster.show((CharSequence) BaseApplication.f1092a.getString(com.cxincx.jz.R.string.home_voice_create_success2, DetailEntity.i(i11), accountEntity1.name, accountEntity2.name));
+                        Toaster.show((CharSequence) BaseApplication.f1092a.getString(com.ledger.jz.R.string.home_voice_create_success2, DetailEntity.i(i11), accountEntity1.name, accountEntity2.name));
                     } else {
-                        Toaster.show((CharSequence) BaseApplication.f1092a.getString(com.cxincx.jz.R.string.home_voice_create_success, DetailEntity.i(i11), accountEntity1.name));
+                        Toaster.show((CharSequence) BaseApplication.f1092a.getString(com.ledger.jz.R.string.home_voice_create_success, DetailEntity.i(i11), accountEntity1.name));
                     }
                     d3.b.a("voice_match");
                     return null;
@@ -454,7 +454,7 @@ public final class a extends com.cxincx.jz.core.db.a {
     /* JADX WARN: Code duplicated, block: B:97:0x020b  */
     /* JADX WARN: Multi-variable type inference failed */
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.setting.SettingBookActivity.h(com.cxincx.jz.setting.SettingBookActivity):com.cxincx.jz.databinding.SettingBookActivityBinding */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.setting.SettingBookActivity.h(com.ledger.jz.setting.SettingBookActivity):com.ledger.jz.databinding.SettingBookActivityBinding */
     /* JADX DEBUG: Multi-variable search result rejected for r0v13, resolved type: ViewModel */
     /* JADX DEBUG: Multi-variable search result rejected for r0v9, resolved type: ViewModel */
     /* JADX WARN: Multi-variable type inference failed */
@@ -464,7 +464,7 @@ public final class a extends com.cxincx.jz.core.db.a {
         switch (this.d) {
             case 0:
                 ((XXBaseActivity) obj2).dismissLoadingDialog();
-                Toaster.show(com.cxincx.jz.R.string.recycle_delete_success);
+                Toaster.show(com.ledger.jz.R.string.recycle_delete_success);
                 ((RecycleForBookViewModel) obj3).loadData();
                 break;
             case 1:
@@ -480,13 +480,13 @@ public final class a extends com.cxincx.jz.core.db.a {
                 if (!TextUtils.isEmpty(str2)) {
                     ExportFragment.showExportSuccessDialog(lVar.f1330a, str2);
                 } else {
-                    Toaster.show(com.cxincx.jz.R.string.setting_export_failure);
+                    Toaster.show(com.ledger.jz.R.string.setting_export_failure);
                 }
                 break;
             case 3:
                 SettingBookActivity settingBookActivity = (SettingBookActivity) obj3;
                 settingBookActivity.dismissLoadingDialog();
-                settingBookActivity.mBinding.tvBaseCurrency.setText(com.cxincx.jz.setting.currency.c.d(com.cxincx.jz.core.state.d.s().a().currency).name);
+                settingBookActivity.mBinding.tvBaseCurrency.setText(com.ledger.jz.setting.currency.c.d(com.ledger.jz.core.state.d.s().a().currency).name);
                 break;
             case 4:
                 BaseEditActivity baseEditActivity = (BaseEditActivity) obj3;
@@ -499,20 +499,20 @@ public final class a extends com.cxincx.jz.core.db.a {
                 break;
             case 5:
                 if (!((Boolean) obj).booleanValue()) {
-                    Toaster.show(com.cxincx.jz.R.string.import_get_file_failure);
+                    Toaster.show(com.ledger.jz.R.string.import_get_file_failure);
                 } else {
                     String str3 = (String) obj2;
                     t2.a.e(str3);
                     ImportFragment importFragment = (ImportFragment) obj3;
-                    com.cxincx.jz.widget.dialog.d.f(importFragment.getActivity(), importFragment.getString(com.cxincx.jz.R.string.setting_get_template_success), importFragment.getString(com.cxincx.jz.R.string.import_get_file_success, str3), importFragment.getString(com.cxincx.jz.R.string.setting_export_success_btn), new s(19, this));
+                    com.ledger.jz.widget.dialog.d.f(importFragment.getActivity(), importFragment.getString(com.ledger.jz.R.string.setting_get_template_success), importFragment.getString(com.ledger.jz.R.string.import_get_file_success, str3), importFragment.getString(com.ledger.jz.R.string.setting_export_success_btn), new s(19, this));
                 }
                 break;
             case 6:
                 ((XXBaseActivity) obj2).dismissLoadingDialog();
                 if (!TextUtils.isEmpty((String) obj)) {
-                    Toaster.show(com.cxincx.jz.R.string.setting_backup_web_export_success_local);
+                    Toaster.show(com.ledger.jz.R.string.setting_backup_web_export_success_local);
                 } else {
-                    Toaster.show(com.cxincx.jz.R.string.setting_backup_export_failure);
+                    Toaster.show(com.ledger.jz.R.string.setting_backup_export_failure);
                 }
                 break;
             case 7:
@@ -529,7 +529,7 @@ public final class a extends com.cxincx.jz.core.db.a {
                 dVar.c();
                 if (voiceResultModel != null) {
                     d dVar2 = (d) aVar.f7596b;
-                    com.cxincx.jz.detail.i iVar = dVar2.f9427b;
+                    com.ledger.jz.detail.i iVar = dVar2.f9427b;
                     if (iVar == null) {
                         DetailCreateStarter.startToCreateNew(dVar2.d, voiceResultModel);
                     } else {

@@ -90,7 +90,7 @@ node tools/check-free-apk.mjs <PATH_TO_APK>
 
 - `orig` 变体：正式包名 `com.amouter.ledger`
 - `astest` 变体：测试包名 `com.amouter.ledger.astest`（可与正式版共存）
-- **从旧包名 `com.cxincx.jz` 迁移**：在旧应用中导出完整 `.lch` 备份，再于本应用「数据备份与恢复 → 恢复数据 → 从本地恢复」导入即可（恢复会替换当前数据，核对无误后再处理旧应用）。
+- **从旧包名 `com.ledger.jz` 迁移**：在旧应用中导出完整 `.lch` 备份，再于本应用「数据备份与恢复 → 恢复数据 → 从本地恢复」导入即可（恢复会替换当前数据，核对无误后再处理旧应用）。
 
 ---
 
@@ -98,18 +98,18 @@ node tools/check-free-apk.mjs <PATH_TO_APK>
 
 | 路径 | 说明 |
 |---|---|
-| `app/src/main/java/com/cxincx/jz/main` | 首页、导航与预算 |
-| `app/src/main/java/com/cxincx/jz/detail` | 收支明细、日历与搜索 |
-| `app/src/main/java/com/cxincx/jz/account` | 账户与资产管理 |
-| `app/src/main/java/com/cxincx/jz/book` | 多账本管理 |
-| `app/src/main/java/com/cxincx/jz/chart` | 统计与多维图表 |
-| `app/src/main/java/com/cxincx/jz/core/db` | ObjectBox 数据库初始化与查询辅助（原 `c3`） |
-| `app/src/main/java/com/cxincx/jz/core/state` | 全局配置与账本状态（原 `x9`） |
-| `app/src/main/java/com/cxincx/jz/core/event` | EventBus 事件定义（原 `p4`） |
-| `app/src/main/java/com/cxincx/jz/core/util` | 主题色与通用工具（原 `q2`） |
-| `app/src/main/java/com/cxincx/jz/setting/auto` | 自动记账、无障碍（`accessibility`）与账单解析（`billparser` / `parser`） |
-| `app/src/main/java/com/cxincx/jz/setting/backup` | 本地、坚果云与 WebDAV 备份后端（`backend`） |
-| `app/src/main/java/com/cxincx/jz/setting/export` | 账单导入导出 |
+| `app/src/main/java/com/ledger/jz/main` | 首页、导航与预算 |
+| `app/src/main/java/com/ledger/jz/detail` | 收支明细、日历与搜索 |
+| `app/src/main/java/com/ledger/jz/account` | 账户与资产管理 |
+| `app/src/main/java/com/ledger/jz/book` | 多账本管理 |
+| `app/src/main/java/com/ledger/jz/chart` | 统计与多维图表 |
+| `app/src/main/java/com/ledger/jz/core/db` | ObjectBox 数据库初始化与查询辅助（原 `c3`） |
+| `app/src/main/java/com/ledger/jz/core/state` | 全局配置与账本状态（原 `x9`） |
+| `app/src/main/java/com/ledger/jz/core/event` | EventBus 事件定义（原 `p4`） |
+| `app/src/main/java/com/ledger/jz/core/util` | 主题色与通用工具（原 `q2`） |
+| `app/src/main/java/com/ledger/jz/setting/auto` | 自动记账、无障碍（`accessibility`）与账单解析（`billparser` / `parser`） |
+| `app/src/main/java/com/ledger/jz/setting/backup` | 本地、坚果云与 WebDAV 备份后端（`backend`） |
+| `app/src/main/java/com/ledger/jz/setting/export` | 账单导入导出 |
 | `tools/theme-studio` | 主题工坊 0.3（可视化编辑器、CLI、Schema 与测试） |
 | `docs/` | 主题制作教程与界面设计资源 |
 | `.github/workflows/` | GitHub Actions 自动测试与 Tag 自动发版流水线 |

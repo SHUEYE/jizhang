@@ -11,7 +11,7 @@
         </androidx.cardview.widget.CardView>
         <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_arrow_right" />
     </LinearLayout>
-    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_cover_text_color" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ct_popup_mode="true" app:title_text="@string/book_cover_text" />
-    <com.cxincx.jz.widget.CommonSettingTextView android:id="@id/tv_currency" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/currency_base" />
-    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_hide" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/book_hide_title" />
+    <com.ledger.jz.widget.CommonSettingTextView android:id="@id/tv_cover_text_color" android:layout_width="fill_parent" android:layout_height="wrap_content" app:ct_popup_mode="true" app:title_text="@string/book_cover_text" />
+    <com.ledger.jz.widget.CommonSettingTextView android:id="@id/tv_currency" android:layout_width="fill_parent" android:layout_height="wrap_content" app:title_text="@string/currency_base" />
+    <com.ledger.jz.widget.CommonSettingSwitch android:id="@id/switch_hide" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/book_hide_title" />
 </LinearLayout>

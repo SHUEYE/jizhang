@@ -13,7 +13,7 @@ public final class a implements m {
         return SSLSockets.isSupportedSocket(sSLSocket);
     }
     public final boolean b() {
-        com.cxincx.jz.core.state.n nVar = com.cxincx.jz.core.state.n.f9477a;
+        com.ledger.jz.core.state.n nVar = com.ledger.jz.core.state.n.f9477a;
         return "Dalvik".equals(System.getProperty("java.vm.name")) && Build.VERSION.SDK_INT >= 29;
     }
     public final String c(SSLSocket sSLSocket) {

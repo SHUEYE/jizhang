@@ -1,9 +1,9 @@
 package c5;
 
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.LocationEntity;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.core.db.q;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.LocationEntity;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;

@@ -13,7 +13,7 @@ public abstract class c implements View.OnClickListener {
         viewHolder.getItemId();
         BaseRecyclerAdapter baseRecyclerAdapter = ((b) this).f4077a;
         if (baseRecyclerAdapter.onItemClickListener != null) {
-            YearRecyclerView yearRecyclerView = (YearRecyclerView) ((com.cxincx.jz.setting.export.p) baseRecyclerAdapter.onItemClickListener).f2265b;
+            YearRecyclerView yearRecyclerView = (YearRecyclerView) ((com.ledger.jz.setting.export.p) baseRecyclerAdapter.onItemClickListener).f2265b;
             if (yearRecyclerView.mListener == null || yearRecyclerView.mDelegate == null || (item = yearRecyclerView.mAdapter.getItem(adapterPosition)) == null) {
                 return;
             }
@@ -39,7 +39,7 @@ public abstract class c implements View.OnClickListener {
                     if (i14 == calendarView.f4035b.getCurrentItem()) {
                         o oVar = vVar.f4111o0;
                         if (oVar != null && vVar.d != 1) {
-                            ((com.cxincx.jz.detail.h) oVar).c(vVar.f4117r0);
+                            ((com.ledger.jz.detail.h) oVar).c(vVar.f4117r0);
                         }
                     } else {
                         calendarView.f4035b.setCurrentItem(i14, false);

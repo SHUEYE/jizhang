@@ -7,9 +7,9 @@ import android.view.View;
 import android.widget.FrameLayout;
 import androidx.core.view.GravityCompat;
 import androidx.core.view.ViewCompat;
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.jz.entity.AccountBookEntity;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.core.db.q;
+import com.ledger.jz.entity.AccountBookEntity;
 import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 import java.util.ArrayList;
@@ -62,7 +62,7 @@ public abstract class a {
 
 
     public static void h() {
-        AccountBookEntity accountBookEntityA = com.cxincx.jz.core.state.d.s().a();
+        AccountBookEntity accountBookEntityA = com.ledger.jz.core.state.d.s().a();
         List<Long> list = accountBookEntityA.chartBooks;
         if (list != null && list.size() == 1 && accountBookEntityA.chartBooks.get(0).longValue() == -1 && q.c() == 1) {
             accountBookEntityA.chartBooks.clear();

@@ -2,7 +2,7 @@
 package t2;
 
 import android.media.MediaScannerConnection;
-import com.cxincx.base.activity.BaseApplication;
+import com.ledger.base.activity.BaseApplication;
 
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;

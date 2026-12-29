@@ -1,6 +1,6 @@
 package j7;
 
-import com.cxincx.jz.setting.export.p;
+import com.ledger.jz.setting.export.p;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 
@@ -16,6 +16,6 @@ public final class a {
         this.f6673a = new Date();
         this.f6674b = new SimpleDateFormat();
         this.c = null;
-        this.d = "CXINCX_LOG";
+        this.d = "LEDGER_LOG";
     }
 }

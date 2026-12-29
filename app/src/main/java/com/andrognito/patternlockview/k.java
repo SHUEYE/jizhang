@@ -1,6 +1,6 @@
 package com.andrognito.patternlockview;
 
-import com.cxincx.jz.R;
+import com.ledger.jz.R;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class k {

@@ -1,10 +1,10 @@
 package j5;
 
 import android.content.DialogInterface;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.startup.StartupActivity;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.startup.StartupActivity;
 import com.umeng.commonsdk.UMConfigure;
-import com.cxincx.jz.core.state.d;
+import com.ledger.jz.core.state.d;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class b implements DialogInterface.OnClickListener {

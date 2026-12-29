@@ -1,7 +1,7 @@
 package w4;
 
 import android.content.DialogInterface;
-import com.cxincx.jz.setting.lock.LockActivity;
+import com.ledger.jz.setting.lock.LockActivity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class d implements DialogInterface.OnClickListener {
@@ -22,7 +22,7 @@ public final class d implements DialogInterface.OnClickListener {
                 this.f9229b.finish();
                 break;
             default:
-                com.cxincx.jz.account.vm.b.i(o1.a.j());
+                com.ledger.jz.account.vm.b.i(o1.a.j());
                 this.f9229b.finish();
                 break;
         }

@@ -8,42 +8,42 @@ import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.webkit.WebView;
-import com.cxincx.jz.core.db.m;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.account.j0;
-import com.cxincx.jz.account.vm.AccountEditViewModel;
-import com.cxincx.jz.account.y;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.base.XxActivity;
-import com.cxincx.jz.book.vm.BookEditViewModel;
-import com.cxincx.jz.detail.vm.DetailBatchEditViewModel;
-import com.cxincx.jz.detail.vm.DetailCreateActivityViewModel;
-import com.cxincx.jz.detail.vm.DetailRefundModel;
-import com.cxincx.jz.entity.AccountBookEntity;
-import com.cxincx.jz.entity.CurrencyEntity;
-import com.cxincx.jz.entity.CycleEntity;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.DetailEntity_;
-import com.cxincx.jz.entity.DetailLinkEntity;
-import com.cxincx.jz.entity.MemberAmountEntity$Data;
-import com.cxincx.jz.entity.MemberAmountEntity$Item;
-import com.cxincx.jz.entity.MemberEntity;
-import com.cxincx.jz.entity.SmsEntity;
-import com.cxincx.jz.entity.TagEntity;
-import com.cxincx.jz.setting.auto.service.SmsBroadcastReceiver;
-import com.cxincx.jz.setting.auto.service.SmsDialogReceiver;
-import com.cxincx.jz.setting.backup.BackupActivity;
-import com.cxincx.jz.setting.backup.manager.QuickSyncManager$Data;
-import com.cxincx.jz.setting.backup.vm.BackupFragmentViewModel;
-import com.cxincx.jz.setting.backup.worker.BackupService;
-import com.cxincx.jz.setting.backup.worker.BackupTipService;
-import com.cxincx.jz.setting.base.BaseEditViewModel;
-import com.cxincx.jz.setting.bx.vm.BxConfirmViewModel;
-import com.cxincx.jz.setting.member.vm.MemberEditViewModel;
-import com.cxincx.jz.setting.recycle.vm.RecycleForBookViewModel;
-import com.cxincx.jz.setting.type.vm.TypeEditViewModel;
-import com.cxincx.jz.widget.CommonSettingTextView;
+import com.ledger.jz.core.db.m;
+import com.ledger.jz.core.db.q;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.account.j0;
+import com.ledger.jz.account.vm.AccountEditViewModel;
+import com.ledger.jz.account.y;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.base.XxActivity;
+import com.ledger.jz.book.vm.BookEditViewModel;
+import com.ledger.jz.detail.vm.DetailBatchEditViewModel;
+import com.ledger.jz.detail.vm.DetailCreateActivityViewModel;
+import com.ledger.jz.detail.vm.DetailRefundModel;
+import com.ledger.jz.entity.AccountBookEntity;
+import com.ledger.jz.entity.CurrencyEntity;
+import com.ledger.jz.entity.CycleEntity;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailEntity_;
+import com.ledger.jz.entity.DetailLinkEntity;
+import com.ledger.jz.entity.MemberAmountEntity$Data;
+import com.ledger.jz.entity.MemberAmountEntity$Item;
+import com.ledger.jz.entity.MemberEntity;
+import com.ledger.jz.entity.SmsEntity;
+import com.ledger.jz.entity.TagEntity;
+import com.ledger.jz.setting.auto.service.SmsBroadcastReceiver;
+import com.ledger.jz.setting.auto.service.SmsDialogReceiver;
+import com.ledger.jz.setting.backup.BackupActivity;
+import com.ledger.jz.setting.backup.manager.QuickSyncManager$Data;
+import com.ledger.jz.setting.backup.vm.BackupFragmentViewModel;
+import com.ledger.jz.setting.backup.worker.BackupService;
+import com.ledger.jz.setting.backup.worker.BackupTipService;
+import com.ledger.jz.setting.base.BaseEditViewModel;
+import com.ledger.jz.setting.bx.vm.BxConfirmViewModel;
+import com.ledger.jz.setting.member.vm.MemberEditViewModel;
+import com.ledger.jz.setting.recycle.vm.RecycleForBookViewModel;
+import com.ledger.jz.setting.type.vm.TypeEditViewModel;
+import com.ledger.jz.widget.CommonSettingTextView;
 import com.hjq.toast.Toaster;
 import com.umeng.commonsdk.statistics.common.DeviceConfig;
 import da.j;
@@ -59,9 +59,9 @@ import java.util.Iterator;
 import java.util.List;
 import kotlin.reflect.w;
 import m2.n;
-import com.cxincx.jz.core.util.g;
-import com.cxincx.jz.core.util.h;
-import com.cxincx.jz.core.util.i;
+import com.ledger.jz.core.util.g;
+import com.ledger.jz.core.util.h;
+import com.ledger.jz.core.util.i;
 
 /* JADX INFO: loaded from: classes4.dex */
 public final class e implements Runnable {
@@ -123,14 +123,14 @@ public final class e implements Runnable {
                 ((b0.b) this.c).f227a.unregisterNetworkCallback((b0.b) this.f52b);
                 return;
             case 3:
-                com.cxincx.jz.setting.auto.accessibility.e eVar = (com.cxincx.jz.setting.auto.accessibility.e) this.c;
+                com.ledger.jz.setting.auto.accessibility.e eVar = (com.ledger.jz.setting.auto.accessibility.e) this.c;
                 SmsEntity smsEntity = (SmsEntity) this.f52b;
                 long j3 = smsEntity.id;
                 String str2 = smsEntity.content;
                 int i13 = SmsBroadcastReceiver.f2084a;
-                int i14 = com.cxincx.jz.R.string.app_name;
+                int i14 = com.ledger.jz.R.string.app_name;
                 Context context = (Context) eVar.d;
-                h hVar = new h(context, context.getString(i14), context.getString(com.cxincx.jz.R.string.sms_notify_title), com.cxincx.jz.R.drawable.ic_action_eco, str2);
+                h hVar = new h(context, context.getString(i14), context.getString(com.ledger.jz.R.string.sms_notify_title), com.ledger.jz.R.drawable.ic_action_eco, str2);
                 Bundle bundle = new Bundle();
                 bundle.putLong("init", j3);
                 Intent intent = new Intent();
@@ -146,13 +146,13 @@ public final class e implements Runnable {
                 if (xxActivity.isFinishingOrDestroyed()) {
                     return;
                 }
-                String string = xxActivity.getString(com.cxincx.jz.R.string.sms_notify_title);
+                String string = xxActivity.getString(com.ledger.jz.R.string.sms_notify_title);
                 SmsEntity smsEntity2 = (SmsEntity) this.f52b;
-                com.cxincx.jz.widget.dialog.d.i(xxActivity, string, smsEntity2.content, xxActivity.getString(com.cxincx.jz.R.string.sms_confirm), new com.cxincx.jz.setting.auto.accessibility.f(i12, xxActivity, smsEntity2), xxActivity.getString(com.cxincx.jz.R.string.setting_update_btn_ignore));
+                com.ledger.jz.widget.dialog.d.i(xxActivity, string, smsEntity2.content, xxActivity.getString(com.ledger.jz.R.string.sms_confirm), new com.ledger.jz.setting.auto.accessibility.f(i12, xxActivity, smsEntity2), xxActivity.getString(com.ledger.jz.R.string.setting_update_btn_ignore));
                 return;
             case 5:
                 String str3 = (String) this.f52b;
-                com.cxincx.jz.core.state.d.A(str3, "sms_clip_last");
+                com.ledger.jz.core.state.d.A(str3, "sms_clip_last");
                 SmsEntity smsEntityA = SmsBroadcastReceiver.a(System.currentTimeMillis(), str3);
                 if (smsEntityA != null) {
                     i.t(new e(4, this, smsEntityA));
@@ -162,7 +162,7 @@ public final class e implements Runnable {
             case 6:
                 RecycleForBookViewModel recycleForBookViewModel = (RecycleForBookViewModel) this.c;
                 HashSet<AccountBookEntity> hashSet = (HashSet<AccountBookEntity>) recycleForBookViewModel.mSelectSet.getValue();
-                j8.a aVarN = com.cxincx.jz.core.db.h.n(DetailEntity.class);
+                j8.a aVarN = com.ledger.jz.core.db.h.n(DetailEntity.class);
                 for (AccountBookEntity accountBookEntity : hashSet) {
                     accountBookEntity.isDelete = false;
                     QueryBuilder queryBuilderL = aVarN.l();
@@ -180,14 +180,14 @@ public final class e implements Runnable {
                         aVarN.k(listR);
                     }
                 }
-                com.cxincx.jz.core.db.h.n(AccountBookEntity.class).k(hashSet);
+                com.ledger.jz.core.db.h.n(AccountBookEntity.class).k(hashSet);
                 hashSet.clear();
                 recycleForBookViewModel.mSelectSet.postValue(hashSet);
                 return;
             case 7:
                 return;
             case 8:
-                com.cxincx.jz.account.b bVar = (com.cxincx.jz.account.b) this.c;
+                com.ledger.jz.account.b bVar = (com.ledger.jz.account.b) this.c;
                 CommonSettingTextView commonSettingTextView = ((y) bVar.f1137b).f1239b.mBinding.tvCurrency;
                 CurrencyEntity currencyEntity = (CurrencyEntity) this.f52b;
                 commonSettingTextView.setText(currencyEntity.name);
@@ -195,13 +195,13 @@ public final class e implements Runnable {
                 return;
             case 9:
                 Intent intent2 = new Intent();
-                intent2.putExtra("result", ((com.cxincx.jz.setting.type.h) this.f52b).f2377a);
+                intent2.putExtra("result", ((com.ledger.jz.setting.type.h) this.f52b).f2377a);
                 j0 j0Var = (j0) this.c;
                 j0Var.f1163a.setResult(-1, intent2);
                 j0Var.f1163a.finish();
                 return;
             case 10:
-                com.cxincx.jz.detail.base.a aVar = (com.cxincx.jz.detail.base.a) this.c;
+                com.ledger.jz.detail.base.a aVar = (com.ledger.jz.detail.base.a) this.c;
                 for (DetailEntity detailEntity : (List<DetailEntity>) aVar.f1312e) {
                     if (detailEntity != null) {
                         DetailLinkEntity target = detailEntity.link.getTarget();
@@ -210,17 +210,17 @@ public final class e implements Runnable {
                             for (DetailEntity detailEntity2 : detailEntity.link.getTarget().list) {
                                 if (detailEntity.id != detailEntity2.id) {
                                     detailEntity2.link.setTarget(detailLinkEntity);
-                                    com.cxincx.jz.core.db.h.n(DetailEntity.class).j(detailEntity2);
+                                    com.ledger.jz.core.db.h.n(DetailEntity.class).j(detailEntity2);
                                 }
                             }
                         }
                         detailEntity.link.setTarget(detailLinkEntity);
                     }
                 }
-                com.cxincx.jz.core.db.h.n(DetailEntity.class).k(aVar.f1312e);
+                com.ledger.jz.core.db.h.n(DetailEntity.class).k(aVar.f1312e);
                 return;
             case 11:
-                j8.a aVarN2 = com.cxincx.jz.core.db.h.n(DetailEntity.class);
+                j8.a aVarN2 = com.ledger.jz.core.db.h.n(DetailEntity.class);
                 DetailBatchEditViewModel detailBatchEditViewModel = (DetailBatchEditViewModel) this.c;
                 for (DetailEntity detailEntity3 : (List<DetailEntity>) aVarN2.e(detailBatchEditViewModel.mIds)) {
                     if (detailEntity3.detailType == 0 && detailEntity3.m() > 0.0d) {
@@ -392,7 +392,7 @@ public final class e implements Runnable {
                 }
                 return;
             case 12:
-                ((com.cxincx.jz.setting.cycle.c) this.c).f2164a.startListActivityOrEditActivity((CycleEntity) this.f52b);
+                ((com.ledger.jz.setting.cycle.c) this.c).f2164a.startListActivityOrEditActivity((CycleEntity) this.f52b);
                 return;
             case 13:
                 MemberEditViewModel memberEditViewModel = (MemberEditViewModel) this.c;
@@ -413,7 +413,7 @@ public final class e implements Runnable {
                 ((da.e) this.c).c(jVarV);
                 return;
             case 19:
-                QueryBuilder queryBuilderL2 = com.cxincx.jz.core.db.h.n(DetailEntity.class).l();
+                QueryBuilder queryBuilderL2 = com.ledger.jz.core.db.h.n(DetailEntity.class).l();
                 queryBuilderL2.equal(DetailEntity_.isDelete, false);
                 queryBuilderL2.equal(DetailEntity_.accountBookId, ((AccountBookEntity) ((BaseEditViewModel) ((BookEditViewModel) this.c)).mEntity).id);
                 Query queryD2 = queryBuilderL2.build();
@@ -425,7 +425,7 @@ public final class e implements Runnable {
                     while (it2.hasNext()) {
                         ((DetailEntity) it2.next()).isDelete = true;
                     }
-                    com.cxincx.jz.core.db.h.n(DetailEntity.class).k(listR2);
+                    com.ledger.jz.core.db.h.n(DetailEntity.class).k(listR2);
                     return;
                 }
                 return;
@@ -448,18 +448,18 @@ public final class e implements Runnable {
             case 21:
                 Iterator it3 = ((ArrayList) this.f52b).iterator();
                 while (it3.hasNext()) {
-                    ((com.cxincx.jz.setting.backup.backend.c) this.c).b((i4.a) it3.next());
+                    ((com.ledger.jz.setting.backup.backend.c) this.c).b((i4.a) it3.next());
                 }
                 return;
             case 22:
-                BackupActivity backupActivity = (BackupActivity) ((com.cxincx.jz.setting.recycle.j) this.c).f2323b;
+                BackupActivity backupActivity = (BackupActivity) ((com.ledger.jz.setting.recycle.j) this.c).f2323b;
                 backupActivity.dismissLoadingDialog();
                 QuickSyncManager$Data quickSyncManager$Data = (QuickSyncManager$Data) this.f52b;
                 if (quickSyncManager$Data == null) {
                     backupActivity.mBinding.switchQuickSync.setChecked(true);
                     BackupService.c(backupActivity, false, false, true);
                     return;
-                } else if (quickSyncManager$Data.time != com.cxincx.jz.core.state.d.o("quick_sync_time", -1L)) {
+                } else if (quickSyncManager$Data.time != com.ledger.jz.core.state.d.o("quick_sync_time", -1L)) {
                     o1.a.a(backupActivity, quickSyncManager$Data);
                     return;
                 } else {
@@ -467,12 +467,12 @@ public final class e implements Runnable {
                     return;
                 }
             case 23:
-                com.cxincx.jz.setting.backup.backend.j jVar = (com.cxincx.jz.setting.backup.backend.j) this.c;
+                com.ledger.jz.setting.backup.backend.j jVar = (com.ledger.jz.setting.backup.backend.j) this.c;
                 jVar.getClass();
                 j7.c.a("upload");
                 if (!DeviceConfig.isOnline(BaseApplication.f1092a)) {
                     BaseApplication baseApplication = BaseApplication.f1092a;
-                    int i16 = com.cxincx.jz.R.string.base_network_not_connect;
+                    int i16 = com.ledger.jz.R.string.base_network_not_connect;
                     try {
                         str = (String) baseApplication.getPackageManager().getApplicationLabel(baseApplication.getPackageManager().getApplicationInfo(baseApplication.getPackageName(), 0));
                     } catch (PackageManager.NameNotFoundException unused) {
@@ -483,8 +483,8 @@ public final class e implements Runnable {
                 }
                 XXBaseActivity xXBaseActivity = (XXBaseActivity) this.f52b;
                 BackupTipService.b(xXBaseActivity, false);
-                xXBaseActivity.showLoadingDialog(com.cxincx.jz.R.string.setting_backup_exporting);
-                com.cxincx.jz.setting.backup.worker.BackupUploadTask fVar2 = new com.cxincx.jz.setting.backup.worker.BackupUploadTask(i10, jVar, xXBaseActivity);
+                xXBaseActivity.showLoadingDialog(com.ledger.jz.R.string.setting_backup_exporting);
+                com.ledger.jz.setting.backup.worker.BackupUploadTask fVar2 = new com.ledger.jz.setting.backup.worker.BackupUploadTask(i10, jVar, xXBaseActivity);
                 jVar.f6308b = fVar2;
                 fVar2.f(new Void[0]);
                 return;
@@ -492,7 +492,7 @@ public final class e implements Runnable {
                 ((BackupFragmentViewModel) this.c).getManager().b((i4.a) this.f52b);
                 return;
             case 25:
-                j8.a aVarN3 = com.cxincx.jz.core.db.h.n(DetailEntity.class);
+                j8.a aVarN3 = com.ledger.jz.core.db.h.n(DetailEntity.class);
                 QueryBuilder queryBuilderL3 = aVarN3.l();
                 queryBuilderL3.equal(DetailEntity_.typeId, ((TypeEditViewModel) this.c).mTypeEntity.id);
                 Query queryD3 = queryBuilderL3.build();
@@ -515,24 +515,24 @@ public final class e implements Runnable {
                         for (DetailEntity detailEntity6 : detailEntity5.link.getTarget().list) {
                             if (detailEntity6.id != detailEntity5.id) {
                                 detailEntity6.link.setTarget(detailLinkEntity2);
-                                com.cxincx.jz.core.db.h.n(DetailEntity.class).j(detailEntity6);
+                                com.ledger.jz.core.db.h.n(DetailEntity.class).j(detailEntity6);
                             }
                         }
                     }
                     detailEntity5.link.setTarget(detailLinkEntity2);
                     detailEntity5.bx = 2;
                 }
-                com.cxincx.jz.core.db.h.n(DetailEntity.class).k(bxConfirmViewModel.mList);
+                com.ledger.jz.core.db.h.n(DetailEntity.class).k(bxConfirmViewModel.mList);
                 return;
             default:
                 return;
         }
     }
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.book.vm.BookEditViewModel.access$000(com.cxincx.jz.book.vm.BookEditViewModel):com.cxincx.jz.setting.base.h */
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.detail.vm.DetailBatchEditViewModel.m(com.cxincx.jz.detail.vm.DetailBatchEditViewModel):long[] */
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.setting.bx.vm.BxConfirmViewModel.a(com.cxincx.jz.setting.bx.vm.BxConfirmViewModel):java.util.List */
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.setting.cycle.CycleActivity.p(com.cxincx.jz.setting.cycle.CycleActivity, com.cxincx.jz.entity.CycleEntity):void */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.book.vm.BookEditViewModel.access$000(com.ledger.jz.book.vm.BookEditViewModel):com.ledger.jz.setting.base.h */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.detail.vm.DetailBatchEditViewModel.m(com.ledger.jz.detail.vm.DetailBatchEditViewModel):long[] */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.setting.bx.vm.BxConfirmViewModel.a(com.ledger.jz.setting.bx.vm.BxConfirmViewModel):java.util.List */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.setting.cycle.CycleActivity.p(com.ledger.jz.setting.cycle.CycleActivity, com.ledger.jz.entity.CycleEntity):void */
     /* JADX DEBUG: Multi-variable search result rejected for r0v55, resolved type: ViewModel */
     /* JADX DEBUG: Multi-variable search result rejected for r2v24, resolved type: T */
     /* JADX WARN: Multi-variable type inference failed */

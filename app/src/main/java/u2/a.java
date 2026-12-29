@@ -5,7 +5,7 @@ import androidx.core.view.OnApplyWindowInsetsListener;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.accessibility.AccessibilityViewCommand;
 import com.google.android.material.sidesheet.SideSheetBehavior;
-import com.cxincx.jz.core.util.j;
+import com.ledger.jz.core.util.j;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final /* synthetic */ class a implements OnApplyWindowInsetsListener, AccessibilityViewCommand {

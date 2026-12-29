@@ -6,22 +6,22 @@ import android.media.MediaExtractor;
 import android.media.MediaMetadataRetriever;
 import androidx.fragment.app.FragmentActivity;
 import androidx.fragment.app.FragmentManager;
-import com.cxincx.jz.entity.AccountBalanceEditEntityCursor;
-import com.cxincx.jz.entity.AccountBookEntityCursor;
-import com.cxincx.jz.entity.AccountGroupEntityCursor;
-import com.cxincx.jz.entity.AutoAccountMapEntityCursor;
-import com.cxincx.jz.entity.AutoDraftEntityCursor;
-import com.cxincx.jz.entity.AutoRemarkMapEntityCursor;
-import com.cxincx.jz.entity.AutoTagMapEntityCursor;
-import com.cxincx.jz.entity.BudgetEntityCursor;
-import com.cxincx.jz.entity.BudgetItemEntityCursor;
-import com.cxincx.jz.entity.CommonFilterEntityCursor;
-import com.cxincx.jz.entity.ConfigEntityCursor;
-import com.cxincx.jz.entity.CurrencyEntityCursor;
-import com.cxincx.jz.entity.DbFixEntityCursor;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.DetailLinkEntityCursor;
-import com.cxincx.jz.entity.HookEntityCursor;
+import com.ledger.jz.entity.AccountBalanceEditEntityCursor;
+import com.ledger.jz.entity.AccountBookEntityCursor;
+import com.ledger.jz.entity.AccountGroupEntityCursor;
+import com.ledger.jz.entity.AutoAccountMapEntityCursor;
+import com.ledger.jz.entity.AutoDraftEntityCursor;
+import com.ledger.jz.entity.AutoRemarkMapEntityCursor;
+import com.ledger.jz.entity.AutoTagMapEntityCursor;
+import com.ledger.jz.entity.BudgetEntityCursor;
+import com.ledger.jz.entity.BudgetItemEntityCursor;
+import com.ledger.jz.entity.CommonFilterEntityCursor;
+import com.ledger.jz.entity.ConfigEntityCursor;
+import com.ledger.jz.entity.CurrencyEntityCursor;
+import com.ledger.jz.entity.DbFixEntityCursor;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailLinkEntityCursor;
+import com.ledger.jz.entity.HookEntityCursor;
 import io.objectbox.BoxStore;
 import io.objectbox.Cursor;
 import io.objectbox.Transaction;
@@ -38,7 +38,7 @@ public final class d implements io.objectbox.query.QueryFilter, l8.a {
     public final /* synthetic */ int f360a;
 
     /* JADX DEBUG: Marked for inline */
-    /* JADX DEBUG: Method not inlined, still used in: [a8.d.a(long):void, com.cxincx.jz.core.db.h.f():void, com.bumptech.glide.b.c(android.content.Context, com.bumptech.glide.GeneratedAppGlideModule):void, com.bumptech.glide.load.engine.w.<clinit>():void, com.cxincx.jz.entity.AccountBookEntity_.<clinit>():void, com.cxincx.jz.entity.AutoAccountMapEntity_.<clinit>():void, com.cxincx.jz.entity.AutoTagMapEntity_.<clinit>():void, com.cxincx.jz.entity.BudgetEntity_.<clinit>():void, com.cxincx.jz.entity.BudgetItemEntity_.<clinit>():void, com.cxincx.jz.entity.ConfigEntity_.<clinit>():void, com.cxincx.jz.entity.CurrencyEntity_.<clinit>():void, com.cxincx.jz.entity.DbFixEntity_.<clinit>():void, com.cxincx.jz.entity.DetailLinkEntity_.<clinit>():void, kotlin.text.m.k():void, s5.a.f(com.bumptech.glide.b, java.util.List, t0.a):com.bumptech.glide.h] */
+    /* JADX DEBUG: Method not inlined, still used in: [a8.d.a(long):void, com.ledger.jz.core.db.h.f():void, com.bumptech.glide.b.c(android.content.Context, com.bumptech.glide.GeneratedAppGlideModule):void, com.bumptech.glide.load.engine.w.<clinit>():void, com.ledger.jz.entity.AccountBookEntity_.<clinit>():void, com.ledger.jz.entity.AutoAccountMapEntity_.<clinit>():void, com.ledger.jz.entity.AutoTagMapEntity_.<clinit>():void, com.ledger.jz.entity.BudgetEntity_.<clinit>():void, com.ledger.jz.entity.BudgetItemEntity_.<clinit>():void, com.ledger.jz.entity.ConfigEntity_.<clinit>():void, com.ledger.jz.entity.CurrencyEntity_.<clinit>():void, com.ledger.jz.entity.DbFixEntity_.<clinit>():void, com.ledger.jz.entity.DetailLinkEntity_.<clinit>():void, kotlin.text.m.k():void, s5.a.f(com.bumptech.glide.b, java.util.List, t0.a):com.bumptech.glide.h] */
     public /* synthetic */ d(int i10) {
         this.f360a = i10;
     }
@@ -56,7 +56,7 @@ public final class d implements io.objectbox.query.QueryFilter, l8.a {
         switch (this.f360a) {
             case 2:
                 DetailEntity detailEntity = (DetailEntity) obj;
-                return (detailEntity.currency == detailEntity.baseCurrency && com.cxincx.jz.core.util.d.z(detailEntity.currencyAmount, detailEntity.baseCurrencyAmount)) || (com.cxincx.jz.setting.currency.c.i(detailEntity.baseCurrency) && com.cxincx.jz.core.util.d.z(detailEntity.amount, detailEntity.baseCurrencyAmount));
+                return (detailEntity.currency == detailEntity.baseCurrency && com.ledger.jz.core.util.d.z(detailEntity.currencyAmount, detailEntity.baseCurrencyAmount)) || (com.ledger.jz.setting.currency.c.i(detailEntity.baseCurrency) && com.ledger.jz.core.util.d.z(detailEntity.amount, detailEntity.baseCurrencyAmount));
             default:
                 DetailEntity detailEntity2 = (DetailEntity) obj;
                 return (detailEntity2.itemType.getTarget() == null || detailEntity2.type.getTargetId() == detailEntity2.itemType.getTarget().type.getTargetId()) ? false : true;

@@ -1,7 +1,7 @@
 package r4;
 
 import android.text.TextUtils;
-import com.cxincx.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailEntity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class e extends s4.a {

@@ -1,9 +1,9 @@
 package v4;
 
 import android.view.View;
-import com.cxincx.jz.detail.selector.AccountSelectDialog;
-import com.cxincx.jz.detail.selector.base.SelectDialogWrapDialogFragment;
-import com.cxincx.jz.setting.export.widget.ImportAccountDialog;
+import com.ledger.jz.detail.selector.AccountSelectDialog;
+import com.ledger.jz.detail.selector.base.SelectDialogWrapDialogFragment;
+import com.ledger.jz.setting.export.widget.ImportAccountDialog;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a implements View.OnClickListener {

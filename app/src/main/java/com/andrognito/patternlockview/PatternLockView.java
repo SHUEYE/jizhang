@@ -19,8 +19,8 @@ import android.view.animation.Interpolator;
 import androidx.annotation.ColorInt;
 import androidx.annotation.Dimension;
 import androidx.core.content.ContextCompat;
-import com.cxincx.jz.R;
-import com.cxincx.jz.setting.lock.LockActivity;
+import com.ledger.jz.R;
+import com.ledger.jz.setting.lock.LockActivity;
 import com.hjq.toast.Toaster;
 import java.io.UnsupportedEncodingException;
 import java.lang.reflect.Array;
@@ -806,9 +806,9 @@ public class PatternLockView extends View {
                                     lockActivity.mBinding.lockView.i();
                                     lockActivity.updateState();
                                 } else if (lockActivity.mCurrentType != 2) {
-                                    String strN = com.cxincx.jz.core.state.d.n();
+                                    String strN = com.ledger.jz.core.state.d.n();
                                     if (strN == null || lowerCase.equals(strN)) {
-                                        com.cxincx.jz.core.state.l.C();
+                                        com.ledger.jz.core.state.l.C();
                                         lockActivity.finishActivity();
                                         if (strN == null) {
                                             Toaster.show(R.string.lock_no_vip);
@@ -818,9 +818,9 @@ public class PatternLockView extends View {
                                         lockActivity.mBinding.lockView.i();
                                     }
                                 } else if (lowerCase.equals(lockActivity.mTemp)) {
-                                    com.cxincx.jz.core.state.l.C();
-                                    com.cxincx.jz.core.state.d.E = lowerCase;
-                                    com.cxincx.jz.core.state.d.A(lowerCase, "lock");
+                                    com.ledger.jz.core.state.l.C();
+                                    com.ledger.jz.core.state.d.E = lowerCase;
+                                    com.ledger.jz.core.state.d.A(lowerCase, "lock");
                                     lockActivity.showCreateSuccess();
                                 } else {
                                     lockActivity.showError(R.string.lock_create_error);

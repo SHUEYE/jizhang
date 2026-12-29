@@ -8,13 +8,13 @@ import android.util.DisplayMetrics;
 import android.view.Display;
 import android.view.WindowManager;
 import androidx.appcompat.app.f;
-import com.cxincx.jz.core.db.h;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.MemberAmountEntity$Data;
-import com.cxincx.jz.entity.MemberAmountEntity$Item;
-import com.cxincx.jz.entity.MemberEntity;
-import com.cxincx.jz.setting.cycle.m;
+import com.ledger.jz.core.db.h;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.MemberAmountEntity$Data;
+import com.ledger.jz.entity.MemberAmountEntity$Item;
+import com.ledger.jz.entity.MemberEntity;
+import com.ledger.jz.setting.cycle.m;
 import io.objectbox.relation.ToMany;
 import java.io.PrintWriter;
 import java.io.StringWriter;
@@ -23,7 +23,7 @@ import java.util.zip.Adler32;
 import javax.crypto.Cipher;
 import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
-import com.cxincx.jz.core.util.d;
+import com.ledger.jz.core.util.d;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class b {
@@ -237,8 +237,8 @@ public abstract class b {
                 dM = detailEntity.m();
             }
             double d7 = dH - dM;
-            double dA = com.cxincx.jz.core.util.d.A(d7 / ((double) detailEntity.members.size()));
-            detailEntity.members.get(0).amount = com.cxincx.jz.core.util.d.A((d7 - (((double) detailEntity.members.size()) * dA)) + dA);
+            double dA = com.ledger.jz.core.util.d.A(d7 / ((double) detailEntity.members.size()));
+            detailEntity.members.get(0).amount = com.ledger.jz.core.util.d.A((d7 - (((double) detailEntity.members.size()) * dA)) + dA);
             for (int i10 = 1; i10 < detailEntity.members.size(); i10++) {
                 detailEntity.members.get(i10).amount = dA;
             }
@@ -253,7 +253,7 @@ public abstract class b {
                         memberEntity.isCustomAmount = memberAmountEntity$Item.custom;
                         double dA2 = memberAmountEntity$Item.amount;
                         if (z4) {
-                            dA2 = com.cxincx.jz.setting.currency.c.a(dA2, i11);
+                            dA2 = com.ledger.jz.setting.currency.c.a(dA2, i11);
                         }
                         memberEntity.amount = dA2;
                         memberEntity.id = memberAmountEntity$Item.memberId;

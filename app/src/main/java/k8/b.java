@@ -1,15 +1,15 @@
 package k8;
 
-import com.cxincx.jz.setting.auto.billparser.f;
-import com.cxincx.jz.setting.auto.billparser.i;
+import com.ledger.jz.setting.auto.billparser.f;
+import com.ledger.jz.setting.auto.billparser.i;
 import android.app.Activity;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Message;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
-import com.cxincx.jz.entity.AppConfigEntity;
-import com.cxincx.jz.setting.auto.service.AutoService;
+import com.ledger.jz.entity.AppConfigEntity;
+import com.ledger.jz.setting.auto.service.AutoService;
 import com.umeng.commonsdk.statistics.UMErrorCode;
 import com.yalantis.ucrop.view.CropImageView;
 import d0.c;
@@ -94,7 +94,7 @@ public final class b extends Handler {
                     boolean z10 = z4;
                     ExecutorService executorService = autoService.d;
                     if (executorService != null) {
-                        executorService.execute(new com.cxincx.jz.setting.auto.accessibility.c(autoService, z10, accessibilityNodeInfo, string, i10, string2));
+                        executorService.execute(new com.ledger.jz.setting.auto.accessibility.c(autoService, z10, accessibilityNodeInfo, string, i10, string2));
                         break;
                     }
                 }

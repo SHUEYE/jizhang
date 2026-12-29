@@ -3,7 +3,7 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <LinearLayout android:orientation="horizontal" android:paddingTop="12.0dip" android:paddingBottom="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
         <TextView android:gravity="center_horizontal" android:id="@id/tv_date" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/Text.Medium.SingleLine" />
-        <com.cxincx.jz.widget.AmountTextView android:gravity="center_horizontal" android:id="@id/tv_change" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" style="@style/Text.Amount.Medium" />
-        <com.cxincx.jz.widget.AmountTextView android:gravity="center_horizontal" android:id="@id/tv_sum" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" style="@style/Text.Amount.Medium" />
+        <com.ledger.jz.widget.AmountTextView android:gravity="center_horizontal" android:id="@id/tv_change" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" style="@style/Text.Amount.Medium" />
+        <com.ledger.jz.widget.AmountTextView android:gravity="center_horizontal" android:id="@id/tv_sum" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" style="@style/Text.Amount.Medium" />
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

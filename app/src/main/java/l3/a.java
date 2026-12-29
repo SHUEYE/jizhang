@@ -1,6 +1,6 @@
 package l3;
 
-import com.cxincx.jz.entity.TypeEntity;
+import com.ledger.jz.entity.TypeEntity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract /* synthetic */ class a {

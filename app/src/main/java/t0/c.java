@@ -13,13 +13,13 @@ import android.util.TypedValue;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.entity.MemberEntity;
-import com.cxincx.jz.entity.ShopEntity;
-import com.cxincx.jz.entity.ShopGroupEntity;
-import com.cxincx.jz.entity.TagEntity;
-import com.cxincx.jz.entity.TagGroupEntity;
+import com.ledger.jz.core.db.q;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.entity.MemberEntity;
+import com.ledger.jz.entity.ShopEntity;
+import com.ledger.jz.entity.ShopGroupEntity;
+import com.ledger.jz.entity.TagEntity;
+import com.ledger.jz.entity.TagGroupEntity;
 import com.google.android.material.shape.MaterialShapeDrawable;
 import com.hjq.toast.Toaster;
 import com.thegrizzlylabs.sardineandroid.impl.SardineException;
@@ -31,7 +31,7 @@ import java.util.Collection;
 import java.util.HashSet;
 import java.util.Iterator;
 import o1.h;
-import com.cxincx.jz.core.state.l;
+import com.ledger.jz.core.state.l;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class c implements h8.a {
@@ -88,7 +88,7 @@ public abstract class c implements h8.a {
                 arrayList.add(memberEntityF);
             }
         }
-        com.cxincx.jz.core.db.h.n(MemberEntity.class).k(arrayList);
+        com.ledger.jz.core.db.h.n(MemberEntity.class).k(arrayList);
     }
 
     public static void e(Collection collection, long j3, boolean z4) {
@@ -114,7 +114,7 @@ public abstract class c implements h8.a {
                 arrayList.add(shopGroupEntity2);
             }
         }
-        com.cxincx.jz.core.db.h.n(ShopGroupEntity.class).k(arrayList);
+        com.ledger.jz.core.db.h.n(ShopGroupEntity.class).k(arrayList);
         ArrayList arrayList2 = new ArrayList();
         Iterator it2 = collection.iterator();
         while (it2.hasNext()) {
@@ -130,7 +130,7 @@ public abstract class c implements h8.a {
                 arrayList2.add(shopEntityF);
             }
         }
-        com.cxincx.jz.core.db.h.n(ShopEntity.class).k(arrayList2);
+        com.ledger.jz.core.db.h.n(ShopEntity.class).k(arrayList2);
     }
 
     public static void f(Collection collection, long j3, boolean z4) {
@@ -156,7 +156,7 @@ public abstract class c implements h8.a {
                 arrayList.add(tagGroupEntity2);
             }
         }
-        com.cxincx.jz.core.db.h.n(TagGroupEntity.class).k(arrayList);
+        com.ledger.jz.core.db.h.n(TagGroupEntity.class).k(arrayList);
         ArrayList arrayList2 = new ArrayList();
         Iterator it2 = collection.iterator();
         while (it2.hasNext()) {
@@ -172,7 +172,7 @@ public abstract class c implements h8.a {
                 arrayList2.add(tagEntityF);
             }
         }
-        com.cxincx.jz.core.db.h.n(TagEntity.class).k(arrayList2);
+        com.ledger.jz.core.db.h.n(TagEntity.class).k(arrayList2);
     }
 
 
@@ -237,7 +237,7 @@ public abstract class c implements h8.a {
 
     public static String l() {
         String str = (String) h1.a.q(BaseApplication.f1092a, "wx_user", "name", "");
-        return TextUtils.isEmpty(str) ? BaseApplication.f1092a.getString(com.cxincx.jz.R.string.user_name_empty) : str;
+        return TextUtils.isEmpty(str) ? BaseApplication.f1092a.getString(com.ledger.jz.R.string.user_name_empty) : str;
     }
 
 
@@ -264,7 +264,7 @@ public abstract class c implements h8.a {
         h1.a.x(BaseApplication.f1092a, "wx_user", "name", str);
         h1.a.x(BaseApplication.f1092a, "wx_user", "url", str2);
         ;
-        Toaster.show(com.cxincx.jz.R.string.vip_login_wx_success);
+        Toaster.show(com.ledger.jz.R.string.vip_login_wx_success);
         da.e.b().e(new o5.b());
         da.e.b().e(new n5.a(1));
     }

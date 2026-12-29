@@ -14,14 +14,14 @@ import android.text.TextUtils;
 import com.alicloud.databox.opensdk.AliyunpanAction;
 
 
-import com.cxincx.jz.entity.AccountEntity;
-import com.cxincx.jz.entity.ItemTypeEntity;
-import com.cxincx.jz.main.praise.PraiseDialog;
-import com.cxincx.jz.main.praise.PraiseModel;
-import com.cxincx.jz.setting.export.widget.ImportAccountDialog;
-import com.cxincx.jz.setting.export.widget.ImportTypeDialog;
-import com.cxincx.jz.widget.dialog.f;
-import com.cxincx.jz.widget.keyboard.KeyboardDialog;
+import com.ledger.jz.entity.AccountEntity;
+import com.ledger.jz.entity.ItemTypeEntity;
+import com.ledger.jz.main.praise.PraiseDialog;
+import com.ledger.jz.main.praise.PraiseModel;
+import com.ledger.jz.setting.export.widget.ImportAccountDialog;
+import com.ledger.jz.setting.export.widget.ImportTypeDialog;
+import com.ledger.jz.widget.dialog.f;
+import com.ledger.jz.widget.keyboard.KeyboardDialog;
 import com.flask.colorpicker.ColorPickerPreference;
 import com.google.android.material.textfield.TextInputLayout;
 import com.hjq.permissions.OnPermissionCallback;
@@ -52,7 +52,7 @@ import org.json.JSONObject;
 import v1.g;
 
 /* JADX INFO: loaded from: classes3.dex */
-public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail.selector.base.b, w5.a, o1.f {
+public final class a implements d, OnPermissionCallback, f, com.ledger.jz.detail.selector.base.b, w5.a, o1.f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     public final /* synthetic */ int f7595a;
@@ -126,7 +126,7 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
         ((ColorPickerPreference) this.f7596b).b(i10);
     }
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.main.praise.PraiseDialog.b(com.cxincx.jz.main.praise.PraiseDialog):v2.a */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.main.praise.PraiseDialog.b(com.ledger.jz.main.praise.PraiseDialog):v2.a */
     public void e(Dialog dialog, TextInputLayout textInputLayout, String str) {
         Toaster.show((CharSequence) "反馈成功");
         d3.b.b("feedback_praise", "value", str != null && str.length() > 256 ? str.substring(0, 256) : str);
@@ -134,7 +134,7 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
         PraiseModel praiseModelO = kotlin.text.m.o();
         praiseModelO.finish = true;
         praiseModelO.time = System.currentTimeMillis();
-        com.cxincx.jz.core.state.d.A(com.cxincx.jz.utils.a.f(praiseModelO), "praise_data");
+        com.ledger.jz.core.state.d.A(com.ledger.jz.utils.a.f(praiseModelO), "praise_data");
         PraiseDialog praiseDialog = (PraiseDialog) this.f7596b;
         if (praiseDialog.mCancelClickListener != null) {
             praiseDialog.mCancelClickListener.l(0, null);
@@ -156,8 +156,8 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
         }
     }
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.setting.export.widget.ImportAccountDialog.b(com.cxincx.jz.setting.export.widget.ImportAccountDialog):com.cxincx.jz.entity.DetailEntity */
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.setting.export.widget.ImportTypeDialog.a(com.cxincx.jz.setting.export.widget.ImportTypeDialog):com.cxincx.jz.entity.DetailEntity */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.setting.export.widget.ImportAccountDialog.b(com.ledger.jz.setting.export.widget.ImportAccountDialog):com.ledger.jz.entity.DetailEntity */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.setting.export.widget.ImportTypeDialog.a(com.ledger.jz.setting.export.widget.ImportTypeDialog):com.ledger.jz.entity.DetailEntity */
     public void j(long j3, Object obj) {
         switch (this.f7595a) {
             case 13:
@@ -188,18 +188,18 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
 
     public Cipher k(boolean z4) throws Exception {
         KeyStore keyStore = (KeyStore) this.f7596b;
-        if (!keyStore.isKeyEntry("com.cxincx.biometricprompt.uitls.CipherHelper")) {
+        if (!keyStore.isKeyEntry("com.ledger.biometricprompt.uitls.CipherHelper")) {
             KeyGenerator keyGenerator = KeyGenerator.getInstance("AES", "AndroidKeyStore");
-            keyGenerator.init(new KeyGenParameterSpec.Builder("com.cxincx.biometricprompt.uitls.CipherHelper", 3).setBlockModes("CBC").setEncryptionPaddings("PKCS7Padding").setUserAuthenticationRequired(true).build());
+            keyGenerator.init(new KeyGenParameterSpec.Builder("com.ledger.biometricprompt.uitls.CipherHelper", 3).setBlockModes("CBC").setEncryptionPaddings("PKCS7Padding").setUserAuthenticationRequired(true).build());
             keyGenerator.generateKey();
         }
-        Key key = keyStore.getKey("com.cxincx.biometricprompt.uitls.CipherHelper", null);
+        Key key = keyStore.getKey("com.ledger.biometricprompt.uitls.CipherHelper", null);
         Cipher cipher = Cipher.getInstance("AES/CBC/PKCS7Padding");
         try {
             cipher.init(3, key);
             return cipher;
         } catch (KeyPermanentlyInvalidatedException e2) {
-            keyStore.deleteEntry("com.cxincx.biometricprompt.uitls.CipherHelper");
+            keyStore.deleteEntry("com.ledger.biometricprompt.uitls.CipherHelper");
             if (z4) {
                 k(false);
             }
@@ -214,15 +214,15 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
         if (x3.d.a(dVar)) {
             return;
         }
-        String[] stringArray = dVar.d.getResources().getStringArray(com.cxincx.jz.R.array.home_voice_tip);
+        String[] stringArray = dVar.d.getResources().getStringArray(com.ledger.jz.R.array.home_voice_tip);
         dVar.f9428e.tvVoiceTip.setText(stringArray[new Random().nextInt(stringArray.length)]);
         if (!dVar.f9429f.isShowing()) {
             dVar.f9429f.show();
             j7.c.a("showVoiceOverlay");
         }
         dVar.f9428e.progressBar.setVisibility(0);
-        dVar.f9428e.tvState.setText(com.cxincx.jz.R.string.home_voice_recording);
-        com.cxincx.jz.core.util.g.a(new com.cxincx.jz.core.db.e(21));
+        dVar.f9428e.tvState.setText(com.ledger.jz.R.string.home_voice_recording);
+        com.ledger.jz.core.util.g.a(new com.ledger.jz.core.db.e(21));
     }
 
     public void m(float f3, float f7, float f10) {
@@ -248,7 +248,7 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
         if (x3.d.a(dVar)) {
             return;
         }
-        com.cxincx.jz.account.vm.e.g("voice recognizeResult ", str);
+        com.ledger.jz.account.vm.e.g("voice recognizeResult ", str);
         dVar.f9428e.tvState.setText("");
         dVar.f9428e.progressBar.setVisibility(4);
         String str2 = null;
@@ -280,9 +280,9 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
                 Toaster.show((CharSequence) str2);
             } else {
                 if (zStartsWith) {
-                    i10 = com.cxincx.jz.R.string.home_voice_not_auth;
+                    i10 = com.ledger.jz.R.string.home_voice_not_auth;
                 } else {
-                    i10 = com.cxincx.jz.R.string.home_voice_empty;
+                    i10 = com.ledger.jz.R.string.home_voice_empty;
                 }
                 Toaster.show(i10);
             }
@@ -298,9 +298,9 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
             Toaster.show((CharSequence) str2);
         } else {
             if (zStartsWith) {
-                i10 = com.cxincx.jz.R.string.home_voice_not_auth;
+                i10 = com.ledger.jz.R.string.home_voice_not_auth;
             } else {
-                i10 = com.cxincx.jz.R.string.home_voice_empty;
+                i10 = com.ledger.jz.R.string.home_voice_empty;
             }
             Toaster.show(i10);
         }
@@ -313,22 +313,22 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
     public void onDenied(List list, boolean z4) {
         switch (this.f7595a) {
             case 2:
-                com.cxincx.jz.setting.auto.accessibility.f fVar = (com.cxincx.jz.setting.auto.accessibility.f) this.f7596b;
-                com.cxincx.jz.main.home.f fVar2 = (com.cxincx.jz.main.home.f) fVar.c;
+                com.ledger.jz.setting.auto.accessibility.f fVar = (com.ledger.jz.setting.auto.accessibility.f) this.f7596b;
+                com.ledger.jz.main.home.f fVar2 = (com.ledger.jz.main.home.f) fVar.c;
                 if (!z4) {
-                    Toaster.show(com.cxincx.jz.R.string.permission_location_request_failure);
+                    Toaster.show(com.ledger.jz.R.string.permission_location_request_failure);
                     fVar2.i(Boolean.FALSE);
                 } else {
                     fVar2.i(Boolean.TRUE);
-                    Toaster.show(com.cxincx.jz.R.string.permission_location_denied_never);
+                    Toaster.show(com.ledger.jz.R.string.permission_location_denied_never);
                     XXPermissions.startPermissionActivity((Context) fVar.f259b, (List<String>) list);
                 }
                 break;
             default:
                 if (!z4) {
-                    Toaster.show(com.cxincx.jz.R.string.permission_audio_request_failure);
+                    Toaster.show(com.ledger.jz.R.string.permission_audio_request_failure);
                 } else {
-                    Toaster.show(com.cxincx.jz.R.string.permission_audio_denied_never);
+                    Toaster.show(com.ledger.jz.R.string.permission_audio_denied_never);
                     XXPermissions.startPermissionActivity((Activity) ((x3.c) this.f7596b).f9423b.d, (List<String>) list);
                 }
                 break;
@@ -337,11 +337,11 @@ public final class a implements d, OnPermissionCallback, f, com.cxincx.jz.detail
     public void onGranted(List list, boolean z4) {
         switch (this.f7595a) {
             case 2:
-                ((com.cxincx.jz.main.home.f) ((com.cxincx.jz.setting.auto.accessibility.f) this.f7596b).c).i(Boolean.TRUE);
+                ((com.ledger.jz.main.home.f) ((com.ledger.jz.setting.auto.accessibility.f) this.f7596b).c).i(Boolean.TRUE);
                 break;
             default:
                 if (z4) {
-                    Toaster.show(com.cxincx.jz.R.string.home_voice_permission_success);
+                    Toaster.show(com.ledger.jz.R.string.home_voice_permission_success);
                 }
                 break;
         }

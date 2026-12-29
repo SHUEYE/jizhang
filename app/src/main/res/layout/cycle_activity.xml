@@ -10,8 +10,8 @@
         </com.google.android.material.button.MaterialButtonToggleGroup>
     </com.google.android.material.appbar.AppBarLayout>
     <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
-        <com.cxincx.base.widget.EmptySwipeRecyclerView android:id="@id/rv_list" android:paddingBottom="@dimen/has_fab_list_bottom_margin" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-        <com.cxincx.jz.widget.EmptyView android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/empty_view_margin" android:layout_marginBottom="@dimen/empty_view_margin" app:anim="anim/puzzle.json" app:text="@string/cycle_empty" />
+        <com.ledger.base.widget.EmptySwipeRecyclerView android:id="@id/rv_list" android:paddingBottom="@dimen/has_fab_list_bottom_margin" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <com.ledger.jz.widget.EmptyView android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/empty_view_margin" android:layout_marginBottom="@dimen/empty_view_margin" app:anim="anim/puzzle.json" app:text="@string/cycle_empty" />
     </LinearLayout>
     <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton android:layout_gravity="end|bottom|center" android:id="@id/fab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/fab_margin" android:text="@string/cycle_add" app:icon="@drawable/ic_action_add" />
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

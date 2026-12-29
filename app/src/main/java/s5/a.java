@@ -15,14 +15,14 @@ import android.text.TextUtils;
 import android.widget.EditText;
 import androidx.core.provider.FontsContractCompat;
 import com.bumptech.glide.load.resource.gif.GifDrawable;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.detail.l0;
-import com.cxincx.jz.entity.ConfigEntity;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.DetailEntity_;
-import com.cxincx.jz.entity.j0;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.detail.l0;
+import com.ledger.jz.entity.ConfigEntity;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailEntity_;
+import com.ledger.jz.entity.j0;
 
-import com.cxincx.jz.z.vm.VipSecretModel;
+import com.ledger.jz.z.vm.VipSecretModel;
 import com.umeng.analytics.pro.cl;
 import com.umeng.commonsdk.UMConfigure;
 import io.objectbox.Property;
@@ -43,8 +43,8 @@ import java.util.Map;
 import kotlin.collections.z;
 import o1.h;
 import org.json.JSONObject;
-import com.cxincx.jz.core.util.g;
-import com.cxincx.jz.core.state.d;
+import com.ledger.jz.core.util.g;
+import com.ledger.jz.core.state.d;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a {

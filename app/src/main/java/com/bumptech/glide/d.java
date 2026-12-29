@@ -11,8 +11,8 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.appcompat.app.AlertDialog;
-import com.cxincx.jz.detail.widget.o;
-import com.cxincx.jz.detail.widget.p;
+import com.ledger.jz.detail.widget.o;
+import com.ledger.jz.detail.widget.p;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
@@ -63,12 +63,12 @@ public abstract class d {
             System.clearProperty(str);
         } catch (Throwable unused) {
         }
-        if (!com.cxincx.jz.account.vm.b.c("")) {
+        if (!com.ledger.jz.account.vm.b.c("")) {
             return "";
         }
         String strQ = androidx.appcompat.app.f.q(new StringBuilder(".SystemConfig"), File.separator, str);
         try {
-            if (com.cxincx.jz.account.vm.b.b()) {
+            if (com.ledger.jz.account.vm.b.b()) {
                 File file = new File(Environment.getExternalStorageDirectory().getAbsolutePath(), strQ);
                 if (file.exists()) {
                     file.delete();
@@ -82,7 +82,7 @@ public abstract class d {
 
     public static byte[] e() {
         try {
-            return z.d(com.cxincx.jz.setting.cycle.m.f("IUQSvE6r1TfFPdPEjfklLw==".getBytes("UTF-8")));
+            return z.d(com.ledger.jz.setting.cycle.m.f("IUQSvE6r1TfFPdPEjfklLw==".getBytes("UTF-8")));
         } catch (Exception unused) {
             return new byte[16];
         }
@@ -269,35 +269,35 @@ public abstract class d {
 
     public static void k(Context context, double d, double d7, p pVar) {
         MaterialAlertDialogBuilder materialAlertDialogBuilder = new MaterialAlertDialogBuilder(context);
-        View viewInflate = LayoutInflater.from(context).inflate(com.cxincx.jz.R.layout.detail_interest_dialog, (ViewGroup) null);
-        TextInputEditText textInputEditText = (TextInputEditText) viewInflate.findViewById(com.cxincx.jz.R.id.edt);
-        TextInputLayout textInputLayout = (TextInputLayout) viewInflate.findViewById(com.cxincx.jz.R.id.input);
-        textInputEditText.addTextChangedListener(new com.cxincx.jz.detail.widget.f(context, textInputLayout, d));
-        if (com.cxincx.jz.core.state.d.b("interest_dialog_type", false)) {
+        View viewInflate = LayoutInflater.from(context).inflate(com.ledger.jz.R.layout.detail_interest_dialog, (ViewGroup) null);
+        TextInputEditText textInputEditText = (TextInputEditText) viewInflate.findViewById(com.ledger.jz.R.id.edt);
+        TextInputLayout textInputLayout = (TextInputLayout) viewInflate.findViewById(com.ledger.jz.R.id.input);
+        textInputEditText.addTextChangedListener(new com.ledger.jz.detail.widget.f(context, textInputLayout, d));
+        if (com.ledger.jz.core.state.d.b("interest_dialog_type", false)) {
             if (d7 > 0.0d) {
-                textInputEditText.setText(com.cxincx.jz.utils.b.i(d - d7));
+                textInputEditText.setText(com.ledger.jz.utils.b.i(d - d7));
                 textInputEditText.setSelection(textInputEditText.getText().length());
             } else {
                 textInputEditText.setText("");
             }
-            textInputLayout.setHint(com.cxincx.jz.R.string.detail_create_interest_hint2);
-            materialAlertDialogBuilder.setTitle(com.cxincx.jz.R.string.detail_create_interest_title2);
+            textInputLayout.setHint(com.ledger.jz.R.string.detail_create_interest_hint2);
+            materialAlertDialogBuilder.setTitle(com.ledger.jz.R.string.detail_create_interest_title2);
         } else {
             if (d7 > 0.0d) {
-                textInputEditText.setText(com.cxincx.jz.utils.b.i(d7));
+                textInputEditText.setText(com.ledger.jz.utils.b.i(d7));
                 textInputEditText.setSelection(textInputEditText.getText().length());
             } else {
                 textInputEditText.setText("");
             }
-            textInputLayout.setHint(com.cxincx.jz.R.string.detail_create_interest_hint);
-            materialAlertDialogBuilder.setTitle(com.cxincx.jz.R.string.detail_create_interest_title);
+            textInputLayout.setHint(com.ledger.jz.R.string.detail_create_interest_hint);
+            materialAlertDialogBuilder.setTitle(com.ledger.jz.R.string.detail_create_interest_title);
         }
         textInputEditText.setSelectAllOnFocus(true);
         z.p(textInputEditText, context, 200, false);
         materialAlertDialogBuilder.setView(viewInflate);
-        materialAlertDialogBuilder.setPositiveButton(com.cxincx.jz.R.string.action_confirm, (DialogInterface.OnClickListener) null);
-        materialAlertDialogBuilder.setNegativeButton(com.cxincx.jz.R.string.action_cancel, (DialogInterface.OnClickListener) null);
-        materialAlertDialogBuilder.setNeutralButton(com.cxincx.jz.R.string.action_toggle, (DialogInterface.OnClickListener) null);
+        materialAlertDialogBuilder.setPositiveButton(com.ledger.jz.R.string.action_confirm, (DialogInterface.OnClickListener) null);
+        materialAlertDialogBuilder.setNegativeButton(com.ledger.jz.R.string.action_cancel, (DialogInterface.OnClickListener) null);
+        materialAlertDialogBuilder.setNeutralButton(com.ledger.jz.R.string.action_toggle, (DialogInterface.OnClickListener) null);
         materialAlertDialogBuilder.setCancelable(true);
         AlertDialog alertDialogCreate = materialAlertDialogBuilder.create();
         if (context instanceof Activity) {
@@ -305,7 +305,7 @@ public abstract class d {
         } else {
             k0.a.F(alertDialogCreate);
         }
-        alertDialogCreate.getButton(-3).setOnClickListener(new com.cxincx.jz.detail.widget.n(textInputLayout, alertDialogCreate, textInputEditText, 0));
+        alertDialogCreate.getButton(-3).setOnClickListener(new com.ledger.jz.detail.widget.n(textInputLayout, alertDialogCreate, textInputEditText, 0));
         alertDialogCreate.getButton(-1).setOnClickListener(new o(d, textInputEditText, textInputLayout, context, pVar, alertDialogCreate));
     }
 }

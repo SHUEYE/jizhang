@@ -9,14 +9,14 @@ import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
 import androidx.appcompat.app.AlertDialog;
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.databinding.MainHomeVoiceLayoutBinding;
-import com.cxincx.jz.detail.i;
-import com.cxincx.jz.entity.AccountEntity;
-import com.cxincx.jz.entity.AppConfigEntity;
-import com.cxincx.jz.entity.j0;
-import com.cxincx.jz.main.voice.VoiceCounter$Data;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.databinding.MainHomeVoiceLayoutBinding;
+import com.ledger.jz.detail.i;
+import com.ledger.jz.entity.AccountEntity;
+import com.ledger.jz.entity.AppConfigEntity;
+import com.ledger.jz.entity.j0;
+import com.ledger.jz.main.voice.VoiceCounter$Data;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.hjq.permissions.Permission;
 import com.hjq.permissions.XXPermissions;
@@ -76,7 +76,7 @@ public final class d {
     public final void d(XXBaseActivity xXBaseActivity, View view) {
         j7.c.a("voice onCreate");
         this.d = xXBaseActivity;
-        view.setOnLongClickListener(new com.cxincx.jz.setting.d(3, this));
+        view.setOnLongClickListener(new com.ledger.jz.setting.d(3, this));
         view.setOnTouchListener(new b(this));
     }
 
@@ -112,9 +112,9 @@ public final class d {
         }
         int iG = com.bumptech.glide.c.g();
         String strV = o1.h.v(System.currentTimeMillis());
-        VoiceCounter$Data voiceCounter$Data = (VoiceCounter$Data) com.cxincx.jz.utils.a.b(VoiceCounter$Data.class, AppConfigEntity.c("voice_data", null));
+        VoiceCounter$Data voiceCounter$Data = (VoiceCounter$Data) com.ledger.jz.utils.a.b(VoiceCounter$Data.class, AppConfigEntity.c("voice_data", null));
         if (((voiceCounter$Data == null || !strV.equals(voiceCounter$Data.date)) ? 0 : voiceCounter$Data.count) >= iG) {
-            Toaster.show((CharSequence) this.d.getString(com.cxincx.jz.R.string.home_voice_limit, Integer.valueOf(com.bumptech.glide.c.g())));
+            Toaster.show((CharSequence) this.d.getString(com.ledger.jz.R.string.home_voice_limit, Integer.valueOf(com.bumptech.glide.c.g())));
             d3.b.a("voice_limit");
             return;
         }
@@ -141,7 +141,7 @@ public final class d {
             XXBaseActivity xXBaseActivity2 = this.d;
             String appId = "";
             String secretId = "";
-            String str = com.cxincx.jz.core.state.l.u(23);
+            String str = com.ledger.jz.core.state.l.u(23);
             if (j0.f(appId) || j0.f(secretId) || j0.f(str)) {
                 return;
             }
@@ -190,11 +190,11 @@ public final class d {
             fVar.d = new l5.a(i10, this);
         }
         if (!XXPermissions.isGranted(this.d, Permission.RECORD_AUDIO)) {
-            com.cxincx.jz.widget.dialog.d.g(this.d, com.cxincx.jz.R.string.home_voice_permission_title, com.cxincx.jz.R.string.home_voice_permission_tip, com.cxincx.jz.R.string.tip_confirm, new c(this, i11));
+            com.ledger.jz.widget.dialog.d.g(this.d, com.ledger.jz.R.string.home_voice_permission_title, com.ledger.jz.R.string.home_voice_permission_tip, com.ledger.jz.R.string.tip_confirm, new c(this, i11));
             return;
         }
         if (z4) {
-            Toaster.show(com.cxincx.jz.R.string.home_voice_permission_success);
+            Toaster.show(com.ledger.jz.R.string.home_voice_permission_success);
             return;
         }
         try {
@@ -203,7 +203,7 @@ public final class d {
             d3.b.a("voice_start");
         } catch (Exception e2) {
             e2.printStackTrace();
-            Toaster.show(com.cxincx.jz.R.string.home_voice_start_error);
+            Toaster.show(com.ledger.jz.R.string.home_voice_start_error);
             d3.b.a("voice_error");
         }
     }
@@ -237,7 +237,7 @@ public final class d {
                 if (a(dVar2)) {
                     return;
                 }
-                dVar2.f9428e.tvState.setText(com.cxincx.jz.R.string.home_voice_complete);
+                dVar2.f9428e.tvState.setText(com.ledger.jz.R.string.home_voice_complete);
             }
         } catch (Exception e2) {
             e2.printStackTrace();

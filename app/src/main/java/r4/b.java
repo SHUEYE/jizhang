@@ -1,9 +1,9 @@
 package r4;
 
 import android.text.TextUtils;
-import com.cxincx.jz.entity.CurrencyEntity;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.setting.cycle.m;
+import com.ledger.jz.entity.CurrencyEntity;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.setting.cycle.m;
 import java.util.Date;
 import java.util.Map;
 
@@ -81,12 +81,12 @@ public final class b extends s4.a {
         if (!TextUtils.isEmpty(strArr[this.f8863j])) {
             s4.a.b(detailEntity, strArr[this.f8863j]);
         }
-        double dC = com.cxincx.jz.core.util.d.C(com.cxincx.jz.core.util.d.i(strArr[this.f8864k]));
+        double dC = com.ledger.jz.core.util.d.C(com.ledger.jz.core.util.d.i(strArr[this.f8864k]));
         if (detailEntity.detailType == 0 && (str = strArr[this.f8864k]) != null && !str.contains("-")) {
             detailEntity.detailType = 1;
         }
         if (!TextUtils.isEmpty(strArr[this.f8865l]) && !"CNY".equals(strArr[this.f8865l])) {
-            for (Map.Entry entry : ((Map<?, ?>) com.cxincx.jz.setting.currency.c.f()).entrySet()) {
+            for (Map.Entry entry : ((Map<?, ?>) com.ledger.jz.setting.currency.c.f()).entrySet()) {
                 if (((CurrencyEntity) entry.getValue()).code.equals(strArr[this.f8865l])) {
                     detailEntity.C(dC, ((Integer) entry.getKey()).intValue());
                     return detailEntity;
@@ -109,7 +109,7 @@ public final class b extends s4.a {
         return -1;
     }
     public final o0.a n(int i10, String[] strArr) {
-        if (i10 == 0 && com.cxincx.jz.core.util.d.C(strArr[this.f8864k]) > 0.0d) {
+        if (i10 == 0 && com.ledger.jz.core.util.d.C(strArr[this.f8864k]) > 0.0d) {
             return new o0.a(20, "其它", e(1, "收入", "其它"));
         }
         if (i10 == 0 || i10 == 1) {

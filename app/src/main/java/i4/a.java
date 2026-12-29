@@ -2,8 +2,8 @@
 package i4;
 
 import android.text.TextUtils;
-import com.cxincx.jz.setting.backup.aliyun.AliyunpanFile;
-import com.cxincx.jz.setting.backup.manager.QuickSyncManager$Data;
+import com.ledger.jz.setting.backup.aliyun.AliyunpanFile;
+import com.ledger.jz.setting.backup.manager.QuickSyncManager$Data;
 import java.io.File;
 import java.util.Calendar;
 import java.util.Date;
@@ -38,7 +38,7 @@ public final class a {
         String str = aliyunpanFile.name;
         this.f6491e = str;
         if (str.equals("我的密钥")) {
-            this.c = com.cxincx.jz.R.drawable.ic_vip_active;
+            this.c = com.ledger.jz.R.drawable.ic_vip_active;
             this.f6489a = "历史版本记录（免费版无需授权）";
             this.d = str;
             this.f6490b = 0L;
@@ -55,7 +55,7 @@ public final class a {
         }
         this.d = a(str);
         this.f6489a = b(this.f6490b, aliyunpanFile.size, str);
-        this.c = com.cxincx.jz.R.drawable.ic_file_cloud;
+        this.c = com.ledger.jz.R.drawable.ic_file_cloud;
     }
 
     public a(QuickSyncManager$Data quickSyncManager$Data) {
@@ -78,7 +78,7 @@ public final class a {
         this.f6492f = strA;
         this.f6491e = strA;
         if (aVar.a() != null && aVar.a().equals("我的密钥")) {
-            this.c = com.cxincx.jz.R.drawable.ic_vip_active;
+            this.c = com.ledger.jz.R.drawable.ic_vip_active;
             this.f6489a = "历史版本记录（免费版无需授权）";
             this.d = aVar.a();
             this.f6490b = 0L;
@@ -95,7 +95,7 @@ public final class a {
         long jLongValue = l7 != null ? l7.longValue() : 0L;
         this.d = a(strA);
         this.f6489a = b(this.f6490b, jLongValue, strA);
-        this.c = com.cxincx.jz.R.drawable.ic_file_cloud;
+        this.c = com.ledger.jz.R.drawable.ic_file_cloud;
     }
 
     public a(com.thegrizzlylabs.sardineandroid.DavResource res) {
@@ -105,7 +105,7 @@ public final class a {
         this.f6492f = strA;
         this.f6491e = strA;
         if ("我的密钥".equals(strA)) {
-            this.c = com.cxincx.jz.R.drawable.ic_vip_active;
+            this.c = com.ledger.jz.R.drawable.ic_vip_active;
             this.f6489a = "历史版本记录（免费版无需授权）";
             this.d = strA;
             this.f6490b = 0L;
@@ -117,7 +117,7 @@ public final class a {
         long jLongValue = l7 != null ? l7.longValue() : 0L;
         this.d = a(strA);
         this.f6489a = b(this.f6490b, jLongValue, strA);
-        this.c = com.cxincx.jz.R.drawable.ic_file_cloud;
+        this.c = com.ledger.jz.R.drawable.ic_file_cloud;
     }
 
     public a(File file) {
@@ -127,7 +127,7 @@ public final class a {
         String name = file.getName();
         this.f6491e = name;
         if (name.equals("我的密钥")) {
-            this.c = com.cxincx.jz.R.drawable.ic_vip_active;
+            this.c = com.ledger.jz.R.drawable.ic_vip_active;
             this.f6489a = "历史版本记录（免费版无需授权）";
             this.d = name;
             this.f6490b = 0L;
@@ -137,7 +137,7 @@ public final class a {
         this.f6490b = jLastModified;
         this.d = a(name);
         this.f6489a = b(jLastModified, file.length(), name);
-        this.c = com.cxincx.jz.R.drawable.ic_backup_file;
+        this.c = com.ledger.jz.R.drawable.ic_backup_file;
     }
 
     public static String a(String str) {
@@ -181,11 +181,11 @@ public final class a {
         }
         if (strReplaceAll == null) {
             StringBuilder sbW = androidx.appcompat.app.f.w(str2, "，");
-            sbW.append(com.cxincx.jz.utils.b.j(j4));
+            sbW.append(com.ledger.jz.utils.b.j(j4));
             return sbW.toString();
         }
         StringBuilder sbW2 = androidx.appcompat.app.f.w(str2, "，");
-        sbW2.append(com.cxincx.jz.utils.b.j(j4));
+        sbW2.append(com.ledger.jz.utils.b.j(j4));
         sbW2.append("，");
         sbW2.append(strReplaceAll);
         sbW2.append(" 笔明细");

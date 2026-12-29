@@ -7,7 +7,7 @@ import android.os.Looper;
 import android.text.TextUtils;
 import androidx.appcompat.app.f;
 import androidx.work.WorkRequest;
-import com.cxincx.jz.setting.cycle.m;
+import com.ledger.jz.setting.cycle.m;
 import com.umeng.analytics.pro.bv;
 import java.util.ArrayList;
 import java.util.Iterator;

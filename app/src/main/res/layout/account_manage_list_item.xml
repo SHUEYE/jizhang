@@ -12,7 +12,7 @@
                 <TextView android:id="@id/tv_sub_name" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" style="@style/Text.Small" />
             </LinearLayout>
             <LinearLayout android:gravity="right" android:orientation="vertical" android:id="@id/layout_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginRight="16.0dip" android:minWidth="64.0dip">
-                <com.cxincx.jz.widget.AmountTextView android:gravity="center_vertical" android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Amount" />
+                <com.ledger.jz.widget.AmountTextView android:gravity="center_vertical" android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Amount" />
                 <TextView android:id="@id/tv_account" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" android:maxLines="1" style="@style/Text.Min.Body" />
             </LinearLayout>
             <ImageView android:id="@id/img_sort" android:paddingLeft="16.0dip" android:paddingRight="16.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="-16.0dip" android:src="@drawable/ic_sort" />

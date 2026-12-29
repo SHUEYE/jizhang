@@ -1,7 +1,7 @@
 package r4;
 
 import android.text.TextUtils;
-import com.cxincx.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailEntity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class c extends s4.a {
@@ -114,7 +114,7 @@ public final class c extends s4.a {
                     detailEntity.bx = 2;
                 }
                 if (detailEntity.detailType == 0 && !TextUtils.isEmpty(strArr[this.f8880q])) {
-                    detailEntity.preferentialAmount = com.cxincx.jz.core.util.d.B(strArr[this.f8880q]);
+                    detailEntity.preferentialAmount = com.ledger.jz.core.util.d.B(strArr[this.f8880q]);
                 }
                 break;
             default:

@@ -10,8 +10,8 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.viewpager.widget.PagerAdapter;
 import androidx.viewpager.widget.ViewPager;
-import com.cxincx.jz.detail.DetailCalendarActivity;
-import com.cxincx.jz.detail.vm.DetailCalendarViewModel;
+import com.ledger.jz.detail.DetailCalendarActivity;
+import com.ledger.jz.detail.vm.DetailCalendarViewModel;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -154,11 +154,11 @@ public final class MonthViewPager extends ViewPager {
                     q qVar = MonthViewPager.this.mDelegate.f4115q0;
                     int year = calendar.getYear();
                     int month = calendar.getMonth();
-                    com.cxincx.jz.detail.g0 g0Var = (com.cxincx.jz.detail.g0) qVar;
+                    com.ledger.jz.detail.g0 g0Var = (com.ledger.jz.detail.g0) qVar;
                     DetailCalendarActivity detailCalendarActivity = (DetailCalendarActivity) g0Var.c;
                     ((DetailCalendarViewModel) detailCalendarActivity.getViewModel()).setTime(year, month, 1);
                     TextView textView = detailCalendarActivity.mTitleBinding.tvTitle;
-                    int i11 = com.cxincx.jz.R.string.detail_calendar_date;
+                    int i11 = com.ledger.jz.R.string.detail_calendar_date;
                     DetailCalendarViewModel detailCalendarViewModel = (DetailCalendarViewModel) g0Var.f1365b;
                     textView.setText(detailCalendarActivity.getString(i11, Integer.valueOf(detailCalendarViewModel.getYear()), Integer.valueOf(detailCalendarViewModel.getMonth())));
                     detailCalendarActivity.updateToday(year, month, 1);
@@ -198,7 +198,7 @@ public final class MonthViewPager extends ViewPager {
                     int i12 = MonthViewPager.this.mDelegate.f4091b;
                     weekBar.getClass();
                     if (MonthViewPager.this.mDelegate.f4111o0 != null) {
-                        ((com.cxincx.jz.detail.h) MonthViewPager.this.mDelegate.f4111o0).c(MonthViewPager.this.mDelegate.f4117r0);
+                        ((com.ledger.jz.detail.h) MonthViewPager.this.mDelegate.f4111o0).c(MonthViewPager.this.mDelegate.f4117r0);
                     }
                 }
                 a aVar = (a) MonthViewPager.this.findViewWithTag(Integer.valueOf(i10));
@@ -338,7 +338,7 @@ public final class MonthViewPager extends ViewPager {
         }
         o oVar = this.mDelegate.f4111o0;
         if (oVar != null && z7) {
-            ((com.cxincx.jz.detail.h) oVar).c(calendar);
+            ((com.ledger.jz.detail.h) oVar).c(calendar);
         }
         i iVar = this.mDelegate.f4113p0;
         if (iVar != null) {
@@ -369,7 +369,7 @@ public final class MonthViewPager extends ViewPager {
             return;
         }
         v vVar2 = this.mDelegate;
-        ((com.cxincx.jz.detail.h) vVar2.f4111o0).c(vVar2.f4117r0);
+        ((com.ledger.jz.detail.h) vVar2.f4111o0).c(vVar2.f4117r0);
     }
     public void setCurrentItem(int i10) {
         setCurrentItem(i10, true);
@@ -487,7 +487,7 @@ public final class MonthViewPager extends ViewPager {
         }
         o oVar = this.mDelegate.f4111o0;
         if (oVar != null) {
-            ((com.cxincx.jz.detail.h) oVar).c(calendar);
+            ((com.ledger.jz.detail.h) oVar).c(calendar);
         }
         updateSelected();
     }

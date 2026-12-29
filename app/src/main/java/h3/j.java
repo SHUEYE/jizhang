@@ -5,9 +5,9 @@ import android.graphics.drawable.ColorDrawable;
 import android.graphics.drawable.Drawable;
 import androidx.core.content.ContextCompat;
 import androidx.core.view.ViewCompat;
-import com.cxincx.jz.base.XxLoadingActivity;
-import com.cxincx.jz.setting.export.p;
-import com.cxincx.jz.widget.AmountTextView;
+import com.ledger.jz.base.XxLoadingActivity;
+import com.ledger.jz.setting.export.p;
+import com.ledger.jz.widget.AmountTextView;
 import com.github.mikephil.charting.charts.LineChart;
 import com.github.mikephil.charting.charts.PieChart;
 import com.github.mikephil.charting.components.LimitLine;
@@ -29,31 +29,31 @@ public abstract class j {
     }
 
     public static Drawable b(Context context, int i10) {
-        if (i10 == com.cxincx.jz.R.id.chart_speeding_line) {
+        if (i10 == com.ledger.jz.R.id.chart_speeding_line) {
             if (f1.b.s(27)) {
-                return com.cxincx.jz.core.state.d.f9447e ? ContextCompat.getDrawable(context, com.cxincx.jz.R.drawable.line_chart_fade_red) : ContextCompat.getDrawable(context, com.cxincx.jz.R.drawable.line_chart_fade_green);
+                return com.ledger.jz.core.state.d.f9447e ? ContextCompat.getDrawable(context, com.ledger.jz.R.drawable.line_chart_fade_red) : ContextCompat.getDrawable(context, com.ledger.jz.R.drawable.line_chart_fade_green);
             }
-            return com.cxincx.jz.core.state.d.f9447e ? new ColorDrawable(com.cxincx.jz.core.util.c.a(context, com.cxincx.jz.R.color.line_chart_red)) : new ColorDrawable(com.cxincx.jz.core.util.c.a(context, com.cxincx.jz.R.color.line_chart_green));
+            return com.ledger.jz.core.state.d.f9447e ? new ColorDrawable(com.ledger.jz.core.util.c.a(context, com.ledger.jz.R.color.line_chart_red)) : new ColorDrawable(com.ledger.jz.core.util.c.a(context, com.ledger.jz.R.color.line_chart_green));
         }
-        if (i10 != com.cxincx.jz.R.id.chart_income_line) {
-            return f1.b.s(27) ? ContextCompat.getDrawable(context, com.cxincx.jz.R.drawable.line_chart_fade_balance) : new ColorDrawable(com.cxincx.jz.core.util.c.a(context, com.cxincx.jz.R.color.line_chart_blue));
+        if (i10 != com.ledger.jz.R.id.chart_income_line) {
+            return f1.b.s(27) ? ContextCompat.getDrawable(context, com.ledger.jz.R.drawable.line_chart_fade_balance) : new ColorDrawable(com.ledger.jz.core.util.c.a(context, com.ledger.jz.R.color.line_chart_blue));
         }
         if (f1.b.s(27)) {
-            return com.cxincx.jz.core.state.d.f9447e ? ContextCompat.getDrawable(context, com.cxincx.jz.R.drawable.line_chart_fade_green) : ContextCompat.getDrawable(context, com.cxincx.jz.R.drawable.line_chart_fade_red);
+            return com.ledger.jz.core.state.d.f9447e ? ContextCompat.getDrawable(context, com.ledger.jz.R.drawable.line_chart_fade_green) : ContextCompat.getDrawable(context, com.ledger.jz.R.drawable.line_chart_fade_red);
         }
-        return com.cxincx.jz.core.state.d.f9447e ? new ColorDrawable(com.cxincx.jz.core.util.c.a(context, com.cxincx.jz.R.color.line_chart_green)) : new ColorDrawable(com.cxincx.jz.core.util.c.a(context, com.cxincx.jz.R.color.line_chart_red));
+        return com.ledger.jz.core.state.d.f9447e ? new ColorDrawable(com.ledger.jz.core.util.c.a(context, com.ledger.jz.R.color.line_chart_green)) : new ColorDrawable(com.ledger.jz.core.util.c.a(context, com.ledger.jz.R.color.line_chart_red));
     }
 
     public static ArrayList c(Context context, boolean z4) {
         ArrayList arrayList = new ArrayList();
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_1)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_2)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_3)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_4)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_5)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_6)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_7)));
-        if ((z4 && !com.cxincx.jz.core.state.d.f9447e) || (!z4 && com.cxincx.jz.core.state.d.f9447e)) {
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_1)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_2)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_3)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_4)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_5)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_6)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_7)));
+        if ((z4 && !com.ledger.jz.core.state.d.f9447e) || (!z4 && com.ledger.jz.core.state.d.f9447e)) {
             Collections.reverse(arrayList);
         }
         return arrayList;
@@ -61,14 +61,14 @@ public abstract class j {
 
     public static ArrayList d(Context context, boolean z4) {
         ArrayList arrayList = new ArrayList();
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_1)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_2)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_3)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_4)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_5)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_6)));
-        arrayList.add(Integer.valueOf(context.getColor(com.cxincx.jz.R.color.pie_chart_7)));
-        if ((z4 && !com.cxincx.jz.core.state.d.f9447e) || (!z4 && com.cxincx.jz.core.state.d.f9447e)) {
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_1)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_2)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_3)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_4)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_5)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_6)));
+        arrayList.add(Integer.valueOf(context.getColor(com.ledger.jz.R.color.pie_chart_7)));
+        if ((z4 && !com.ledger.jz.core.state.d.f9447e) || (!z4 && com.ledger.jz.core.state.d.f9447e)) {
             Collections.reverse(arrayList);
         }
         return arrayList;
@@ -79,8 +79,8 @@ public abstract class j {
         limitLine.enableDashedLine(10.0f, 10.0f, 0.0f);
         limitLine.setLabelPosition(LimitLine.LimitLabelPosition.LEFT_TOP);
         limitLine.setTextSize(10.0f);
-        limitLine.setTextColor(com.cxincx.jz.core.util.c.j(context));
-        limitLine.setLineColor(com.cxincx.jz.core.util.c.j(context));
+        limitLine.setTextColor(com.ledger.jz.core.util.c.j(context));
+        limitLine.setLineColor(com.ledger.jz.core.util.c.j(context));
     }
 
     public static void f(Context context, LineChart lineChart, boolean z4, boolean z7) {
@@ -102,7 +102,7 @@ public abstract class j {
         xAxis.setGranularity(1.0f);
         xAxis.setDrawAxisLine(false);
         xAxis.setTextSize(11.0f);
-        xAxis.setTextColor(com.cxincx.jz.core.util.c.f(context));
+        xAxis.setTextColor(com.ledger.jz.core.util.c.f(context));
         xAxis.setLabelCount(25);
         YAxis axisLeft = lineChart.getAxisLeft();
         if (z7) {
@@ -110,7 +110,7 @@ public abstract class j {
             axisLeft.setDrawAxisLine(false);
             axisLeft.setDrawGridLines(true);
             axisLeft.setDrawLabels(true);
-            axisLeft.setTextColor(com.cxincx.jz.core.util.c.f(context));
+            axisLeft.setTextColor(com.ledger.jz.core.util.c.f(context));
             axisLeft.setGridColor(f6.e.b(context, a6.c.colorSurfaceVariant, ViewCompat.MEASURED_STATE_MASK));
             axisLeft.enableGridDashedLine(10.0f, 5.0f, 0.0f);
             axisLeft.setTextSize(9.0f);
@@ -133,21 +133,21 @@ public abstract class j {
         lineDataSet.setLineWidth(2.0f);
         lineDataSet.setDrawCircleHole(false);
         lineDataSet.setValueTextSize(12.0f);
-        lineDataSet.setValueTextColor(com.cxincx.jz.core.util.c.e(context));
+        lineDataSet.setValueTextColor(com.ledger.jz.core.util.c.e(context));
         lineDataSet.enableDashedHighlightLine(10.0f, 5.0f, 0.0f);
         lineDataSet.setFillFormatter(new p(26, lineChart));
-        if (lineChart.getId() == com.cxincx.jz.R.id.chart_speeding_line) {
-            if (com.cxincx.jz.core.state.d.f9447e) {
-                lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_red));
+        if (lineChart.getId() == com.ledger.jz.R.id.chart_speeding_line) {
+            if (com.ledger.jz.core.state.d.f9447e) {
+                lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_red));
             } else {
-                lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_green));
+                lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_green));
             }
-        } else if (lineChart.getId() != com.cxincx.jz.R.id.chart_income_line) {
-            lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_blue));
-        } else if (com.cxincx.jz.core.state.d.f9447e) {
-            lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_green));
+        } else if (lineChart.getId() != com.ledger.jz.R.id.chart_income_line) {
+            lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_blue));
+        } else if (com.ledger.jz.core.state.d.f9447e) {
+            lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_green));
         } else {
-            lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_red));
+            lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_red));
         }
         lineDataSet.setDrawFilled(true);
         lineDataSet.setFillDrawable(b(context, lineChart.getId()));
@@ -166,14 +166,14 @@ public abstract class j {
         lineDataSet.setMode(LineDataSet.Mode.HORIZONTAL_BEZIER);
         lineDataSet.setLineWidth(2.0f);
         lineDataSet.setDrawHorizontalHighlightIndicator(false);
-        lineDataSet.setHighLightColor(com.cxincx.jz.core.util.c.f(context));
+        lineDataSet.setHighLightColor(com.ledger.jz.core.util.c.f(context));
         lineDataSet.setDrawCircleHole(false);
         lineDataSet.setDrawCircles(lineDataSet.getValues().size() == 1);
         if (!z4) {
-            int color = context.getColor(com.cxincx.jz.R.color.bar_chart_1);
-            int color2 = context.getColor(com.cxincx.jz.R.color.bar_chart_2);
-            if (i10 == com.cxincx.jz.R.id.chart_speeding_line) {
-                if (com.cxincx.jz.core.state.d.f9447e) {
+            int color = context.getColor(com.ledger.jz.R.color.bar_chart_1);
+            int color2 = context.getColor(com.ledger.jz.R.color.bar_chart_2);
+            if (i10 == com.ledger.jz.R.id.chart_speeding_line) {
+                if (com.ledger.jz.core.state.d.f9447e) {
                     lineDataSet.setColor(color);
                     lineDataSet.setCircleColor(color);
                     return;
@@ -183,7 +183,7 @@ public abstract class j {
                     return;
                 }
             }
-            if (com.cxincx.jz.core.state.d.f9447e) {
+            if (com.ledger.jz.core.state.d.f9447e) {
                 lineDataSet.setColor(color2);
                 lineDataSet.setCircleColor(color2);
                 return;
@@ -195,26 +195,26 @@ public abstract class j {
         }
         lineDataSet.setDrawFilled(true);
         lineDataSet.setFillDrawable(b(context, i10));
-        if (i10 == com.cxincx.jz.R.id.chart_speeding_line) {
-            if (com.cxincx.jz.core.state.d.f9447e) {
-                lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_red));
-                lineDataSet.setCircleColor(context.getColor(com.cxincx.jz.R.color.line_chart_red));
+        if (i10 == com.ledger.jz.R.id.chart_speeding_line) {
+            if (com.ledger.jz.core.state.d.f9447e) {
+                lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_red));
+                lineDataSet.setCircleColor(context.getColor(com.ledger.jz.R.color.line_chart_red));
                 return;
             } else {
-                lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_green));
-                lineDataSet.setCircleColor(context.getColor(com.cxincx.jz.R.color.line_chart_green));
+                lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_green));
+                lineDataSet.setCircleColor(context.getColor(com.ledger.jz.R.color.line_chart_green));
                 return;
             }
         }
-        if (i10 != com.cxincx.jz.R.id.chart_income_line) {
-            lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_blue));
-            lineDataSet.setCircleColor(context.getColor(com.cxincx.jz.R.color.line_chart_blue));
-        } else if (com.cxincx.jz.core.state.d.f9447e) {
-            lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_green));
-            lineDataSet.setCircleColor(context.getColor(com.cxincx.jz.R.color.line_chart_green));
+        if (i10 != com.ledger.jz.R.id.chart_income_line) {
+            lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_blue));
+            lineDataSet.setCircleColor(context.getColor(com.ledger.jz.R.color.line_chart_blue));
+        } else if (com.ledger.jz.core.state.d.f9447e) {
+            lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_green));
+            lineDataSet.setCircleColor(context.getColor(com.ledger.jz.R.color.line_chart_green));
         } else {
-            lineDataSet.setColor(context.getColor(com.cxincx.jz.R.color.line_chart_red));
-            lineDataSet.setCircleColor(context.getColor(com.cxincx.jz.R.color.line_chart_red));
+            lineDataSet.setColor(context.getColor(com.ledger.jz.R.color.line_chart_red));
+            lineDataSet.setCircleColor(context.getColor(com.ledger.jz.R.color.line_chart_red));
         }
     }
 
@@ -227,9 +227,9 @@ public abstract class j {
         pieChart.setDrawRoundedSlices(false);
         pieChart.setHoleRadius(80.0f);
         pieChart.setHoleColor(0);
-        pieChart.setCenterTextColor(com.cxincx.jz.core.util.c.e(context));
+        pieChart.setCenterTextColor(com.ledger.jz.core.util.c.e(context));
         pieChart.setDragDecelerationFrictionCoef(0.95f);
-        pieChart.setNoDataTextColor(com.cxincx.jz.core.util.c.e(context));
+        pieChart.setNoDataTextColor(com.ledger.jz.core.util.c.e(context));
         pieChart.setTouchEnabled(false);
         pieChart.getLegend().setEnabled(false);
     }
@@ -246,11 +246,11 @@ public abstract class j {
         pieChart.setHoleColor(f6.e.b(xxLoadingActivity, a6.c.colorSurfaceContainerLow, ViewCompat.MEASURED_STATE_MASK));
         pieChart.setRotationAngle(45.0f);
         pieChart.setTransparentCircleRadius(60.0f);
-        pieChart.setCenterTextColor(com.cxincx.jz.core.util.c.d(xxLoadingActivity));
+        pieChart.setCenterTextColor(com.ledger.jz.core.util.c.d(xxLoadingActivity));
         pieChart.setDragDecelerationFrictionCoef(0.95f);
-        pieChart.setNoDataTextColor(com.cxincx.jz.core.util.c.j(xxLoadingActivity));
+        pieChart.setNoDataTextColor(com.ledger.jz.core.util.c.j(xxLoadingActivity));
         pieChart.setTouchEnabled(true);
-        pieChart.setEntryLabelColor(com.cxincx.jz.core.util.c.i(xxLoadingActivity));
+        pieChart.setEntryLabelColor(com.ledger.jz.core.util.c.i(xxLoadingActivity));
         pieChart.getLegend().setEnabled(false);
     }
 
@@ -262,7 +262,7 @@ public abstract class j {
         pieDataSet.setUsingSliceColorAsValueLineColor(true);
         pieDataSet.setYValuePosition(PieDataSet.ValuePosition.OUTSIDE_SLICE);
         pieDataSet.setValueTextSize(11.0f);
-        pieDataSet.setValueTextColor(com.cxincx.jz.core.util.c.d(context));
+        pieDataSet.setValueTextColor(com.ledger.jz.core.util.c.d(context));
         pieDataSet.setValueLinePart1Length(0.4f);
         pieDataSet.setValueLinePart2Length(0.4f);
         pieDataSet.setSliceSpace(3.0f);

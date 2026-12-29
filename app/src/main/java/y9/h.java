@@ -12,7 +12,7 @@ public final class h implements m {
     }
 
     public final boolean b() {
-        return com.cxincx.jz.core.state.e.d;
+        return com.ledger.jz.core.state.e.d;
     }
 
     public final String c(SSLSocket sSLSocket) {

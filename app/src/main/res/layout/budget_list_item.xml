@@ -9,9 +9,9 @@
                 <TextView android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Normal.SingleLine" />
                 <TextView android:ellipsize="middle" android:id="@id/tv_date" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:layout_weight="1.0" style="@style/Text.Small.SingleLine" />
                 <TextView android:gravity="right" android:id="@id/tv_budget_balance_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="@string/home_budget_balance" style="@style/Text.Small" />
-                <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_budget" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:maxLines="1" style="@style/Text.Amount" />
+                <com.ledger.jz.widget.AmountTextView android:id="@id/tv_budget" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dip" android:maxLines="1" style="@style/Text.Amount" />
             </LinearLayout>
-            <com.cxincx.jz.widget.BudgetProgressBar android:id="@id/progress_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
+            <com.ledger.jz.widget.BudgetProgressBar android:id="@id/progress_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip" />
             <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dip">
                 <TextView android:id="@id/tv_value" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="8.0dip" android:layout_weight="1.0" style="@style/Text.Small" />
                 <TextView android:gravity="right" android:id="@id/tv_last_avg" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Small.SingleLine" />

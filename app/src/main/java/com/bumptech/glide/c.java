@@ -6,11 +6,11 @@ import android.content.Context;
 import android.content.ContextWrapper;
 import android.content.Intent;
 import android.text.TextUtils;
-import com.cxincx.jz.core.db.q;
-import com.cxincx.jz.base.XxActivity;
-import com.cxincx.jz.entity.BudgetItemEntity;
-import com.cxincx.jz.entity.BudgetItemEntity_;
-import com.cxincx.jz.main.MainActivity;
+import com.ledger.jz.core.db.q;
+import com.ledger.jz.base.XxActivity;
+import com.ledger.jz.entity.BudgetItemEntity;
+import com.ledger.jz.entity.BudgetItemEntity_;
+import com.ledger.jz.main.MainActivity;
 import io.objectbox.query.Query;
 import io.objectbox.query.QueryBuilder;
 import java.util.Calendar;
@@ -134,7 +134,7 @@ public abstract class c {
     public static void j() {
         Date dateP;
         Date dateM;
-        QueryBuilder queryBuilderL = com.cxincx.jz.core.db.h.n(BudgetItemEntity.class).l();
+        QueryBuilder queryBuilderL = com.ledger.jz.core.db.h.n(BudgetItemEntity.class).l();
         int i10 = 1;
         queryBuilderL.equal(BudgetItemEntity_.isRepeat, true);
         queryBuilderL.equal(BudgetItemEntity_.isCarryOver, true);
@@ -145,7 +145,7 @@ public abstract class c {
         if (k0.a.C(listR)) {
             long _cycleM;
             try {
-                _cycleM = com.cxincx.jz.setting.cycle.m.m();
+                _cycleM = com.ledger.jz.setting.cycle.m.m();
             } catch (Throwable _t) {
                 throw new RuntimeException(_t);
             }
@@ -165,18 +165,18 @@ public abstract class c {
                         Date time = calendar.getTime();
                         Calendar calendar2 = Calendar.getInstance();
                         calendar2.setTime(time);
-                        dateP = com.cxincx.jz.core.util.d.w(calendar2, false);
-                        dateM = com.cxincx.jz.core.util.d.v(time);
+                        dateP = com.ledger.jz.core.util.d.w(calendar2, false);
+                        dateM = com.ledger.jz.core.util.d.v(time);
                     } else if (i11 == 2) {
                         calendar.add(5, -7);
                         Date time2 = calendar.getTime();
-                        dateP = com.cxincx.jz.core.util.d.s(time2);
-                        dateM = com.cxincx.jz.core.util.d.r(time2);
+                        dateP = com.ledger.jz.core.util.d.s(time2);
+                        dateM = com.ledger.jz.core.util.d.r(time2);
                     } else {
                         calendar.add(2, -1);
                         Date time3 = calendar.getTime();
-                        dateP = com.cxincx.jz.core.util.d.p(time3);
-                        dateM = com.cxincx.jz.core.util.d.m(time3);
+                        dateP = com.ledger.jz.core.util.d.p(time3);
+                        dateM = com.ledger.jz.core.util.d.m(time3);
                     }
                     Date date = dateM;
                     Date date2 = dateP;
@@ -189,7 +189,7 @@ public abstract class c {
                 }
             }
             o1.a.t();
-            com.cxincx.jz.core.db.h.n(BudgetItemEntity.class).k(listR);
+            com.ledger.jz.core.db.h.n(BudgetItemEntity.class).k(listR);
             da.e.b().e(new r3.a());
             o1.a.c = false;
         }
@@ -206,16 +206,16 @@ public abstract class c {
         }
     }
 
-    public static void l(Context context, boolean z4, boolean z7, com.cxincx.jz.detail.widget.m mVar) {
+    public static void l(Context context, boolean z4, boolean z7, com.ledger.jz.detail.widget.m mVar) {
         v0.b bVar = new v0.b(context);
         boolean[] zArr = {z4, z7};
-        int i10 = com.cxincx.jz.R.array.detail_include_setting;
-        bVar.d = context.getString(com.cxincx.jz.R.string.detail_include_setting2);
-        com.cxincx.jz.detail.widget.l lVar = new com.cxincx.jz.detail.widget.l(0, mVar);
+        int i10 = com.ledger.jz.R.array.detail_include_setting;
+        bVar.d = context.getString(com.ledger.jz.R.string.detail_include_setting2);
+        com.ledger.jz.detail.widget.l lVar = new com.ledger.jz.detail.widget.l(0, mVar);
         bVar.c = context.getResources().getStringArray(i10);
         bVar.f9150e = zArr;
         bVar.g = lVar;
-        bVar.f9151f = context.getString(com.cxincx.jz.R.string.action_close);
+        bVar.f9151f = context.getString(com.ledger.jz.R.string.action_close);
         if (context instanceof Activity) {
             bVar.e().show();
         } else {

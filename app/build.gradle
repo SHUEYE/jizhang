@@ -15,7 +15,7 @@ def hasReleaseSigning = suppliedSigningKeys.size() == signingKeys.size()
 def javaLiteral = { value -> groovy.json.JsonOutput.toJson(value) }
 
 android {
-    namespace "com.cxincx.jz"
+    namespace "com.ledger.jz"
     compileSdk 35
 
     defaultConfig {

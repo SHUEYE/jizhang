@@ -3,7 +3,7 @@ package j5;
 import android.text.TextPaint;
 import android.text.style.ClickableSpan;
 import android.view.View;
-import com.cxincx.jz.startup.StartupActivity;
+import com.ledger.jz.startup.StartupActivity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class c extends ClickableSpan {
@@ -24,6 +24,6 @@ public final class c extends ClickableSpan {
     public final void updateDrawState(TextPaint textPaint) {
         super.updateDrawState(textPaint);
         textPaint.setUnderlineText(false);
-        textPaint.setColor(com.cxincx.jz.core.util.c.g(this.f6667b.getActivity()));
+        textPaint.setColor(com.ledger.jz.core.util.c.g(this.f6667b.getActivity()));
     }
 }

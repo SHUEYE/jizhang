@@ -11,9 +11,9 @@ import android.os.Build;
 import android.os.Bundle;
 import android.provider.MediaStore;
 import androidx.core.content.FileProvider;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.account.AccountDetailActivity;
-import com.cxincx.jz.base.XXBaseActivity;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.account.AccountDetailActivity;
+import com.ledger.jz.base.XXBaseActivity;
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.net.IDN;
@@ -32,10 +32,10 @@ public abstract class c0 {
         synchronized (c0.class) {
             String strK = null;
             if (context != null) {
-                if (!com.cxincx.jz.account.vm.b.c("vkeyid_settings") && !com.cxincx.jz.account.vm.b.c(str)) {
+                if (!com.ledger.jz.account.vm.b.c("vkeyid_settings") && !com.ledger.jz.account.vm.b.c(str)) {
                     try {
                         String string = context.getSharedPreferences("vkeyid_settings", 0).getString(str, "");
-                        if (!com.cxincx.jz.account.vm.b.c(string)) {
+                        if (!com.ledger.jz.account.vm.b.c(string)) {
                             strK = k0.a.k(k0.a.a(), string);
                             return strK;
                         }
@@ -59,14 +59,14 @@ public abstract class c0 {
     public static void d(Context context, String str, String str2) {
         synchronized (c0.class) {
             try {
-                if (com.cxincx.jz.account.vm.b.c("vkeyid_settings") || com.cxincx.jz.account.vm.b.c(str) || context == null) {
+                if (com.ledger.jz.account.vm.b.c("vkeyid_settings") || com.ledger.jz.account.vm.b.c(str) || context == null) {
                     return;
                 }
                 try {
                     String strB = k0.a.b(k0.a.a(), str2);
                     HashMap map = new HashMap();
                     map.put(str, strB);
-                    com.cxincx.jz.setting.cycle.m.c(context, "vkeyid_settings", map);
+                    com.ledger.jz.setting.cycle.m.c(context, "vkeyid_settings", map);
                 } catch (Throwable unused) {
                 }
             } catch (Throwable th) {
@@ -77,7 +77,7 @@ public abstract class c0 {
 
     public static String e(String str) {
         try {
-            if (com.cxincx.jz.account.vm.b.c(str)) {
+            if (com.ledger.jz.account.vm.b.c(str)) {
                 return null;
             }
             MessageDigest messageDigest = MessageDigest.getInstance("SHA-1");
@@ -266,7 +266,7 @@ public abstract class c0 {
             File file = new File(str);
             Intent intent = new Intent("android.intent.action.SEND");
             if (Build.VERSION.SDK_INT >= 24) {
-                intent.putExtra("android.intent.extra.STREAM", FileProvider.getUriForFile(xXBaseActivity, com.cxincx.jz.BuildConfig.APPLICATION_ID + ".fileprovider", file));
+                intent.putExtra("android.intent.extra.STREAM", FileProvider.getUriForFile(xXBaseActivity, com.ledger.jz.BuildConfig.APPLICATION_ID + ".fileprovider", file));
             } else {
                 intent.putExtra("android.intent.extra.STREAM", Uri.fromFile(file));
             }
@@ -281,7 +281,7 @@ public abstract class c0 {
 
     public static void n(long j3, String str) {
         BaseApplication baseApplication = BaseApplication.f1092a;
-        com.cxincx.jz.core.util.h hVar = new com.cxincx.jz.core.util.h(baseApplication, (int) (2000000 + j3), baseApplication.getString(com.cxincx.jz.R.string.account_balance_tip), com.cxincx.jz.R.drawable.ic_action_eco, baseApplication.getString(com.cxincx.jz.R.string.account_balance_notify_title), str, false);
+        com.ledger.jz.core.util.h hVar = new com.ledger.jz.core.util.h(baseApplication, (int) (2000000 + j3), baseApplication.getString(com.ledger.jz.R.string.account_balance_tip), com.ledger.jz.R.drawable.ic_action_eco, baseApplication.getString(com.ledger.jz.R.string.account_balance_notify_title), str, false);
         Bundle bundle = new Bundle();
         bundle.putLong("init", j3);
         hVar.b(AccountDetailActivity.class, bundle);
@@ -289,19 +289,19 @@ public abstract class c0 {
 
     public static Notification o() {
         BaseApplication baseApplication = BaseApplication.f1092a;
-        com.cxincx.jz.core.util.h hVar = new com.cxincx.jz.core.util.h(baseApplication, -5, baseApplication.getString(com.cxincx.jz.R.string.setting_backup_export_notify_channel), com.cxincx.jz.R.drawable.ic_action_eco, baseApplication.getString(com.cxincx.jz.R.string.setting_backup_exporting), null, true);
+        com.ledger.jz.core.util.h hVar = new com.ledger.jz.core.util.h(baseApplication, -5, baseApplication.getString(com.ledger.jz.R.string.setting_backup_export_notify_channel), com.ledger.jz.R.drawable.ic_action_eco, baseApplication.getString(com.ledger.jz.R.string.setting_backup_exporting), null, true);
         return hVar.a(hVar.d);
     }
 
     public static Notification p(boolean z4) {
         BaseApplication baseApplication = BaseApplication.f1092a;
-        com.cxincx.jz.core.util.h hVar = new com.cxincx.jz.core.util.h(baseApplication, -6, baseApplication.getString(com.cxincx.jz.R.string.setting_backup_export_notify_channel), com.cxincx.jz.R.drawable.ic_action_eco, baseApplication.getString(z4 ? com.cxincx.jz.R.string.setting_backup_importing : com.cxincx.jz.R.string.setting_backup_exporting), null, true);
+        com.ledger.jz.core.util.h hVar = new com.ledger.jz.core.util.h(baseApplication, -6, baseApplication.getString(com.ledger.jz.R.string.setting_backup_export_notify_channel), com.ledger.jz.R.drawable.ic_action_eco, baseApplication.getString(z4 ? com.ledger.jz.R.string.setting_backup_importing : com.ledger.jz.R.string.setting_backup_exporting), null, true);
         return hVar.a(hVar.d);
     }
 
     public static void q(Class cls, String str, String str2) {
         BaseApplication baseApplication = BaseApplication.f1092a;
-        new com.cxincx.jz.core.util.h(baseApplication, baseApplication.getString(com.cxincx.jz.R.string.app_name), str, com.cxincx.jz.R.drawable.ic_action_eco, str2).b(cls, null);
+        new com.ledger.jz.core.util.h(baseApplication, baseApplication.getString(com.ledger.jz.R.string.app_name), str, com.ledger.jz.R.drawable.ic_action_eco, str2).b(cls, null);
     }
 
 }

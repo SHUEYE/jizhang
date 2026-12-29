@@ -9,13 +9,13 @@ import android.text.TextUtils;
 import androidx.appcompat.app.f;
 import androidx.core.content.ContextCompat;
 import androidx.exifinterface.media.ExifInterface;
-import com.cxincx.jz.core.db.e;
-import com.cxincx.jz.core.db.g;
-import com.cxincx.jz.core.db.h;
+import com.ledger.jz.core.db.e;
+import com.ledger.jz.core.db.g;
+import com.ledger.jz.core.db.h;
 import com.bumptech.glide.c;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.setting.push.worker.CreateWorker;
-import com.cxincx.jz.widget.appwidget.AppWidget;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.setting.push.worker.CreateWorker;
+import com.ledger.jz.widget.appwidget.AppWidget;
 import com.umeng.analytics.pro.bv;
 import com.umeng.analytics.pro.cl;
 import com.umeng.commonsdk.statistics.SdkVersion;
@@ -50,11 +50,11 @@ import kotlin.collections.c0;
 import kotlin.jvm.internal.k;
 import kotlin.reflect.w;
 import kotlin.text.m;
-import com.cxincx.jz.core.event.j;
-import com.cxincx.jz.core.event.o;
-import com.cxincx.jz.core.event.t;
-import com.cxincx.jz.core.util.i;
-import com.cxincx.jz.core.state.d;
+import com.ledger.jz.core.event.j;
+import com.ledger.jz.core.event.o;
+import com.ledger.jz.core.event.t;
+import com.ledger.jz.core.util.i;
+import com.ledger.jz.core.state.d;
 
 /* JADX INFO: loaded from: classes3.dex */
 public abstract class b {
@@ -72,7 +72,7 @@ public abstract class b {
         sb.append(android.os.Environment.getExternalStorageDirectory().getAbsolutePath());
         String str = File.separator;
         sb.append(str);
-        sb.append(BaseApplication.f1092a.getString(com.cxincx.jz.R.string.app_name));
+        sb.append(BaseApplication.f1092a.getString(com.ledger.jz.R.string.app_name));
         sb.append(str);
         sb.append("数据备份");
         sb.append(str);
@@ -89,7 +89,7 @@ public abstract class b {
         sb.append(android.os.Environment.getExternalStorageDirectory().getAbsolutePath());
         String str = File.separator;
         sb.append(str);
-        sb.append(BaseApplication.f1092a.getString(com.cxincx.jz.R.string.app_name));
+        sb.append(BaseApplication.f1092a.getString(com.ledger.jz.R.string.app_name));
         sb.append(str);
         sb.append("数据备份");
         return f.q(sb, str, "账单图片");
@@ -208,9 +208,9 @@ public abstract class b {
                 h.b();
                 String str2 = BaseApplication.f1092a.getCacheDir() + "/backup" + System.currentTimeMillis();
                 file = new File(str2);
-                com.cxincx.jz.core.state.l.b(str2);
-                String strM = com.cxincx.jz.core.state.l.m();
-                com.cxincx.jz.utils.b.v(str, str2);
+                com.ledger.jz.core.state.l.b(str2);
+                String strM = com.ledger.jz.core.state.l.m();
+                com.ledger.jz.utils.b.v(str, str2);
                 aVar = new h9.a(str, strM.toCharArray());
                 try {
                     try {
@@ -221,20 +221,20 @@ public abstract class b {
                 } catch (Exception _e) {
                     throw new RuntimeException(_e);
                 }
-                com.cxincx.jz.utils.b.h(aVar);
+                com.ledger.jz.utils.b.h(aVar);
                 z10 = true;
                 j7.c.a("importDb success? " + z10);
                 if (z10) {
-                    com.cxincx.jz.core.state.l.d(file);
+                    com.ledger.jz.core.state.l.d(file);
                     h.x(BaseApplication.f1092a);
                     if (z10) {
                         j7.c.a("import db, fix data");
                         h.c();
-                        h.I(new com.cxincx.jz.core.db.f());
+                        h.I(new com.ledger.jz.core.db.f());
                         h.I(new e(i10));
                         h.I(new g());
                         h.k();
-                        com.cxincx.jz.setting.currency.c.m(true);
+                        com.ledger.jz.setting.currency.c.m(true);
                         iE = E(new File(str).getName());
                         if (iE > 0) {
                             h.h();
@@ -248,10 +248,10 @@ public abstract class b {
                         h.i();
                         i.i();
                         m.m();
-                        com.cxincx.jz.core.db.c.b();
+                        com.ledger.jz.core.db.c.b();
                         d.t();
                         d.u();
-                        com.cxincx.jz.core.state.l.f9475a = -1;
+                        com.ledger.jz.core.state.l.f9475a = -1;
                         h.d();
                         i.g();
                         i.j();
@@ -260,7 +260,7 @@ public abstract class b {
                         m.k();
                         t0.a.h();
                         t0.b.d();
-                        com.cxincx.jz.core.db.c.a();
+                        com.ledger.jz.core.db.c.a();
                     }
                     if (w.c) {
                         w.K("jz finishClose");
@@ -272,41 +272,41 @@ public abstract class b {
                         q3.a.a();
                         CreateWorker.putRequest();
                         da.e.b().e(new t());
-                        da.e.b().e(new com.cxincx.jz.core.event.f());
+                        da.e.b().e(new com.ledger.jz.core.event.f());
                         da.e.b().e(new e3.b());
                         da.e.b().e(new e3.c());
                         da.e.b().e(new k3.g());
                         da.e.b().e(new o());
                         da.e.b().e(new j());
-                        da.e.b().e(new com.cxincx.jz.core.event.b());
+                        da.e.b().e(new com.ledger.jz.core.event.b());
                         AppWidget.b();
-                        com.cxincx.jz.setting.cycle.m.y();
+                        com.ledger.jz.setting.cycle.m.y();
                         c.j();
                     }
                     if (z4) {
                         strD = D();
-                        if (com.cxincx.jz.core.state.l.s(strD)) {
+                        if (com.ledger.jz.core.state.l.s(strD)) {
                             j7.c.a("importImage start");
                             strJ = t0.b.j();
-                            fileB = com.cxincx.jz.core.state.l.b(strJ);
+                            fileB = com.ledger.jz.core.state.l.b(strJ);
                             if (fileB != null) {
-                                try { t2.a.a(new File(strD), fileB, new com.cxincx.jz.setting.backup.backend.e(strJ, i11)); } catch (Exception _e) { throw new RuntimeException(_e); }
+                                try { t2.a.a(new File(strD), fileB, new com.ledger.jz.setting.backup.backend.e(strJ, i11)); } catch (Exception _e) { throw new RuntimeException(_e); }
                                 j7.c.a("importImage success");
                             }
                         }
                     }
                     return z10;
                 }
-                com.cxincx.jz.core.state.l.d(file);
+                com.ledger.jz.core.state.l.d(file);
                 h.x(BaseApplication.f1092a);
                 if (z10) {
                     j7.c.a("import db, fix data");
                     h.c();
-                    h.I(new com.cxincx.jz.core.db.f());
+                    h.I(new com.ledger.jz.core.db.f());
                     h.I(new e(i10));
                     h.I(new g());
                     h.k();
-                    com.cxincx.jz.setting.currency.c.m(true);
+                    com.ledger.jz.setting.currency.c.m(true);
                     iE = E(new File(str).getName());
                     if (iE > 0) {
                         h.h();
@@ -320,10 +320,10 @@ public abstract class b {
                     h.i();
                     i.i();
                     m.m();
-                    com.cxincx.jz.core.db.c.b();
+                    com.ledger.jz.core.db.c.b();
                     d.t();
                     d.u();
-                    com.cxincx.jz.core.state.l.f9475a = -1;
+                    com.ledger.jz.core.state.l.f9475a = -1;
                     h.d();
                     i.g();
                     i.j();
@@ -332,7 +332,7 @@ public abstract class b {
                     m.k();
                     t0.a.h();
                     t0.b.d();
-                    com.cxincx.jz.core.db.c.a();
+                    com.ledger.jz.core.db.c.a();
                 }
                 if (w.c) {
                     w.K("jz finishClose");
@@ -344,25 +344,25 @@ public abstract class b {
                     q3.a.a();
                     CreateWorker.putRequest();
                     da.e.b().e(new t());
-                    da.e.b().e(new com.cxincx.jz.core.event.f());
+                    da.e.b().e(new com.ledger.jz.core.event.f());
                     da.e.b().e(new e3.b());
                     da.e.b().e(new e3.c());
                     da.e.b().e(new k3.g());
                     da.e.b().e(new o());
                     da.e.b().e(new j());
-                    da.e.b().e(new com.cxincx.jz.core.event.b());
+                    da.e.b().e(new com.ledger.jz.core.event.b());
                     AppWidget.b();
-                    com.cxincx.jz.setting.cycle.m.y();
+                    com.ledger.jz.setting.cycle.m.y();
                     c.j();
                 }
                 if (z4) {
                     strD = D();
-                    if (com.cxincx.jz.core.state.l.s(strD)) {
+                    if (com.ledger.jz.core.state.l.s(strD)) {
                         j7.c.a("importImage start");
                         strJ = t0.b.j();
-                        fileB = com.cxincx.jz.core.state.l.b(strJ);
+                        fileB = com.ledger.jz.core.state.l.b(strJ);
                         if (fileB != null) {
-                            try { t2.a.a(new File(strD), fileB, new com.cxincx.jz.setting.backup.backend.e(strJ, i11)); } catch (Exception _e) { throw new RuntimeException(_e); }
+                            try { t2.a.a(new File(strD), fileB, new com.ledger.jz.setting.backup.backend.e(strJ, i11)); } catch (Exception _e) { throw new RuntimeException(_e); }
                             j7.c.a("importImage success");
                         }
                     }
@@ -373,14 +373,14 @@ public abstract class b {
             try {
                 try {
                     zS = aVar2.s();
-                    com.cxincx.jz.utils.b.h(aVar2);
+                    com.ledger.jz.utils.b.h(aVar2);
                 } catch (Throwable th) {
-                    com.cxincx.jz.utils.b.h(aVar2);
+                    com.ledger.jz.utils.b.h(aVar2);
                     throw th;
                 }
             } catch (Exception e2) {
                 w.H(e2);
-                com.cxincx.jz.utils.b.h(aVar2);
+                com.ledger.jz.utils.b.h(aVar2);
                 zS = false;
             }
             if (zS) {
@@ -402,33 +402,33 @@ public abstract class b {
                 h.b();
                 String str3 = BaseApplication.f1092a.getCacheDir() + "/backup" + System.currentTimeMillis();
                 file = new File(str3);
-                com.cxincx.jz.core.state.l.b(str3);
-                String strM2 = com.cxincx.jz.core.state.l.m();
-                com.cxincx.jz.utils.b.v(str, str3);
+                com.ledger.jz.core.state.l.b(str3);
+                String strM2 = com.ledger.jz.core.state.l.m();
+                com.ledger.jz.utils.b.v(str, str3);
                 aVar = new h9.a(str, strM2.toCharArray());
                 try {
                     try {
                         aVar.d(str3);
-                        com.cxincx.jz.utils.b.h(aVar);
+                        com.ledger.jz.utils.b.h(aVar);
                         z10 = true;
                     } catch (Exception e5) {
                         w.H(e5);
-                        com.cxincx.jz.utils.b.h(aVar);
+                        com.ledger.jz.utils.b.h(aVar);
                         z10 = false;
                     }
                     j7.c.a("importDb success? " + z10);
                     if (!z10 || (fileArrListFiles = file.listFiles()) == null || fileArrListFiles.length <= 0) {
                         z10 = false;
-                        com.cxincx.jz.core.state.l.d(file);
+                        com.ledger.jz.core.state.l.d(file);
                         h.x(BaseApplication.f1092a);
                         if (z10) {
                             j7.c.a("import db, fix data");
                             h.c();
-                            h.I(new com.cxincx.jz.core.db.f());
+                            h.I(new com.ledger.jz.core.db.f());
                             h.I(new e(i10));
                             h.I(new g());
                             h.k();
-                            com.cxincx.jz.setting.currency.c.m(true);
+                            com.ledger.jz.setting.currency.c.m(true);
                             iE = E(new File(str).getName());
                             if (iE > 0 && iE < 230) {
                                 h.h();
@@ -442,10 +442,10 @@ public abstract class b {
                             h.i();
                             i.i();
                             m.m();
-                            com.cxincx.jz.core.db.c.b();
+                            com.ledger.jz.core.db.c.b();
                             d.t();
                             d.u();
-                            com.cxincx.jz.core.state.l.f9475a = -1;
+                            com.ledger.jz.core.state.l.f9475a = -1;
                             h.d();
                             i.g();
                             i.j();
@@ -454,7 +454,7 @@ public abstract class b {
                             m.k();
                             t0.a.h();
                             t0.b.d();
-                            com.cxincx.jz.core.db.c.a();
+                            com.ledger.jz.core.db.c.a();
                         }
                         if (w.c) {
                             w.K("jz finishClose");
@@ -466,26 +466,26 @@ public abstract class b {
                             q3.a.a();
                             CreateWorker.putRequest();
                             da.e.b().e(new t());
-                            da.e.b().e(new com.cxincx.jz.core.event.f());
+                            da.e.b().e(new com.ledger.jz.core.event.f());
                             da.e.b().e(new e3.b());
                             da.e.b().e(new e3.c());
                             da.e.b().e(new k3.g());
                             da.e.b().e(new o());
                             da.e.b().e(new j());
-                            da.e.b().e(new com.cxincx.jz.core.event.b());
+                            da.e.b().e(new com.ledger.jz.core.event.b());
                             AppWidget.b();
-                            com.cxincx.jz.setting.cycle.m.y();
+                            com.ledger.jz.setting.cycle.m.y();
                             c.j();
                         }
                         if (z4) {
                             try {
                                 strD = D();
-                                if (com.cxincx.jz.core.state.l.s(strD)) {
+                                if (com.ledger.jz.core.state.l.s(strD)) {
                                     j7.c.a("importImage start");
                                     strJ = t0.b.j();
-                                    fileB = com.cxincx.jz.core.state.l.b(strJ);
+                                    fileB = com.ledger.jz.core.state.l.b(strJ);
                                     if (fileB != null) {
-                                        try { t2.a.a(new File(strD), fileB, new com.cxincx.jz.setting.backup.backend.e(strJ, i11)); } catch (Exception _e) { throw new RuntimeException(_e); }
+                                        try { t2.a.a(new File(strD), fileB, new com.ledger.jz.setting.backup.backend.e(strJ, i11)); } catch (Exception _e) { throw new RuntimeException(_e); }
                                         j7.c.a("importImage success");
                                     }
                                 }
@@ -518,16 +518,16 @@ public abstract class b {
                             z10 = false;
                         }
                     }
-                    com.cxincx.jz.core.state.l.d(file);
+                    com.ledger.jz.core.state.l.d(file);
                     h.x(BaseApplication.f1092a);
                     if (z10) {
                         j7.c.a("import db, fix data");
                         h.c();
-                        h.I(new com.cxincx.jz.core.db.f());
+                        h.I(new com.ledger.jz.core.db.f());
                         h.I(new e(i10));
                         h.I(new g());
                         h.k();
-                        com.cxincx.jz.setting.currency.c.m(true);
+                        com.ledger.jz.setting.currency.c.m(true);
                         iE = E(new File(str).getName());
                         if (iE > 0) {
                             h.h();
@@ -541,10 +541,10 @@ public abstract class b {
                         h.i();
                         i.i();
                         m.m();
-                        com.cxincx.jz.core.db.c.b();
+                        com.ledger.jz.core.db.c.b();
                         d.t();
                         d.u();
-                        com.cxincx.jz.core.state.l.f9475a = -1;
+                        com.ledger.jz.core.state.l.f9475a = -1;
                         h.d();
                         i.g();
                         i.j();
@@ -553,7 +553,7 @@ public abstract class b {
                         m.k();
                         t0.a.h();
                         t0.b.d();
-                        com.cxincx.jz.core.db.c.a();
+                        com.ledger.jz.core.db.c.a();
                     }
                     if (w.c) {
                         w.K("jz finishClose");
@@ -565,32 +565,32 @@ public abstract class b {
                         q3.a.a();
                         CreateWorker.putRequest();
                         da.e.b().e(new t());
-                        da.e.b().e(new com.cxincx.jz.core.event.f());
+                        da.e.b().e(new com.ledger.jz.core.event.f());
                         da.e.b().e(new e3.b());
                         da.e.b().e(new e3.c());
                         da.e.b().e(new k3.g());
                         da.e.b().e(new o());
                         da.e.b().e(new j());
-                        da.e.b().e(new com.cxincx.jz.core.event.b());
+                        da.e.b().e(new com.ledger.jz.core.event.b());
                         AppWidget.b();
-                        com.cxincx.jz.setting.cycle.m.y();
+                        com.ledger.jz.setting.cycle.m.y();
                         c.j();
                     }
                     if (z4) {
                         strD = D();
-                        if (com.cxincx.jz.core.state.l.s(strD)) {
+                        if (com.ledger.jz.core.state.l.s(strD)) {
                             j7.c.a("importImage start");
                             strJ = t0.b.j();
-                            fileB = com.cxincx.jz.core.state.l.b(strJ);
+                            fileB = com.ledger.jz.core.state.l.b(strJ);
                             if (fileB != null) {
-                                try { t2.a.a(new File(strD), fileB, new com.cxincx.jz.setting.backup.backend.e(strJ, i11)); } catch (Exception _e) { throw new RuntimeException(_e); }
+                                try { t2.a.a(new File(strD), fileB, new com.ledger.jz.setting.backup.backend.e(strJ, i11)); } catch (Exception _e) { throw new RuntimeException(_e); }
                                 j7.c.a("importImage success");
                             }
                         }
                     }
                     return z10;
                 } catch (Throwable th2) {
-                    com.cxincx.jz.utils.b.h(aVar);
+                    com.ledger.jz.utils.b.h(aVar);
                     throw th2;
                 }
             } catch (Throwable th3) {
@@ -690,7 +690,7 @@ public abstract class b {
         System.arraycopy(bArrE2, 0, bArr, 4, 4);
         System.arraycopy(bArrE3, 0, bArr, 8, 4);
         System.arraycopy(bArrE4, 0, bArr, 12, 4);
-        return com.cxincx.jz.setting.cycle.m.i(bArr);
+        return com.ledger.jz.setting.cycle.m.i(bArr);
     }
 
     public static String b(Context context) {
@@ -1143,7 +1143,7 @@ public abstract class b {
 
     public static HashMap v(String str) {
         HashMap map = new HashMap();
-        map.put("app_id", com.cxincx.jz.core.state.l.i());
+        map.put("app_id", com.ledger.jz.core.state.l.i());
         map.put("biz_content", "{\"out_trade_no\":\"" + str + "\"}");
         map.put("charset", "utf-8");
         map.put("method", "alipay.trade.query");
@@ -1156,7 +1156,7 @@ public abstract class b {
     public static String w(String str) throws Throwable {
         HttpURLConnection httpURLConnection;
         String str2;
-        com.cxincx.jz.account.vm.e.g("request: ", str);
+        com.ledger.jz.account.vm.e.g("request: ", str);
         InputStream inputStream = null;
         String strL = null;
         inputStream = null;
@@ -1177,7 +1177,7 @@ public abstract class b {
                     w.x(e2.toString());
                     return strL;
                 } finally {
-                    com.cxincx.jz.core.db.a.b(inputStream);
+                    com.ledger.jz.core.db.a.b(inputStream);
                     if (httpURLConnection != null) {
                         httpURLConnection.disconnect();
                     }

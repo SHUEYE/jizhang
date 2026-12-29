@@ -7,7 +7,7 @@
             <TextView android:id="@id/tv_month" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Normal" />
             <TextView android:id="@id/tv_year" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dip" style="@style/Text.Small" />
         </LinearLayout>
-        <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_month_balance" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Amount.Medium" />
+        <com.ledger.jz.widget.AmountTextView android:id="@id/tv_month_balance" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.Amount.Medium" />
         <ImageView android:id="@id/img_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_group_arrow_right" />
     </LinearLayout>
 </com.google.android.material.card.MaterialCardView>

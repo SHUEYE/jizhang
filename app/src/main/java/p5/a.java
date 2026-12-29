@@ -1,7 +1,7 @@
 package p5;
 
-import com.cxincx.jz.core.db.h;
-import com.cxincx.jz.entity.ConfigEntity;
+import com.ledger.jz.core.db.h;
+import com.ledger.jz.entity.ConfigEntity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a implements Runnable {

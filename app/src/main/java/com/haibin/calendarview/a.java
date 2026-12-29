@@ -52,7 +52,7 @@ public abstract class a extends BaseView {
             this.v = this.f4009o.indexOf(this.f3998a.f4117r0);
         }
         if (this.v > 0 && (kVar = (vVar = this.f3998a).f4109n0) != null) {
-            if (((com.cxincx.jz.detail.h) kVar).b(vVar.f4117r0)) {
+            if (((com.ledger.jz.detail.h) kVar).b(vVar.f4117r0)) {
                 this.v = -1;
             }
         }

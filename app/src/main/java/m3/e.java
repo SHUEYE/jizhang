@@ -5,10 +5,10 @@ import android.location.LocationManager;
 import android.os.Handler;
 import android.os.Looper;
 import androidx.work.WorkRequest;
-import com.cxincx.jz.core.db.h;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.entity.LocationEntity;
-import com.cxincx.jz.setting.DetailCreateSettingActivity;
+import com.ledger.jz.core.db.h;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.entity.LocationEntity;
+import com.ledger.jz.setting.DetailCreateSettingActivity;
 import com.hjq.toast.Toaster;
 import java.util.concurrent.ExecutorService;
 import kotlin.collections.c0;
@@ -62,14 +62,14 @@ public final class e {
             w.H(e2);
         }
         if (!o1.a.f7875i && h.n(LocationEntity.class).c(0L) >= s5.a.q(10, -10)) {
-            com.cxincx.jz.core.state.d.A(Boolean.FALSE, "location");
-            c0.q(DetailCreateSettingActivity.class, BaseApplication.f1092a.getString(com.cxincx.jz.R.string.vip_location_finish_title), BaseApplication.f1092a.getString(com.cxincx.jz.R.string.vip_location_finish));
+            com.ledger.jz.core.state.d.A(Boolean.FALSE, "location");
+            c0.q(DetailCreateSettingActivity.class, BaseApplication.f1092a.getString(com.ledger.jz.R.string.vip_location_finish_title), BaseApplication.f1092a.getString(com.ledger.jz.R.string.vip_location_finish));
         }
     }
 
     public final void c() {
         if (!this.f7652a.isProviderEnabled("network")) {
-            Toaster.show(com.cxincx.jz.R.string.setting_location_fail);
+            Toaster.show(com.ledger.jz.R.string.setting_location_fail);
             return;
         }
         j7.c.a("开始网络定位");

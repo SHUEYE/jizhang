@@ -15,18 +15,18 @@ import android.os.Process;
 import android.text.TextUtils;
 import android.util.Base64;
 import androidx.appcompat.app.f;
-import com.cxincx.base.activity.BaseApplication;
-import com.cxincx.jz.account.vm.b;
-import com.cxincx.jz.account.vm.e;
-import com.cxincx.jz.account.w;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.detail.vm.j;
-import com.cxincx.jz.setting.cycle.m;
-import com.cxincx.jz.widget.g;
-import com.cxincx.jz.widget.k;
-import com.cxincx.jz.widget.o;
-import com.cxincx.jz.widget.p;
-import com.cxincx.jz.widget.q;
+import com.ledger.base.activity.BaseApplication;
+import com.ledger.jz.account.vm.b;
+import com.ledger.jz.account.vm.e;
+import com.ledger.jz.account.w;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.detail.vm.j;
+import com.ledger.jz.setting.cycle.m;
+import com.ledger.jz.widget.g;
+import com.ledger.jz.widget.k;
+import com.ledger.jz.widget.o;
+import com.ledger.jz.widget.p;
+import com.ledger.jz.widget.q;
 import com.hjq.permissions.Permission;
 import com.hjq.permissions.XXPermissions;
 import com.hjq.toast.Toaster;
@@ -229,7 +229,7 @@ public final class a {
         if (i11 == -1) {
             if (i10 == 5001 && f6316e != null) {
                 j7.c.a("take photo success:" + f6316e);
-                xXBaseActivity.showLoadingDialog(com.cxincx.jz.R.string.loading);
+                xXBaseActivity.showLoadingDialog(com.ledger.jz.R.string.loading);
                 new o(compressFormat, i12, i13, qVar, xXBaseActivity).f(new Void[0]);
                 return;
             }
@@ -238,21 +238,21 @@ public final class a {
             }
             if (z4 && intent.getClipData() != null) {
                 ClipData clipData = intent.getClipData();
-                xXBaseActivity.showLoadingDialog(com.cxincx.jz.R.string.loading);
+                xXBaseActivity.showLoadingDialog(com.ledger.jz.R.string.loading);
                 new p(clipData, i14, compressFormat, i12, i13, jVar, qVar, xXBaseActivity).f(new Void[0]);
                 return;
             }
             String strP;
             try {
-                strP = com.cxincx.jz.core.state.d.p(BaseApplication.f1092a, intent.getData());
+                strP = com.ledger.jz.core.state.d.p(BaseApplication.f1092a, intent.getData());
             } catch (Throwable _t) {
                 throw new RuntimeException(_t);
             }
             e.g("alarm success:", strP);
             if (strP == null) {
-                Toaster.show(com.cxincx.jz.R.string.detail_photo_alarm_error);
+                Toaster.show(com.ledger.jz.R.string.detail_photo_alarm_error);
             } else {
-                xXBaseActivity.showLoadingDialog(com.cxincx.jz.R.string.loading);
+                xXBaseActivity.showLoadingDialog(com.ledger.jz.R.string.loading);
                 new k(compressFormat, i12, i13, strP, jVar, qVar, xXBaseActivity).f(new Void[0]);
             }
         }
@@ -262,7 +262,7 @@ public final class a {
         if (XXPermissions.isGranted(activity, Permission.MANAGE_EXTERNAL_STORAGE)) {
             c0.i(activity, z4);
         } else {
-            com.cxincx.jz.widget.dialog.d.g(activity, com.cxincx.jz.R.string.permission_tip_title, com.cxincx.jz.R.string.detail_photo_permission_tip, com.cxincx.jz.R.string.tip_confirm, new w(activity, z4, 4));
+            com.ledger.jz.widget.dialog.d.g(activity, com.ledger.jz.R.string.permission_tip_title, com.ledger.jz.R.string.detail_photo_permission_tip, com.ledger.jz.R.string.tip_confirm, new w(activity, z4, 4));
         }
     }
 
@@ -295,7 +295,7 @@ public final class a {
 
     public static void z(Activity activity) {
         if (!XXPermissions.isGranted(activity, Permission.CAMERA) && f1.b.p()) {
-            com.cxincx.jz.widget.dialog.d.g(activity, com.cxincx.jz.R.string.permission_tip_title, com.cxincx.jz.R.string.setting_camera_permission_tip, com.cxincx.jz.R.string.tip_confirm, new com.cxincx.jz.widget.l(activity, 1));
+            com.ledger.jz.widget.dialog.d.g(activity, com.ledger.jz.R.string.permission_tip_title, com.ledger.jz.R.string.setting_camera_permission_tip, com.ledger.jz.R.string.tip_confirm, new com.ledger.jz.widget.l(activity, 1));
         } else {
             f6316e = null;
             XXPermissions.with(activity).permission(Permission.CAMERA).request(new g(1, activity));

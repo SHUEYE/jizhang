@@ -7,7 +7,7 @@
     <com.google.android.material.textfield.TextInputLayout android:id="@id/edt_code_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:hint="@string/currency_code">
         <com.google.android.material.textfield.TextInputEditText android:id="@id/edt_code" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="4" android:digits="QWERTYUIOPLKJHGFDSAZXCVBNMqwertyuioplkjhgfdsazxcvbnm" android:inputType="textCapCharacters" />
     </com.google.android.material.textfield.TextInputLayout>
-    <com.cxincx.jz.widget.CommonSettingSwitch android:id="@id/switch_auto" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/currency_auto" />
+    <com.ledger.jz.widget.CommonSettingSwitch android:id="@id/switch_auto" android:layout_width="fill_parent" android:layout_height="wrap_content" app:cs_title="@string/currency_auto" />
     <com.google.android.material.textfield.TextInputLayout android:id="@id/edt_rate_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_marginTop="16.0dip" android:layout_marginRight="16.0dip" android:hint="@string/currency_rate">
         <com.google.android.material.textfield.TextInputEditText android:id="@id/edt_rate" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLength="30" android:inputType="numberDecimal" />
     </com.google.android.material.textfield.TextInputLayout>

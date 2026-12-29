@@ -8,11 +8,11 @@ import android.os.StrictMode;
 import android.text.TextUtils;
 import androidx.core.provider.FontsContractCompat;
 
-import com.cxincx.jz.detail.vm.DetailCreateActivityViewModel;
-import com.cxincx.jz.detail.vm.DetailRefundModel;
-import com.cxincx.jz.entity.AccountEntity;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.ImportBillEntity;
+import com.ledger.jz.detail.vm.DetailCreateActivityViewModel;
+import com.ledger.jz.detail.vm.DetailRefundModel;
+import com.ledger.jz.entity.AccountEntity;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.ImportBillEntity;
 import com.hjq.toast.Toaster;
 import com.umeng.analytics.pro.cl;
 import java.util.ArrayList;
@@ -25,7 +25,7 @@ import java.util.Map;
 import kotlin.collections.z;
 import kotlin.text.m;
 import org.json.JSONObject;
-import com.cxincx.jz.core.state.l;
+import com.ledger.jz.core.state.l;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class c implements Runnable {
@@ -58,19 +58,19 @@ public final class c implements Runnable {
             case 10:
                 return;
             case 2:
-                ((com.cxincx.jz.core.db.a) this.c).o((String) this.f7879b);
+                ((com.ledger.jz.core.db.a) this.c).o((String) this.f7879b);
                 return;
             case 3:
-                ((com.cxincx.jz.core.db.a) ((c) this.c).c).m(this.f7879b);
+                ((com.ledger.jz.core.db.a) ((c) this.c).c).m(this.f7879b);
                 return;
             case 4:
-                com.cxincx.jz.core.util.i.t(new c(3, this, ((com.cxincx.jz.core.db.a) this.c).d((Object[]) this.f7879b)));
+                com.ledger.jz.core.util.i.t(new c(3, this, ((com.ledger.jz.core.db.a) this.c).d((Object[]) this.f7879b)));
                 return;
             case 5:
-                ((com.cxincx.jz.core.util.f) ((c) this.c).c).m(this.f7879b);
+                ((com.ledger.jz.core.util.f) ((c) this.c).c).m(this.f7879b);
                 return;
             case 6:
-                com.cxincx.jz.core.util.i.t(new c(5, this, ((com.cxincx.jz.core.util.f) this.c).d((Object[]) this.f7879b)));
+                com.ledger.jz.core.util.i.t(new c(5, this, ((com.ledger.jz.core.util.f) this.c).d((Object[]) this.f7879b)));
                 return;
             case 7:
                 HashSet hashSet = new HashSet();
@@ -118,7 +118,7 @@ public final class c implements Runnable {
                             ImportBillEntity importBillEntity = new ImportBillEntity();
                             importBillEntity.id = s4.a.c;
                             importBillEntity.type = s4.a.d;
-                            com.cxincx.jz.core.db.h.n(ImportBillEntity.class).j(importBillEntity);
+                            com.ledger.jz.core.db.h.n(ImportBillEntity.class).j(importBillEntity);
                             return;
                         }
                         return;
@@ -127,7 +127,7 @@ public final class c implements Runnable {
                     detailEntity.id = 0L;
                     detailEntity.cycleId = s4.a.c;
                     if (detailEntity.members.isEmpty()) {
-                        detailEntity.members.add(com.cxincx.jz.core.db.h.o(detailEntity.accountBook.getTarget().id));
+                        detailEntity.members.add(com.ledger.jz.core.db.h.o(detailEntity.accountBook.getTarget().id));
                     }
                     String strVerifyDetailEntity = DetailCreateActivityViewModel.verifyDetailEntity(detailEntity);
                     if (strVerifyDetailEntity == null) {
@@ -152,8 +152,8 @@ public final class c implements Runnable {
                                         d = -d;
                                     }
                                     detailEntity2.C(d, detailEntity.currency);
-                                    detailEntity2.itemType.setTarget(com.cxincx.jz.core.db.h.t(detailEntity.accountBook.getTarget().id, "退款"));
-                                    detailEntity2.type.setTarget(com.cxincx.jz.core.db.h.u(detailEntity.accountBook.getTarget().id));
+                                    detailEntity2.itemType.setTarget(com.ledger.jz.core.db.h.t(detailEntity.accountBook.getTarget().id, "退款"));
+                                    detailEntity2.type.setTarget(com.ledger.jz.core.db.h.u(detailEntity.accountBook.getTarget().id));
                                     if (detailRefundModel.c > 0) {
                                         detailEntity2.time = new Date(detailRefundModel.c);
                                     } else {

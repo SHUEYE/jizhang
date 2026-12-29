@@ -1,6 +1,6 @@
 package o3;
 
-import com.cxincx.jz.detail.search.vm.SearchViewModel;
+import com.ledger.jz.detail.search.vm.SearchViewModel;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class d implements n8.a {

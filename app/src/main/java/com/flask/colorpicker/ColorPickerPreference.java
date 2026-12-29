@@ -127,7 +127,7 @@ public class ColorPickerPreference extends Preference {
         bVarB.c.setRenderer(w5.d.a(this.f2567e));
         bVarB.c.setDensity(this.f2568f);
         bVarB.f9236j = this.g;
-        bVarB.f9230a.setPositiveButton(this.f2571j, new com.cxincx.jz.setting.auto.accessibility.f(27, bVarB, new a(16, this), false));
+        bVarB.f9230a.setPositiveButton(this.f2571j, new com.ledger.jz.setting.auto.accessibility.f(27, bVarB, new a(16, this), false));
         builder.setNegativeButton(this.f2570i, (DialogInterface.OnClickListener) null);
         boolean z4 = this.f2565a;
         if (!z4 && !this.f2566b) {

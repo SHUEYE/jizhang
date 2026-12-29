@@ -1,7 +1,7 @@
 package n8;
 
-import com.cxincx.jz.detail.base.BaseDetailListViewModel;
-import com.cxincx.jz.detail.search.vm.SearchViewModel;
+import com.ledger.jz.detail.base.BaseDetailListViewModel;
+import com.ledger.jz.detail.search.vm.SearchViewModel;
 import java.util.ArrayDeque;
 import java.util.List;
 

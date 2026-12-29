@@ -1,8 +1,8 @@
 package m3;
 
 import android.content.DialogInterface;
-import com.cxincx.jz.main.home.f;
-import com.cxincx.jz.setting.lock.LockActivity;
+import com.ledger.jz.main.home.f;
+import com.ledger.jz.setting.lock.LockActivity;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class c implements DialogInterface.OnCancelListener {

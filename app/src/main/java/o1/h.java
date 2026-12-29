@@ -5,7 +5,7 @@ import android.graphics.Rect;
 import android.preference.PreferenceManager;
 import android.text.TextUtils;
 import android.view.View;
-import com.cxincx.base.activity.BaseApplication;
+import com.ledger.base.activity.BaseApplication;
 import java.net.ProtocolException;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
@@ -181,7 +181,7 @@ public abstract class h {
         return new SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.getDefault()).format(Long.valueOf(j3));
     }
 
-    public static com.cxincx.jz.main.home.h z(String statusLine) throws ProtocolException {
+    public static com.ledger.jz.main.home.h z(String statusLine) throws ProtocolException {
         Protocol protocol;
         int i10;
         String strSubstring;
@@ -224,7 +224,7 @@ public abstract class h {
                 strSubstring = statusLine.substring(i10 + 4);
                 kotlin.jvm.internal.k.d(strSubstring, "this as java.lang.String).substring(startIndex)");
             }
-            return new com.cxincx.jz.main.home.h(protocol, i12, strSubstring);
+            return new com.ledger.jz.main.home.h(protocol, i12, strSubstring);
         } catch (NumberFormatException unused) {
             throw new ProtocolException(kotlin.jvm.internal.k.i(statusLine, "Unexpected status line: "));
         }

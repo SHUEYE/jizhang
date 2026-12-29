@@ -7,54 +7,54 @@ import android.content.SharedPreferences;
 import android.text.TextUtils;
 import android.view.View;
 import android.widget.PopupWindow;
-import com.cxincx.jz.account.AccountChartActivity;
-import com.cxincx.jz.account.AccountDetailCheckActivity;
-import com.cxincx.jz.account.AccountFragment;
-import com.cxincx.jz.account.t;
-import com.cxincx.jz.account.vm.AccountFragmentViewModel;
-import com.cxincx.jz.base.XXBaseActivity;
-import com.cxincx.jz.book.BookManageActivity;
-import com.cxincx.jz.book.f;
-import com.cxincx.jz.chart.ChartSummaryDialog;
-import com.cxincx.jz.chart.ChartTypePickerDialog;
-import com.cxincx.jz.chart.vm.ChartSummaryViewModel;
-import com.cxincx.jz.detail.DetailCreateStarter;
-import com.cxincx.jz.detail.selector.AccountSelectDialog;
-import com.cxincx.jz.detail.selector.BookSelectDialog;
-import com.cxincx.jz.detail.selector.TagSelectDialog;
-import com.cxincx.jz.detail.selector.base.SelectDialogWrapFragment;
-import com.cxincx.jz.detail.selector.e;
-import com.cxincx.jz.entity.AppConfigEntity;
-import com.cxincx.jz.entity.ChartSummaryEntity;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.TagEntity;
-import com.cxincx.jz.main.home.HomeFragment;
-import com.cxincx.jz.main.home.HomeViewModel;
-import com.cxincx.jz.main.home.i;
-import com.cxincx.jz.setting.AboutActivity;
-import com.cxincx.jz.setting.HomeDataSettingActivity;
-import com.cxincx.jz.setting.auto.AutoSettingActivity;
-import com.cxincx.jz.setting.auto.AutoWidget;
-import com.cxincx.jz.setting.backup.WebDavSettingActivity;
-import com.cxincx.jz.setting.bx.BxConfirmActivity;
-import com.cxincx.jz.setting.bx.BxWaitFragment;
-import com.cxincx.jz.setting.bx.vm.BxWaitViewModel;
-import com.cxincx.jz.setting.cycle.CycleActivity;
-import com.cxincx.jz.setting.cycle.CycleEditActivity;
-import com.cxincx.jz.setting.cycle.CycleListActivity;
-import com.cxincx.jz.setting.cycle.InstallmentCreateActivity;
-import com.cxincx.jz.setting.cycle.InstallmentDetailActivity;
-import com.cxincx.jz.setting.cycle.vm.CycleEditViewModel;
-import com.cxincx.jz.setting.cycle.vm.CycleViewModel;
-import com.cxincx.jz.setting.cycle.vm.InstallmentCreateViewModel;
-import com.cxincx.jz.setting.cycle.vm.InstallmentDetailViewModel;
-import com.cxincx.jz.setting.export.ImportFragment;
-import com.cxincx.jz.setting.export.p;
-import com.cxincx.jz.setting.tag.vm.TagManageViewModel;
-import com.cxincx.jz.setting.type.BigTypeSelectActivity;
-import com.cxincx.jz.setting.type.TypeEditActivity;
-import com.cxincx.jz.setting.type.vm.TypeEditViewModel;
-import com.cxincx.jz.widget.datepicker.h;
+import com.ledger.jz.account.AccountChartActivity;
+import com.ledger.jz.account.AccountDetailCheckActivity;
+import com.ledger.jz.account.AccountFragment;
+import com.ledger.jz.account.t;
+import com.ledger.jz.account.vm.AccountFragmentViewModel;
+import com.ledger.jz.base.XXBaseActivity;
+import com.ledger.jz.book.BookManageActivity;
+import com.ledger.jz.book.f;
+import com.ledger.jz.chart.ChartSummaryDialog;
+import com.ledger.jz.chart.ChartTypePickerDialog;
+import com.ledger.jz.chart.vm.ChartSummaryViewModel;
+import com.ledger.jz.detail.DetailCreateStarter;
+import com.ledger.jz.detail.selector.AccountSelectDialog;
+import com.ledger.jz.detail.selector.BookSelectDialog;
+import com.ledger.jz.detail.selector.TagSelectDialog;
+import com.ledger.jz.detail.selector.base.SelectDialogWrapFragment;
+import com.ledger.jz.detail.selector.e;
+import com.ledger.jz.entity.AppConfigEntity;
+import com.ledger.jz.entity.ChartSummaryEntity;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.TagEntity;
+import com.ledger.jz.main.home.HomeFragment;
+import com.ledger.jz.main.home.HomeViewModel;
+import com.ledger.jz.main.home.i;
+import com.ledger.jz.setting.AboutActivity;
+import com.ledger.jz.setting.HomeDataSettingActivity;
+import com.ledger.jz.setting.auto.AutoSettingActivity;
+import com.ledger.jz.setting.auto.AutoWidget;
+import com.ledger.jz.setting.backup.WebDavSettingActivity;
+import com.ledger.jz.setting.bx.BxConfirmActivity;
+import com.ledger.jz.setting.bx.BxWaitFragment;
+import com.ledger.jz.setting.bx.vm.BxWaitViewModel;
+import com.ledger.jz.setting.cycle.CycleActivity;
+import com.ledger.jz.setting.cycle.CycleEditActivity;
+import com.ledger.jz.setting.cycle.CycleListActivity;
+import com.ledger.jz.setting.cycle.InstallmentCreateActivity;
+import com.ledger.jz.setting.cycle.InstallmentDetailActivity;
+import com.ledger.jz.setting.cycle.vm.CycleEditViewModel;
+import com.ledger.jz.setting.cycle.vm.CycleViewModel;
+import com.ledger.jz.setting.cycle.vm.InstallmentCreateViewModel;
+import com.ledger.jz.setting.cycle.vm.InstallmentDetailViewModel;
+import com.ledger.jz.setting.export.ImportFragment;
+import com.ledger.jz.setting.export.p;
+import com.ledger.jz.setting.tag.vm.TagManageViewModel;
+import com.ledger.jz.setting.type.BigTypeSelectActivity;
+import com.ledger.jz.setting.type.TypeEditActivity;
+import com.ledger.jz.setting.type.vm.TypeEditViewModel;
+import com.ledger.jz.widget.datepicker.h;
 import com.google.android.material.timepicker.MaterialTimePicker;
 import com.hjq.toast.Toaster;
 import java.util.Calendar;
@@ -62,8 +62,8 @@ import java.util.HashSet;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
-import com.cxincx.jz.core.util.d;
-import com.cxincx.jz.core.util.g;
+import com.ledger.jz.core.util.d;
+import com.ledger.jz.core.util.g;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class a implements View.OnClickListener {
@@ -93,10 +93,10 @@ public final class a implements View.OnClickListener {
         this.c = aVar;
     }
 
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.chart.ChartSummaryDialog.b(com.cxincx.jz.chart.ChartSummaryDialog):com.cxincx.jz.databinding.ChartSummaryDialogBinding */
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.chart.ChartTypePickerDialog.d(com.cxincx.jz.chart.ChartTypePickerDialog, int):void */
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.main.home.HomeFragment.b(com.cxincx.jz.main.home.HomeFragment):com.cxincx.jz.databinding.MainHomeFragmentBinding */
-    /* JADX DEBUG: Class process forced to load method for inline: com.cxincx.jz.setting.backup.WebDavSettingActivity.h(com.cxincx.jz.setting.backup.WebDavSettingActivity):com.cxincx.jz.databinding.BackupWebLoginActivityBinding */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.chart.ChartSummaryDialog.b(com.ledger.jz.chart.ChartSummaryDialog):com.ledger.jz.databinding.ChartSummaryDialogBinding */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.chart.ChartTypePickerDialog.d(com.ledger.jz.chart.ChartTypePickerDialog, int):void */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.main.home.HomeFragment.b(com.ledger.jz.main.home.HomeFragment):com.ledger.jz.databinding.MainHomeFragmentBinding */
+    /* JADX DEBUG: Class process forced to load method for inline: com.ledger.jz.setting.backup.WebDavSettingActivity.h(com.ledger.jz.setting.backup.WebDavSettingActivity):com.ledger.jz.databinding.BackupWebLoginActivityBinding */
     /* JADX DEBUG: Multi-variable search result rejected for r0v53, resolved type: ViewModel */
     /* JADX DEBUG: Multi-variable search result rejected for r2v17, resolved type: ViewModel */
     /* JADX DEBUG: Multi-variable search result rejected for r9v33, resolved type: ViewModel */
@@ -106,20 +106,20 @@ public final class a implements View.OnClickListener {
         switch (this.f328a) {
             case 0:
                 if (!d.x(300)) {
-                    Toaster.show(com.cxincx.jz.R.string.auto_draft_save_success);
+                    Toaster.show(com.ledger.jz.R.string.auto_draft_save_success);
                     g.a(new c(5, this));
                     ((AutoWidget) ((b) this.c).f333b).hide();
                     break;
                 }
                 break;
             case 1:
-                o1.a.w((AccountChartActivity) this.c, 25, new com.cxincx.jz.account.d(1, this), null, true);
+                o1.a.w((AccountChartActivity) this.c, 25, new com.ledger.jz.account.d(1, this), null, true);
                 break;
             case 2:
-                com.cxincx.jz.widget.dialog.d.k(((AccountDetailCheckActivity) this.c).getActivity(), com.cxincx.jz.R.array.account_reconciliation, new t(0, this));
+                com.ledger.jz.widget.dialog.d.k(((AccountDetailCheckActivity) this.c).getActivity(), com.ledger.jz.R.array.account_reconciliation, new t(0, this));
                 break;
             case 3:
-                if (!com.cxincx.jz.core.state.d.I && AppConfigEntity.a("click_cover_to_book", false)) {
+                if (!com.ledger.jz.core.state.d.I && AppConfigEntity.a("click_cover_to_book", false)) {
                     AccountFragment accountFragment = (AccountFragment) this.c;
                     accountFragment.startActivity(BookManageActivity.create(accountFragment.getActivity(), false, false));
                 } else {
@@ -165,9 +165,9 @@ public final class a implements View.OnClickListener {
                 HomeFragment homeFragment = (HomeFragment) this.c;
                 if (homeFragment.mBinding.homeSettingTip.getRoot().getVisibility() == 0) {
                     homeFragment.mBinding.homeSettingTip.getRoot().setVisibility(8);
-                    com.cxincx.jz.core.state.d.A(Boolean.TRUE, "show_home_setting_tip");
+                    com.ledger.jz.core.state.d.A(Boolean.TRUE, "show_home_setting_tip");
                 }
-                if (!com.cxincx.jz.core.state.d.I && AppConfigEntity.a("click_cover_to_book", false)) {
+                if (!com.ledger.jz.core.state.d.I && AppConfigEntity.a("click_cover_to_book", false)) {
                     homeFragment.startActivity(BookManageActivity.create(homeFragment.getActivity(), false, false));
                 } else {
                     i value = ((HomeViewModel) this.f329b).getMonthDataModel().getValue();
@@ -183,12 +183,12 @@ public final class a implements View.OnClickListener {
                     intent.putExtra("android.intent.extra.EMAIL", new String[]{str});
                     activity.startActivity(Intent.createChooser(intent, "请选择邮件客户端"));
                 } catch (Exception unused) {
-                    com.cxincx.jz.account.vm.b.i(str);
+                    com.ledger.jz.account.vm.b.i(str);
                     return;
                 }
                 break;
             case 10:
-                com.cxincx.jz.widget.dialog.d.l(((AutoSettingActivity) this.c).getActivity(), (String[]) this.f329b, new f(27, this));
+                com.ledger.jz.widget.dialog.d.l(((AutoSettingActivity) this.c).getActivity(), (String[]) this.f329b, new f(27, this));
                 break;
             case 11:
                 WebDavSettingActivity webDavSettingActivity = (WebDavSettingActivity) this.c;
@@ -196,9 +196,9 @@ public final class a implements View.OnClickListener {
                 String strK2 = androidx.appcompat.app.f.k(webDavSettingActivity.mBinding.tvUsername);
                 String strK3 = androidx.appcompat.app.f.k(webDavSettingActivity.mBinding.tvPassword);
                 if (TextUtils.isEmpty(strK)) {
-                    Toaster.show(com.cxincx.jz.R.string.backup_web_url_hint);
+                    Toaster.show(com.ledger.jz.R.string.backup_web_url_hint);
                 } else if (TextUtils.isEmpty(strK2)) {
-                    Toaster.show(com.cxincx.jz.R.string.backup_web_username_hint);
+                    Toaster.show(com.ledger.jz.R.string.backup_web_username_hint);
                 } else if (!TextUtils.isEmpty(strK3)) {
                     i4.d dVar = (i4.d) this.f329b;
                     SharedPreferences.Editor editorEdit = dVar.f6494a.edit();
@@ -211,7 +211,7 @@ public final class a implements View.OnClickListener {
                     dVar.i(strK3);
                     webDavSettingActivity.verify();
                 } else {
-                    Toaster.show(webDavSettingActivity.mJGY ? com.cxincx.jz.R.string.backup_web_password_hint_gjy : com.cxincx.jz.R.string.backup_web_password_hint);
+                    Toaster.show(webDavSettingActivity.mJGY ? com.ledger.jz.R.string.backup_web_password_hint_gjy : com.ledger.jz.R.string.backup_web_password_hint);
                 }
                 break;
             case 12:
@@ -225,9 +225,9 @@ public final class a implements View.OnClickListener {
                 boolean zIsAccountMode = ((CycleViewModel) this.f329b).isAccountMode();
                 CycleActivity cycleActivity = (CycleActivity) this.c;
                 if (!zIsAccountMode) {
-                    com.cxincx.jz.widget.dialog.d.n(cycleActivity.getActivity(), cycleActivity.getString(com.cxincx.jz.R.string.action_create), com.cxincx.jz.R.array.cycle_create, new com.cxincx.jz.setting.cycle.b(this, 1));
+                    com.ledger.jz.widget.dialog.d.n(cycleActivity.getActivity(), cycleActivity.getString(com.ledger.jz.R.string.action_create), com.ledger.jz.R.array.cycle_create, new com.ledger.jz.setting.cycle.b(this, 1));
                 } else {
-                    com.cxincx.jz.widget.dialog.d.n(cycleActivity.getActivity(), cycleActivity.getString(com.cxincx.jz.R.string.action_create), com.cxincx.jz.R.array.cycle_create2, new com.cxincx.jz.setting.cycle.b(this, 0));
+                    com.ledger.jz.widget.dialog.d.n(cycleActivity.getActivity(), cycleActivity.getString(com.ledger.jz.R.string.action_create), com.ledger.jz.R.array.cycle_create2, new com.ledger.jz.setting.cycle.b(this, 0));
                 }
                 break;
             case 14:
@@ -253,21 +253,21 @@ public final class a implements View.OnClickListener {
                 break;
             case 19:
                 ((PopupWindow) this.c).dismiss();
-                com.cxincx.jz.account.vm.b.i((String) this.f329b);
+                com.ledger.jz.account.vm.b.i((String) this.f329b);
                 break;
             case 20:
                 ((PopupWindow) this.f329b).dismiss();
-                String strT = com.cxincx.jz.account.vm.b.t();
+                String strT = com.ledger.jz.account.vm.b.t();
                 if (!TextUtils.isEmpty(strT)) {
                     String strI = d.i(strT);
-                    if (com.cxincx.jz.setting.auto.billparser.e.t(strI)) {
+                    if (com.ledger.jz.setting.auto.billparser.e.t(strI)) {
                         ((v2.a) this.c).l(0, strI);
                     }
                 }
-                Toaster.show(com.cxincx.jz.R.string.detail_amount_paste_error);
+                Toaster.show(com.ledger.jz.R.string.detail_amount_paste_error);
                 break;
             case 21:
-                ((com.cxincx.jz.widget.datepicker.g) this.c).f2464a.dismiss();
+                ((com.ledger.jz.widget.datepicker.g) this.c).f2464a.dismiss();
                 Calendar calendar = Calendar.getInstance();
                 int i10 = calendar.get(1);
                 Calendar calendar2 = (Calendar) this.f329b;
@@ -292,7 +292,7 @@ public final class a implements View.OnClickListener {
                 linkedList.offer(Long.valueOf(jCurrentTimeMillis));
                 if (linkedList.size() >= 5) {
                     linkedList.clear();
-                    ((com.cxincx.jz.setting.b) this.c).f2098a.openLog();
+                    ((com.ledger.jz.setting.b) this.c).f2098a.openLog();
                 }
                 break;
         }

@@ -2,12 +2,12 @@ package t3;
 
 import android.content.Context;
 import android.content.Intent;
-import com.cxincx.jz.entity.CycleEntity;
-import com.cxincx.jz.entity.CycleEntity_;
-import com.cxincx.jz.entity.DetailEntity;
-import com.cxincx.jz.entity.DetailEntity_;
-import com.cxincx.jz.setting.bx.BxActivity;
-import com.cxincx.jz.setting.cycle.CycleActivity;
+import com.ledger.jz.entity.CycleEntity;
+import com.ledger.jz.entity.CycleEntity_;
+import com.ledger.jz.entity.DetailEntity;
+import com.ledger.jz.entity.DetailEntity_;
+import com.ledger.jz.setting.bx.BxActivity;
+import com.ledger.jz.setting.cycle.CycleActivity;
 import io.objectbox.Property;
 import io.objectbox.query.Query;
 import io.objectbox.query.QueryBuilder;
@@ -29,25 +29,25 @@ public final class d extends c {
     public final int a() {
         switch (this.f9029b) {
             case 0:
-                return this.f9028a.getColor(com.cxincx.jz.R.color.type_13);
+                return this.f9028a.getColor(com.ledger.jz.R.color.type_13);
             default:
-                return this.f9028a.getColor(com.cxincx.jz.R.color.type_9);
+                return this.f9028a.getColor(com.ledger.jz.R.color.type_9);
         }
     }
     public final int b() {
         switch (this.f9029b) {
             case 0:
-                return this.f9028a.getColor(com.cxincx.jz.R.color.on_type_13);
+                return this.f9028a.getColor(com.ledger.jz.R.color.on_type_13);
             default:
-                return this.f9028a.getColor(com.cxincx.jz.R.color.on_type_9);
+                return this.f9028a.getColor(com.ledger.jz.R.color.on_type_9);
         }
     }
     public final int c() {
         switch (this.f9029b) {
             case 0:
-                return com.cxincx.jz.R.drawable.ic_menu_bx;
+                return com.ledger.jz.R.drawable.ic_menu_bx;
             default:
-                return com.cxincx.jz.R.drawable.ic_menu_cycle;
+                return com.ledger.jz.R.drawable.ic_menu_cycle;
         }
     }
     public final int d() {
@@ -65,37 +65,37 @@ public final class d extends c {
                 if (str != null) {
                     return str;
                 }
-                return this.f9028a.getString(com.cxincx.jz.R.string.bx_action_name);
+                return this.f9028a.getString(com.ledger.jz.R.string.bx_action_name);
             default:
                 String str2 = this.c;
                 if (str2 != null) {
                     return str2;
                 }
-                return this.f9028a.getString(com.cxincx.jz.R.string.cycle_title);
+                return this.f9028a.getString(com.ledger.jz.R.string.cycle_title);
         }
     }
     public final void f() {
         int i10 = 0;
         switch (this.f9029b) {
             case 0:
-                QueryBuilder queryBuilderL = com.cxincx.jz.core.db.h.n(DetailEntity.class).l();
+                QueryBuilder queryBuilderL = com.ledger.jz.core.db.h.n(DetailEntity.class).l();
                 queryBuilderL.equal(DetailEntity_.isDelete, false);
                 Property<DetailEntity> property = DetailEntity_.isPre;
-                com.cxincx.jz.account.vm.e.d(queryBuilderL, property, false, property);
-                queryBuilderL.equal(DetailEntity_.accountBookId, com.cxincx.jz.core.state.d.s().a().id);
+                com.ledger.jz.account.vm.e.d(queryBuilderL, property, false, property);
+                queryBuilderL.equal(DetailEntity_.accountBookId, com.ledger.jz.core.state.d.s().a().id);
                 queryBuilderL.equal(DetailEntity_.detailType, 0L);
                 queryBuilderL.equal(DetailEntity_.bx, 1L);
                 Query queryD = queryBuilderL.build();
                 long jD = queryD.count();
                 queryD.close();
                 if (jD > 0) {
-                    this.c = this.f9028a.getString(com.cxincx.jz.R.string.home_bx, Long.valueOf(jD));
+                    this.c = this.f9028a.getString(com.ledger.jz.R.string.home_bx, Long.valueOf(jD));
                 }
                 break;
             default:
-                QueryBuilder queryBuilderL2 = com.cxincx.jz.core.db.h.n(CycleEntity.class).l();
+                QueryBuilder queryBuilderL2 = com.ledger.jz.core.db.h.n(CycleEntity.class).l();
                 queryBuilderL2.equal(CycleEntity_.isPause, false);
-                queryBuilderL2.equal(CycleEntity_.bookId, com.cxincx.jz.core.state.d.c());
+                queryBuilderL2.equal(CycleEntity_.bookId, com.ledger.jz.core.state.d.c());
                 Query queryD2 = queryBuilderL2.build();
                 List listR = queryD2.find();
                 queryD2.close();

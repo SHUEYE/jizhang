@@ -39,7 +39,7 @@ public final class d implements h {
     }
 
     /* JADX DEBUG: Marked for inline */
-    /* JADX DEBUG: Method not inlined, still used in: [com.cxincx.jz.account.vm.AccountChartViewModel.getLineChartData(android.content.Context, com.github.mikephil.charting.charts.LineChart):com.github.mikephil.charting.data.LineData] */
+    /* JADX DEBUG: Method not inlined, still used in: [com.ledger.jz.account.vm.AccountChartViewModel.getLineChartData(android.content.Context, com.github.mikephil.charting.charts.LineChart):com.github.mikephil.charting.data.LineData] */
     public /* synthetic */ d(int i10) {
         this.f9212a = i10;
     }

@@ -1,7 +1,7 @@
 package s3;
 
 /* JADX INFO: loaded from: classes3.dex */
-public final class b extends com.cxincx.base.adapter.a implements Comparable {
+public final class b extends com.ledger.base.adapter.a implements Comparable {
     public final int d;
 
     public b(int i10) {

@@ -1,6 +1,6 @@
 package i5;
 
-import com.cxincx.jz.setting.update.VersionModel;
+import com.ledger.jz.setting.update.VersionModel;
 
 /* JADX INFO: loaded from: classes3.dex */
 public interface b {

@@ -5,7 +5,7 @@ import android.animation.ArgbEvaluator;
 import android.animation.PropertyValuesHolder;
 import android.animation.ValueAnimator;
 import android.view.animation.AccelerateDecelerateInterpolator;
-import com.cxincx.jz.setting.auto.u;
+import com.ledger.jz.setting.auto.u;
 
 /* JADX INFO: loaded from: classes4.dex */
 public class b extends a {

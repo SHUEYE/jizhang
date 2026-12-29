@@ -6,7 +6,7 @@ import android.animation.IntEvaluator;
 import android.animation.PropertyValuesHolder;
 import android.animation.ValueAnimator;
 import android.view.animation.AccelerateDecelerateInterpolator;
-import com.cxincx.jz.setting.auto.u;
+import com.ledger.jz.setting.auto.u;
 import com.rd.animation.type.f;
 import com.rd.animation.type.g;
 import com.rd.animation.type.i;

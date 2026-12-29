@@ -1,6 +1,6 @@
 package i3;
 
-import com.cxincx.jz.chart.vm.ChartViewModel;
+import com.ledger.jz.chart.vm.ChartViewModel;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class c implements Runnable {

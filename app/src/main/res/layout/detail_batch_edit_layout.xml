@@ -5,7 +5,7 @@
         <CheckBox android:id="@id/ckb_all" android:paddingRight="48.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:text="@string/action_select_all" android:layout_weight="1.0" />
         <LinearLayout android:gravity="center|right" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="fill_parent">
             <TextView android:id="@id/tv_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" style="@style/Text.Medium" />
-            <com.cxincx.jz.widget.AmountTextView android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" style="@style/Text.Amount.Medium" />
+            <com.ledger.jz.widget.AmountTextView android:id="@id/tv_amount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" style="@style/Text.Amount.Medium" />
         </LinearLayout>
     </LinearLayout>
     <com.google.android.material.button.MaterialButtonGroup android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="72.0dip" android:spacing="0.0dip" app:overflowMode="none">

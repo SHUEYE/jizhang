@@ -2,7 +2,7 @@ package l5;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
-import com.cxincx.jz.widget.keyboard.KeyboardWidget;
+import com.ledger.jz.widget.keyboard.KeyboardWidget;
 
 /* JADX INFO: loaded from: classes3.dex */
 public final class c extends AnimatorListenerAdapter {
