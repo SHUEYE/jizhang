@@ -111,10 +111,8 @@ node tools/check-free-apk.mjs <PATH_TO_APK>
 | `app/src/main/java/com/cxincx/jz/setting/backup` | 本地、坚果云与 WebDAV 备份后端（`backend`） |
 | `app/src/main/java/com/cxincx/jz/setting/export` | 账单导入导出 |
 | `tools/theme-studio` | 主题工坊 0.3（可视化编辑器、CLI、Schema 与测试） |
-| `docs/` | 架构说明、来源审计、验证记录与发布清单 |
+| `docs/` | 主题制作教程与界面设计资源 |
 | `.github/workflows/` | GitHub Actions 自动测试与 Tag 自动发版流水线 |
-
-更多技术文档见 [架构说明](docs/ARCHITECTURE.md)、[来源与整理](docs/PROVENANCE.md)、[免费版清理范围](docs/FREE_EDITION.md) 与 [验证记录](docs/VALIDATION.md)。
 
 ---
 
